@@ -54,6 +54,19 @@
     "yunji": [
       {"id": "yunji_qiqian", "path": "正统道藏太玄部/云笈七签.txt"}
     ],
+    "foundations": [
+      {"id": "taiping_jing", "path": "正统道藏太平部/太平经.txt"},
+      {"id": "taiping_jing_chao", "path": "正统道藏太平部/太平经钞.txt"},
+      {"id": "shangqing_dadong_zhenjing", "path": "正统道藏洞真部/本文类/上清大洞真经.txt"},
+      {"id": "huangting_neijing_yujing_zhu_bai_lvzhong", "path": "正统道藏洞玄部/玉诀类/黄庭内景玉经注（唐白履忠）.txt"},
+      {"id": "chisongzi_zhangli", "path": "正统道藏洞玄部/表奏类/赤松子章历.txt"},
+      {"id": "sandong_zhunang", "path": "正统道藏太平部/三洞珠囊.txt"},
+      {"id": "daojiao_yishu", "path": "正统道藏太平部/道教义枢.txt"},
+      {"id": "xuantian_shangdi_qisheng_lu", "path": "正统道藏洞神部/记传类/玄天上帝启圣录.txt"},
+      {"id": "zhenwu_benzhuan_shenzhou_miaojing_zhu", "path": "正统道藏洞神部/玉诀类/太上说玄天大圣真武本传神咒妙经注.txt"},
+      {"id": "zhouyi_cantong_qi_fahui", "path": "正统道藏太玄部/周易参同契发挥.txt"},
+      {"id": "taishang_ganying_pian", "path": "正统道藏太清部/太上感应篇.txt"}
+    ],
     "jidu_jinshu": [
       {"id": "lingbao_lingjiao_jidu_jinshu", "path": "正统道藏洞玄部/威仪类/灵宝领教济度金书.txt"}
     ]

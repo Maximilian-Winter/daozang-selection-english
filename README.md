@@ -9,7 +9,9 @@ The collection centres on thunder rites (雷法), talismans (符), exorcism, and
 - the *Duren jing* (灵宝无量度人上品妙经), the opening scripture of the Canon, in 61 scrolls;
 - the *Wushang biyao* (无上秘要), a sixth-century Daoist encyclopedia;
 - Tao Hongjing's *Chart of the Ranks of the Perfected* (洞玄灵宝真灵位业图);
-- the *Yunji qiqian* (云笈七签), the Northern Song encyclopedia of Daoism, in 122 scrolls.
+- the *Yunji qiqian* (云笈七签), the Northern Song encyclopedia of Daoism, in 122 scrolls;
+- the *Taiping jing* (太平经), the Han-dynasty *Scripture of Great Peace*, in the 57 scrolls preserved in the Canon, with its Tang digest;
+- the *Great Cavern Scripture* (上清大洞真经), the *Yellow Court* (黄庭内景玉经) and the *Cantong qi* (周易参同契).
 
 ## Source
 
@@ -114,6 +116,22 @@ The [`curated/`](curated/) folder holds translations of the surviving scriptures
 | Translation | Chinese title | Characters | Source file in dzg2.0 |
 |---|---|---:|---|
 | [yunji_qiqian](translations/main/yunji_qiqian.md) | 云笈七签 | 1,029,504 | [正统道藏太玄部/云笈七签.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E5%A4%AA%E7%8E%84%E9%83%A8/%E4%BA%91%E7%AC%88%E4%B8%83%E7%AD%BE.txt) |
+
+### Foundations: early scriptures, body gods, petitions, alchemy and morality
+
+| Translation | Chinese title | Characters | Source file in dzg2.0 |
+|---|---|---:|---|
+| [taiping_jing](translations/main/taiping_jing.md) | 太平经 | 221,844 | [正统道藏太平部/太平经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E5%A4%AA%E5%B9%B3%E9%83%A8/%E5%A4%AA%E5%B9%B3%E7%BB%8F.txt) |
+| [taiping_jing_chao](translations/main/taiping_jing_chao.md) | 太平经钞 | 83,098 | [正统道藏太平部/太平经钞.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E5%A4%AA%E5%B9%B3%E9%83%A8/%E5%A4%AA%E5%B9%B3%E7%BB%8F%E9%92%9E.txt) |
+| [shangqing_dadong_zhenjing](translations/main/shangqing_dadong_zhenjing.md) | 上清大洞真经 | 36,353 | [正统道藏洞真部/本文类/上清大洞真经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%9C%9F%E9%83%A8/%E6%9C%AC%E6%96%87%E7%B1%BB/%E4%B8%8A%E6%B8%85%E5%A4%A7%E6%B4%9E%E7%9C%9F%E7%BB%8F.txt) |
+| [huangting_neijing_yujing_zhu_bai_lvzhong](translations/main/huangting_neijing_yujing_zhu_bai_lvzhong.md) | 黄庭内景玉经注 | 25,516 | [正统道藏洞玄部/玉诀类/黄庭内景玉经注（唐白履忠）.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%8E%84%E9%83%A8/%E7%8E%89%E8%AF%80%E7%B1%BB/%E9%BB%84%E5%BA%AD%E5%86%85%E6%99%AF%E7%8E%89%E7%BB%8F%E6%B3%A8%EF%BC%88%E5%94%90%E7%99%BD%E5%B1%A5%E5%BF%A0%EF%BC%89.txt) |
+| [chisongzi_zhangli](translations/main/chisongzi_zhangli.md) | 赤松子章历 | 63,635 | [正统道藏洞玄部/表奏类/赤松子章历.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%8E%84%E9%83%A8/%E8%A1%A8%E5%A5%8F%E7%B1%BB/%E8%B5%A4%E6%9D%BE%E5%AD%90%E7%AB%A0%E5%8E%86.txt) |
+| [sandong_zhunang](translations/main/sandong_zhunang.md) | 三洞珠囊 | 76,525 | [正统道藏太平部/三洞珠囊.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E5%A4%AA%E5%B9%B3%E9%83%A8/%E4%B8%89%E6%B4%9E%E7%8F%A0%E5%9B%8A.txt) |
+| [daojiao_yishu](translations/main/daojiao_yishu.md) | 道教义枢 | 40,181 | [正统道藏太平部/道教义枢.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E5%A4%AA%E5%B9%B3%E9%83%A8/%E9%81%93%E6%95%99%E4%B9%89%E6%9E%A2.txt) |
+| [xuantian_shangdi_qisheng_lu](translations/main/xuantian_shangdi_qisheng_lu.md) | 玄天上帝启圣录 | 68,041 | [正统道藏洞神部/记传类/玄天上帝启圣录.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%A5%9E%E9%83%A8/%E8%AE%B0%E4%BC%A0%E7%B1%BB/%E7%8E%84%E5%A4%A9%E4%B8%8A%E5%B8%9D%E5%90%AF%E5%9C%A3%E5%BD%95.txt) |
+| [zhenwu_benzhuan_shenzhou_miaojing_zhu](translations/main/zhenwu_benzhuan_shenzhou_miaojing_zhu.md) | 太上说玄天大圣真武本传神咒妙经注 | 53,485 | [正统道藏洞神部/玉诀类/太上说玄天大圣真武本传神咒妙经注.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%A5%9E%E9%83%A8/%E7%8E%89%E8%AF%80%E7%B1%BB/%E5%A4%AA%E4%B8%8A%E8%AF%B4%E7%8E%84%E5%A4%A9%E5%A4%A7%E5%9C%A3%E7%9C%9F%E6%AD%A6%E6%9C%AC%E4%BC%A0%E7%A5%9E%E5%92%92%E5%A6%99%E7%BB%8F%E6%B3%A8.txt) |
+| [zhouyi_cantong_qi_fahui](translations/main/zhouyi_cantong_qi_fahui.md) | 太玄部 | 74,187 | [正统道藏太玄部/周易参同契发挥.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E5%A4%AA%E7%8E%84%E9%83%A8/%E5%91%A8%E6%98%93%E5%8F%82%E5%90%8C%E5%A5%91%E5%8F%91%E6%8C%A5.txt) |
+| [taishang_ganying_pian](translations/main/taishang_ganying_pian.md) | 太上感应篇 | 105,300 | [正统道藏太清部/太上感应篇.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E5%A4%AA%E6%B8%85%E9%83%A8/%E5%A4%AA%E4%B8%8A%E6%84%9F%E5%BA%94%E7%AF%87.txt) |
 
 ## Running the pipeline
 
