@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 810" width="800" height="810" font-family="Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif">
+  <defs>
+    <linearGradient id="bamboo" x1="0" x2="1">
+      <stop offset="0" stop-color="#b9a46a"/><stop offset="0.5" stop-color="#e3d39a"/><stop offset="1" stop-color="#a8935a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="810" fill="#fbf8f1"/>
+  <text x="400" y="32" text-anchor="middle" font-size="19" fill="#24211c" font-weight="bold">Sealing the Five Emperors into the staff: five lights streaming</text>
+  <text x="400" y="54" text-anchor="middle" font-size="13" fill="#6d665a">After Lu Xiujing's Lingbao ordination rite (太上洞玄灵宝授度仪). Schematic: the text gives the order, not the staff's measurements.</text>
+
+  <!-- light rays -->
+  <g stroke-width="5" stroke-linecap="round" opacity="0.55">
+    <line x1="150" y1="170" x2="60" y2="140" stroke="#3d7a5a"/><line x1="230" y1="170" x2="320" y2="140" stroke="#3d7a5a"/>
+    <line x1="150" y1="270" x2="60" y2="250" stroke="#b23a28"/><line x1="230" y1="270" x2="320" y2="250" stroke="#b23a28"/>
+    <line x1="150" y1="370" x2="60" y2="360" stroke="#c9a227"/><line x1="230" y1="370" x2="320" y2="360" stroke="#c9a227"/>
+    <line x1="150" y1="470" x2="60" y2="480" stroke="#a59d8f"/><line x1="230" y1="470" x2="320" y2="480" stroke="#a59d8f"/>
+    <line x1="150" y1="570" x2="60" y2="590" stroke="#2b2b33"/><line x1="230" y1="570" x2="320" y2="590" stroke="#2b2b33"/>
+  </g>
+
+  <!-- staff -->
+  <rect x="160" y="100" width="60" height="540" rx="10" fill="url(#bamboo)" stroke="#6d5a2a" stroke-width="1.5"/>
+  <g stroke="#6d5a2a" stroke-width="2"><line x1="160" y1="220" x2="220" y2="220"/><line x1="160" y1="320" x2="220" y2="320"/><line x1="160" y1="420" x2="220" y2="420"/><line x1="160" y1="520" x2="220" y2="520"/></g>
+  <!-- end seals -->
+  <rect x="152" y="80" width="76" height="34" rx="4" fill="#b23a28"/>
+  <text x="190" y="102" text-anchor="middle" font-size="13" fill="#fbf8f1">元始之章</text>
+  <rect x="152" y="626" width="76" height="34" rx="4" fill="#b23a28"/>
+  <text x="190" y="648" text-anchor="middle" font-size="13" fill="#fbf8f1">五老之章</text>
+  <!-- holes with talismans -->
+  <g stroke="#24211c" stroke-width="1.2">
+    <rect x="176" y="155" width="28" height="30" fill="#3d7a5a"/>
+    <rect x="176" y="255" width="28" height="30" fill="#b23a28"/>
+    <rect x="176" y="355" width="28" height="30" fill="#c9a227"/>
+    <rect x="176" y="455" width="28" height="30" fill="#e8e4da"/>
+    <rect x="176" y="555" width="28" height="30" fill="#2b2b33"/>
+  </g>
+  <g font-size="15" text-anchor="middle" fill="#fbf8f1"><text x="190" y="176">青</text><text x="190" y="276">赤</text><text x="190" y="376">黄</text><text x="190" y="576">黑</text></g>
+  <text x="190" y="476" font-size="15" text-anchor="middle" fill="#24211c">白</text>
+
+  <!-- side notes -->
+  <g font-size="13" fill="#24211c">
+    <text x="345" y="150" font-size="15">1 · 青帝 Azure Emperor (surname Qu, name Gengsheng)</text>
+    <text x="345" y="170">east · 9 knocks of the teeth · azure breath into the liver,</text>
+    <text x="345" y="188">nine layers of azure flowers; light behind the neck</text>
+
+    <text x="345" y="250" font-size="15">2 · 赤帝 Red Emperor (surname Zhu, name Changzhong)</text>
+    <text x="345" y="270">south · 3 knocks · red breath into the heart,</text>
+    <text x="345" y="288">three layers of cinnabar flowers; light in the chest</text>
+
+    <text x="345" y="350" font-size="15">3 · 黄帝 Yellow Emperor (surname Si, name Jing)</text>
+    <text x="345" y="370">centre · 12 knocks · yellow breath into the spleen,</text>
+    <text x="345" y="388">twelve layers of yellow flowers; light through the whole body</text>
+
+    <text x="345" y="450" font-size="15">4 · 白帝 White Emperor (surname Ru, name Quzheng)</text>
+    <text x="345" y="470">west · 7 knocks · white breath into the lungs,</text>
+    <text x="345" y="488">seven layers of plain flowers; light in the Cinnabar Field</text>
+
+    <text x="345" y="550" font-size="15">5 · 黑帝 Black Emperor (surname Xuan, name Yinfeng)</text>
+    <text x="345" y="570">north · 5 knocks · black breath into the kidneys,</text>
+    <text x="345" y="588">five layers of dark flowers; light outside the back</text>
+  </g>
+
+  <g font-size="13.5" fill="#24211c">
+    <text x="40" y="688">以朱蜡封杖两头空处，上用元始之章印之，下以五老之章印之。</text>
+    <text x="40" y="708">……思五帝直符吏各一人，衣随方有五色之光，流焕杖上。</text>
+    <text x="40" y="728">"Seal the open ends of the staff with vermilion wax, stamping the top with the Seal of the Primordial</text>
+    <text x="40" y="748">Beginning and the bottom with the Seal of the Five Ancients. … Visualize the five emperors' tally clerks</text>
+    <text x="40" y="768">in the colours of their directions, their five-coloured light streaming over the staff."</text>
+    <text x="40" y="788">The staff's verse: 甘竹通灵 … 五色流焕 … 指鬼鬼死 … 威制百精.</text>
+  </g>
+</svg>

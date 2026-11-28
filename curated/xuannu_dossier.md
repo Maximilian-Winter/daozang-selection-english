@@ -1,6 +1,6 @@
 # The Gifts of the Mysterious Woman (九天玄女): A Dossier
 
-This dossier collects what the texts say about the gifts the Mysterious Woman of the Nine Heavens gave to the Yellow Emperor (黄帝) for his war against Chiyou (蚩尤), and reconstructs the methods behind them from the technical manuals that survive. It covers the formation charts of the *Woqi jing* (握奇经), the three divination boards (三式) behind the gifts: Taiyi (太乙), Dunjia (遁甲) and Liuren (六壬), the board the Tang sources call "the Mysterious Woman's board", the Charts of the True Forms of the Five Peaks (五岳真形图), and the Five Talismans of Numinous Treasure (灵宝五符).
+This dossier collects what the texts say about the gifts the Mysterious Woman of the Nine Heavens gave to the Yellow Emperor (黄帝) for his war against Chiyou (蚩尤), and reconstructs the methods behind them from the technical manuals that survive. It covers the formation charts of the *Woqi jing* (握奇经), the three divination boards (三式) behind the gifts: Taiyi (太乙), Dunjia (遁甲) and Liuren (六壬), the board the Tang sources call "the Mysterious Woman's board", the Charts of the True Forms of the Five Peaks (五岳真形图), the Five Talismans of Numinous Treasure (灵宝五符), and a search for the Seal of the Five Brilliances (五明之印), which has no surviving manual.
 
 All translations in this dossier are new. Chinese quotations follow the files of the [dzg2.0 corpus](https://github.com/qinxiaozhi/dzg2.0); paths and line numbers refer to it.
 
@@ -740,6 +740,87 @@ In this account the Mysterious Woman is the Yellow Emperor's teacher of the elix
 
 ---
 
+## 8. In search of the Seal of the Five Brilliances (五明之印)
+
+The third gift is "the seal of the Five Brilliances for subduing the uncanny and communicating with the numinous" (制妖通灵五明之印; the *Yunji qiqian* writes 制祆、通灵五明之印). Unlike the other gifts, it has no manual. In the Daoist texts of this collection the phrase 五明之印 occurs only in the copies of the Mysterious Woman's biography. The *Yunji* version of her list also names a second seal, "the seal of the Five Dragons" (五龙之印), with "the pearl of the Nine Brightnesses" (九明之珠); neither is described anywhere else in the collection.
+
+This chapter therefore does two things: it collects what "Five Brilliances" means in the Daoist texts, and it gathers the seals that do what this one is said to do.
+
+### 8.1 What the Five Brilliances are
+
+In Daoist usage, 五明 is light of the five colours: the radiance of the five directions, and of the gods who rule them.
+
+- **The light of the heavens.** In the *Duren jing*, when the Celestial Worthy expounds the scripture, the gods arrive and "the nine lights coil around, the five brilliances shine everywhere" (九光缠回，五明泛耀; `灵宝无量度人上品妙经.txt`, line 2264).
+- **The radiance of a god.** Laozi, leaving Yin Xi, "sat on a flower of cloud, his face sending out the five brilliances, his body showing golden light" (面放五明，身现金光; `混元圣记.txt`, line 373). In visions he appears "holding a fan of the five brilliances" (执五明扇; line 590).
+- **A palace.** The *Duren jing* itself was received "in the Palace of the Five Brilliances, Mysterious Cavern of Purple Clarity, in the Heaven of Initial Azure" (始青天中，紫清玄洞五明华宫; line 3179). In the *Daofa huiyuan* the Five Ancients (五老), the lords of the five directions, "dwell in the Palace of the Five Brilliances that Penetrates the Origin, and supervise transmission and covenants" (居五明通元宫……主监度告盟; scroll 3, line 640).
+- **A place in the body.** The thunder rites put the same palace in the lower Cinnabar Field: "Within the Palace of the Five Brilliances … is the lower Cinnabar Field. The lower Cinnabar Field is green on the left, white on the right, red above, black below, yellow in the centre; it is called the Palace of the Five Brilliances" (左青右白，上赤下黑，中央黄……有名五明宫; scroll 31, line 4883). The Lord of the Five Thunders who lives there "is my own original spirit".
+- **A piece of regalia.** Among the six pairs of standards carried before a Lingbao altar is "the fan of the five brilliances, carved from wood and decorated in gold, with the stars and the Dipper laid out above, the Five Peaks in the middle, and the seas and rivers carved below" (五明扇，以木雕成，金彩装，上布星斗，中列五岳，下刻海渎; `灵宝领教济度金书.txt`, line 1112).
+
+[In Buddhist usage 五明 means something else entirely: the five sciences of Indian learning (grammar, crafts, medicine, logic and inner knowledge).]
+
+A "seal of the Five Brilliances" is then most naturally a seal of the five-coloured lights of the five directions and their lords, the Five Emperors or Five Ancients.
+
+### 8.2 A seal that subdues the uncanny: the Yellow God (黄神越章之印)
+
+Ge Hong describes the classic seal against demons:
+
+> 古之人入山者，皆佩黄神越章之印，其广四寸，其字一百二十，以封泥着所住之四方各百步，则虎狼不敢近其内也。行见新虎迹，以印顺印之，虎即去；以印逆印之，虎即还。……若有山川社庙血食恶神能作福祸者，以印封泥，断其道路，则不复能神矣。
+
+The people of old who entered the mountains all wore the seal of the Yellow God's Yue Petition. It is four inches wide and bears one hundred and twenty characters. Stamped in clay and placed a hundred paces out on each of the four sides of one's lodging, it keeps tigers and wolves from coming inside. If you see fresh tiger tracks on the road, stamp them with the seal in the direction they run, and the tiger goes away; stamp them against the direction, and the tiger comes back. … If there are evil gods of the mountains, rivers, altars and temples, gods who eat blood sacrifices and can bring luck or disaster, stamp clay with the seal and block their roads, and they lose their power.
+
+> 昔石头水有大鼋，常在一深潭中……此物能作鬼魅，行病于人。吴有道士戴炳者，偶视之，以越章封泥作数百封，乘舟以此封泥遍掷潭中。良久，有大鼋径长丈余，浮出不敢动，乃格煞之，而病者并愈也。
+
+Once there was a giant soft-shelled turtle in the Shitou river, living in a deep pool … It could take the form of ghosts and goblins and spread sickness among people. A Daoist of Wu named Dai Bing happened to see it. He made several hundred stamps of the Yue seal in clay, went out in a boat and threw them all over the pool. After a long while a great turtle more than ten feet across floated up and dared not move; he killed it, and the sick all recovered. (`抱朴子内篇`, line 593)
+
+### 8.3 A seal that communicates with the numinous: the Five Stars (五星通灵之印)
+
+The early Lingbao *Scripture of the Talismans of the Five Correspondences* (太上无极大道自然真一五称符上经, in the talisman set of this collection) has the only seal in the collection named for "communicating with the numinous":
+
+> 取一瓶形状如壶，取五色……五色笔，画灵符，内瓶中，朱画瓶外，作八卦通灵八威神符。祭毕，以黄缯衣瓶，令掩其口，取黄材作签其上，黄丝绳封之，题签"五星通灵保镇符"，印文"五星通灵之印"，以着船车中。行远近五岳四渎、五湖三河，神精皆来奉迎侍卫，所在土地、山精地灵、禽兽虎狼，皆来朝拜。
+
+Take a vase shaped like a pot. With five-coloured [silk] and five-coloured brushes draw the numinous talismans and put them inside; on the outside, in vermilion, draw the Eight Trigrams Talisman of the Eight Majesties for Communicating with the Numinous. After the offering, clothe the vase in yellow silk covering its mouth, set a label of yellow wood on it and tie it with yellow silk cord. Write on the label "Talisman of the Five Stars for Communicating with the Numinous, Protecting and Guarding"; **the seal inscription reads "Seal of the Five Stars for Communicating with the Numinous".** Place it in your boat or carriage. Wherever you travel, near or far, to the Five Peaks and the Four Waterways, the Five Lakes and the Three Rivers, their spirits and essences all come to welcome and guard you; the gods of the soil, the mountain sprites and earth numina, birds and beasts, tigers and wolves all come to pay court. (line 81)
+
+The same scripture lists the charts an adept needs, in terms close to Xuannü's gifts: "If you wish to fix the Five Emperors and command the mountain sprites, you must have the Chart of the Five Peaks. If you wish to master the method of communicating with the spirits, first settle the eight essences: you must have the Chart of the True Forms of the Eight Scribes. If you wish to master the Five Phases and summon the travelling kitchen, you must have the Chart of the Six Jia for Communicating with the Numinous" (line 84). It also counts "the Great Characters of the Celestial Writ of the Three Sovereigns" among the texts "of the same origin as Numinous Treasure".
+
+### 8.4 A seal of the five lights: the Five Ancients (五老之章)
+
+The closest parallel to the whole name, five brilliances, subduing the uncanny and communicating with the numinous, is in Lu Xiujing's fifth-century Lingbao ordination rite (太上洞玄灵宝授度仪, `道藏/正统道藏洞玄部/威仪类/`). The new adept receives a bamboo staff. The master shows him the five talismans of the Five Emperors one by one; the disciple faces each direction, knocks his teeth, and visualizes that emperor's breath entering the corresponding organ and lighting up the body. The master then puts each talisman into a hole in the staff, beginning with the Azure Emperor's at the top, and seals it:
+
+> 次纳符竟，以朱蜡封杖两头空处，上用元始之章印之，下以五老之章印之。毕，弟子叩齿三十六通，思五帝直符吏各一人，衣随方有五色之光，流焕杖上；五帝玉女各一人，合共卫杖左右。
+
+When the talismans have been placed inside, seal the open ends of the staff with vermilion wax, stamping the top with the Seal of the Primordial Beginning and the bottom with the Seal of the Five Ancients. Then the disciple knocks his teeth thirty-six times and visualizes the Five Emperors' tally clerks, one for each, in the colours of their directions, **with five-coloured light streaming over the staff**, and a jade maiden of each of the Five Emperors guarding the staff on either side. (line 215)
+
+Then he speaks to the staff:
+
+> 太阳之山，元始上精，开天张地，甘竹通灵，直符守吏，部御神兵，五色流焕，朱火金铃，辅翼上真，出幽入冥，招天天恭，摄地地迎，指鬼鬼死，祆魔束形，灵符神杖，威制百精，兴摄群方，与我俱生，万劫之后，以代我形，景为五解，神升上清，承符告命，靡不敬听。
+
+Mountain of the Great Yang, highest essence of the Primordial Beginning, opening heaven and spreading out earth: **sweet bamboo that communicates with the numinous!** Tally clerks on guard command the divine troops; **the five colours stream and shine**, vermilion fire and golden bells. You assist the high perfected, going out of the dark and into the obscure. Summon heaven, and heaven is respectful; draw in earth, and earth comes to meet you. Point at a ghost, and the ghost dies; the uncanny demons are bound in their forms. Numinous talismans, divine staff, **overawe and control the hundred sprites**, rouse and gather all the quarters, live together with me. After ten thousand kalpas, take the place of my body; my image becomes the fivefold release [the meaning of 景为五解 is uncertain], my spirit rises to Highest Clarity. Receive the talisman and announce the command, and none will fail to hear with reverence. (line 216)
+
+![Sealing the Five Emperors into the staff](img/lingbao-sealed-staff.svg)
+
+The staff joins three of the Mysterious Woman's gifts: the Five Talismans of Numinous Treasure (gift 2), sealed with the seal of the five directional lords, and producing the five-coloured light that "communicates with the numinous" and "controls the hundred sprites", which is the name of gift 3. The promise that the staff will "take the place of my body" also recalls the corpse-release talisman of the Song *Inner Secret Writ*, in which "bamboo takes the place of the body" (以竹代身; see `sanhuang_neimiwen_seal_chapters.md`, scroll III).
+
+[The visualization gives each emperor his own number: the Azure Emperor nine knocks of the teeth and nine layers of light, the Red three, the Yellow twelve, the White seven, the Black five. These are the "breaths" of their heavens in the *Five Talismans* (section 7.4), where the centre's number is not given.]
+
+### 8.5 The seal manual that does survive
+
+The one detailed seal manual in this collection belongs to the Writ of the Three Sovereigns. In the Song *Inner Secret Writ*, the three seals of the Sovereigns are cut from "the heart of a jujube tree struck by lightning, or else the wood of a cart axle", the Heavenly Sovereign's seal four inches by three (`太清金阙玉华仙书八极神章三皇内秘文.txt`, line 123). To use it, the adept writes the name of a ghost on white paper, faces the Gate of Heaven, recites the Heavenly Sovereign's incantation three times, breathes three breaths onto the seal, smears it with cinnabar, calls the ghost's name aloud and stamps the paper: the ghost appears. The same seal stamped on the point of a sword sends the ghost's soldiers to execute a sprite. This is subduing the uncanny and communicating with the numinous in practice; the full translation is in `sanhuang_neimiwen_seal_chapters.md`, scroll I, chapters 3 and 6.
+
+### 8.6 What the seal may have been
+
+No surviving text describes a "seal of the Five Brilliances". The sources gathered here suggest what such a seal would have been and done:
+
+| Element of the name | Where the sources show it |
+|---|---|
+| 五明, the five brilliances | the five-coloured light of the five directions and their lords; the Palace of the Five Brilliances where the Five Ancients oversee transmissions |
+| 制妖, subduing the uncanny | the Yellow God seal stamped in clay against tigers, evil gods and the demon turtle; the Sanhuang seal on the sword |
+| 通灵, communicating with the numinous | the Seal of the Five Stars, at whose approach the spirits of peaks and rivers come to pay court; the Sanhuang seal that makes a ghost appear |
+| all three together | the Seal of the Five Ancients sealing the Five Emperors' talismans into the staff, with five-coloured light streaming over it, "communicating with the numinous" and "controlling the hundred sprites" |
+
+The best guess the texts allow is a seal of the Five Emperors of the five directions, whose light, like the Lingbao staff's, gives its bearer command over sprites and a hearing among spirits. It stays a guess.
+
+---
+
 ## Sources in this collection
 
 | Text | File in dzg2.0 |
@@ -764,5 +845,13 @@ In this account the Mysterious Woman is the Yellow Emperor's teacher of the elix
 | 五岳真形序论 | `道藏/正统道藏正一部/五岳真形序论.txt` |
 | 太上灵宝五符序 | `道藏/正统道藏洞玄部/神符类/太上灵宝五符序.txt`: the Yellow Emperor, Emperor Ku and Yu line 4, Helü and Confucius line 5, the Five Emperors lines 16–20, the offering lines 222–235, talismans and entering the mountains lines 239–254, the Yellow Emperor's journey line 273, the five sprouts lines 270–278 |
 | 隋书, astronomical treatise (names of the Five Emperors and 耀魄宝) | `史藏/正史/隋书.txt`, lines 1965 and 1973 |
+| 灵宝无量度人上品妙经 (the five brilliances; the Palace of the Five Brilliances) | `道藏/正统道藏洞真部/本文类/灵宝无量度人上品妙经.txt`, lines 2264 and 3179 |
+| 混元圣记 (Laozi's face and fan) | `道藏/正统道藏洞神部/谱箓类/混元圣记.txt`, lines 373 and 590 |
+| 道法会元 (the Five Ancients' palace; the lower Cinnabar Field) | `道藏/正统道藏正一部/道法会元.txt`, lines 640 and 4882–4883 |
+| 灵宝领教济度金书 (the fan of the five brilliances) | `道藏/正统道藏洞玄部/威仪类/灵宝领教济度金书.txt`, line 1112 |
+| 抱朴子内篇 (the Yellow God seal) | `道藏/正统道藏太清部/抱朴子内篇.txt`, line 593 |
+| 太上无极大道自然真一五称符上经 (the Five Stars seal; the twenty-four charts) | `道藏/正统道藏洞神部/神符类/太上无极大道自然真一五称符上经.txt`, lines 81 and 84 |
+| 太上洞玄灵宝授度仪 (the sealed staff) | `道藏/正统道藏洞玄部/威仪类/太上洞玄灵宝授度仪.txt`, lines 202–216 |
+| 太清金阙玉华仙书八极神章三皇内秘文 (the Sanhuang seals) | `道藏/正统道藏洞神部/方法类/太清金阙玉华仙书八极神章三皇内秘文.txt`, lines 32 and 122–123 |
 | 云笈七签, scroll 79 | `道藏/正统道藏太玄部/云笈七签.txt`: the Queen Mother and Emperor Wu lines 11972–11984, Ge Hong and Zheng Yin lines 11986–11988, the Yellow Emperor's appointments line 11997, Bao Jing line 12003 |
 | 抱朴子内篇 | `道藏/正统道藏太清部/抱朴子内篇.txt`, lines 395, 563, 626 |
