@@ -8,7 +8,8 @@ The collection centres on thunder rites (雷法), talismans (符), exorcism, and
 - both versions of the *Shangqing lingbao dafa* (上清灵宝大法);
 - the *Duren jing* (灵宝无量度人上品妙经), the opening scripture of the Canon, in 61 scrolls;
 - the *Wushang biyao* (无上秘要), a sixth-century Daoist encyclopedia;
-- Tao Hongjing's *Chart of the Ranks of the Perfected* (洞玄灵宝真灵位业图).
+- Tao Hongjing's *Chart of the Ranks of the Perfected* (洞玄灵宝真灵位业图);
+- the *Yunji qiqian* (云笈七签), the Northern Song encyclopedia of Daoism, in 122 scrolls.
 
 ## Source
 
@@ -96,6 +97,12 @@ All source texts come from the **Daizhige 2.0 corpus (殆知阁 2.0)**, publishe
 | [jiutian_shengshen_zhangjing](translations/main/jiutian_shengshen_zhangjing.md) | 洞玄灵宝自然九天生神章经 | 6,447 | [正统道藏洞玄部/本文类/洞玄灵宝自然九天生神章经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%8E%84%E9%83%A8/%E6%9C%AC%E6%96%87%E7%B1%BB/%E6%B4%9E%E7%8E%84%E7%81%B5%E5%AE%9D%E8%87%AA%E7%84%B6%E4%B9%9D%E5%A4%A9%E7%94%9F%E7%A5%9E%E7%AB%A0%E7%BB%8F.txt) |
 | [duren_jing](translations/main/duren_jing.md) | 灵宝无量度人上品妙经 | 447,561 | [正统道藏洞真部/本文类/灵宝无量度人上品妙经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%9C%9F%E9%83%A8/%E6%9C%AC%E6%96%87%E7%B1%BB/%E7%81%B5%E5%AE%9D%E6%97%A0%E9%87%8F%E5%BA%A6%E4%BA%BA%E4%B8%8A%E5%93%81%E5%A6%99%E7%BB%8F.txt) |
 | [wushang_biyao](translations/main/wushang_biyao.md) | 无上秘要 | 299,455 | [正统道藏太平部/无上秘要.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E5%A4%AA%E5%B9%B3%E9%83%A8/%E6%97%A0%E4%B8%8A%E7%A7%98%E8%A6%81.txt) |
+
+### Encyclopedia
+
+| Translation | Chinese title | Characters | Source file in dzg2.0 |
+|---|---|---:|---|
+| [yunji_qiqian](translations/main/yunji_qiqian.md) | 云笈七签 | 1,029,504 | [正统道藏太玄部/云笈七签.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E5%A4%AA%E7%8E%84%E9%83%A8/%E4%BA%91%E7%AC%88%E4%B8%83%E7%AD%BE.txt) |
 
 ## Running the pipeline
 
