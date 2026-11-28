@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 800" width="860" height="800" font-family="Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a2f1c"/>
+    </marker>
+  </defs>
+  <rect width="860" height="800" fill="#fbf8f1"/>
+  <text x="430" y="32" text-anchor="middle" font-size="19" fill="#24211c" font-weight="bold">The six gifts of the Mysterious Woman, and what became of them</text>
+
+  <rect x="250" y="50" width="360" height="56" rx="6" fill="#8a2f1c"/>
+  <text x="430" y="74" text-anchor="middle" font-size="17" fill="#fbf8f1">九天玄女 · the Mysterious Woman</text>
+  <text x="430" y="95" text-anchor="middle" font-size="12.5" fill="#fbf8f1">"I come with the teaching of the Grand Emperor"</text>
+  <line x1="430" y1="107" x2="430" y2="128" stroke="#8a2f1c" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="250" y="130" width="360" height="42" rx="6" fill="#fff" stroke="#24211c" stroke-width="1.4"/>
+  <text x="430" y="157" text-anchor="middle" font-size="16" fill="#24211c">黄帝 the Yellow Emperor, against Chiyou</text>
+
+  <text x="215" y="208" text-anchor="middle" font-size="16" fill="#8a2f1c">TIME AND THE BATTLEFIELD</text>
+  <text x="645" y="208" text-anchor="middle" font-size="16" fill="#8a2f1c">MOUNTAINS AND SPIRITS</text>
+  <path d="M280 172 Q 215 175 215 192" fill="none" stroke="#8a2f1c" stroke-width="1.6"/>
+  <path d="M580 172 Q 645 175 645 192" fill="none" stroke="#8a2f1c" stroke-width="1.6"/>
+
+  <g font-size="12.5" fill="#24211c">
+    <!-- left column -->
+    <rect x="30" y="222" width="370" height="160" fill="#fff" stroke="#24211c" stroke-width="1.3"/>
+    <text x="45" y="246" font-size="15">5 · 太一十精四神胜负握机之图</text>
+    <text x="45" y="266" fill="#6d665a">charts of the Great One, Ten Essences and Four Spirits,</text>
+    <text x="45" y="282" fill="#6d665a">for grasping the pivot of victory and defeat</text>
+    <text x="45" y="306">→ the Taiyi board: Taiyi as ruler, ten essences,</text>
+    <text x="45" y="322">   eight gates; 24-year cycle (太乙金镜式经) · ch. 3</text>
+    <text x="45" y="344">→ the Woqi formation: eight around one, the general</text>
+    <text x="45" y="360">   holding the pivot; drums and gongs (握奇经) · ch. 2</text>
+
+    <rect x="30" y="394" width="370" height="140" fill="#fff" stroke="#24211c" stroke-width="1.3"/>
+    <text x="45" y="418" font-size="15">4 · 五阴五阳遁元(甲)之式</text>
+    <text x="45" y="438" fill="#6d665a">the board of the five yin and five yang</text>
+    <text x="45" y="454" fill="#6d665a">for concealing the Origin (the Jia)</text>
+    <text x="45" y="478">→ the Dunjia board: Jia hidden under 戊, nine stars,</text>
+    <text x="45" y="494">   eight gates, three marvels (太白阴经, 遁甲符应经) · ch. 4</text>
+    <text x="45" y="516">→ "Dunjia is the method of the Mysterious Woman"</text>
+
+    <rect x="30" y="546" width="370" height="140" fill="#fff" stroke="#24211c" stroke-width="1.3"/>
+    <text x="45" y="570" font-size="15">1 · 六甲六壬兵信之符</text>
+    <text x="45" y="590" fill="#6d665a">talismans of military credence of the Six Jia and Six Ren</text>
+    <text x="45" y="614">→ the Liuren board, "the Mysterious Woman's board":</text>
+    <text x="45" y="630">   four lessons, three transmissions (太白阴经) · ch. 5</text>
+    <text x="45" y="652">→ the Six Jia talismans of Numinous Flight,</text>
+    <text x="45" y="668">   given together with the Five Peaks charts · ch. 6.1</text>
+
+    <!-- right column -->
+    <rect x="460" y="222" width="370" height="160" fill="#fff" stroke="#24211c" stroke-width="1.3"/>
+    <text x="475" y="246" font-size="15">2 · 灵宝五帝(五符)策使鬼神之书</text>
+    <text x="475" y="266" fill="#6d665a">the writ of the Five Emperors (Five Talismans) of</text>
+    <text x="475" y="282" fill="#6d665a">Numinous Treasure, for commanding ghosts and spirits</text>
+    <text x="475" y="306">→ 太上灵宝五符序: Emperor Ku, Yu, Helü's theft,</text>
+    <text x="475" y="322">   the five emperors in the cycle of the phases · ch. 7</text>
+    <text x="475" y="344">→ Huangdi receives the Golden Elixir from Xuannü</text>
+    <text x="475" y="360">   on Mount Wangwu</text>
+
+    <rect x="460" y="394" width="370" height="140" fill="#fff" stroke="#24211c" stroke-width="1.3"/>
+    <text x="475" y="418" font-size="15">6 · 五兵(五岳)河图策精之诀</text>
+    <text x="475" y="438" fill="#6d665a">instructions of the Five Weapons (Five Peaks) and</text>
+    <text x="475" y="454" fill="#6d665a">the River Chart, on the essence of the lots</text>
+    <text x="475" y="478">→ the True Forms of the Five Peaks: map and script,</text>
+    <text x="475" y="494">   passports to the mountain lords (五岳古本真形图) · ch. 6</text>
+    <text x="475" y="516">→ ranked by Ge Hong beside the Writ of the Three Sovereigns</text>
+
+    <rect x="460" y="546" width="370" height="140" fill="#f1e6d8" stroke="#8a2f1c" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="475" y="570" font-size="15">3 · 制妖通灵五明之印</text>
+    <text x="475" y="590" fill="#6d665a">the seal of the Five Brilliances, subduing the uncanny</text>
+    <text x="475" y="606" fill="#6d665a">and communicating with the numinous</text>
+    <text x="475" y="630">→ no manual survives; nearest: the Five Ancients' seal</text>
+    <text x="475" y="646">   on the Lingbao staff, five lights streaming · ch. 8</text>
+    <text x="475" y="668">→ the Sanhuang seals: the one seal manual that survives</text>
+  </g>
+
+  <g font-size="13.5" fill="#24211c">
+    <text x="30" y="722">帝画之，遂灭蚩尤。 "The Emperor drew it out, and so destroyed Chiyou."</text>
+    <text x="30" y="746">吉凶成败在乎道，不在乎符。 "Good or bad fortune, success or failure, lie in the Way, not in the talisman."</text>
+    <text x="30" y="770" font-size="12" fill="#6d665a">Gift numbers follow the order of the list in 墉城集仙录; alternative readings of the 云笈七签 in brackets.</text>
+  </g>
+</svg>

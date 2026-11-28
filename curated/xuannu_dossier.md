@@ -1,6 +1,6 @@
 # The Gifts of the Mysterious Woman (九天玄女): A Dossier
 
-This dossier collects what the texts say about the gifts the Mysterious Woman of the Nine Heavens gave to the Yellow Emperor (黄帝) for his war against Chiyou (蚩尤), and reconstructs the methods behind them from the technical manuals that survive. It covers the formation charts of the *Woqi jing* (握奇经), the three divination boards (三式) behind the gifts: Taiyi (太乙), Dunjia (遁甲) and Liuren (六壬), the board the Tang sources call "the Mysterious Woman's board", the Charts of the True Forms of the Five Peaks (五岳真形图), the Five Talismans of Numinous Treasure (灵宝五符), and a search for the Seal of the Five Brilliances (五明之印), which has no surviving manual.
+This dossier collects what the texts say about the gifts the Mysterious Woman of the Nine Heavens gave to the Yellow Emperor (黄帝) for his war against Chiyou (蚩尤), and reconstructs the methods behind them from the technical manuals that survive. It covers the formation charts of the *Woqi jing* (握奇经), the three divination boards (三式) behind the gifts: Taiyi (太乙), Dunjia (遁甲) and Liuren (六壬), the board the Tang sources call "the Mysterious Woman's board", the Charts of the True Forms of the Five Peaks (五岳真形图), the Five Talismans of Numinous Treasure (灵宝五符), and a search for the Seal of the Five Brilliances (五明之印), which has no surviving manual. A closing chapter looks at the gifts as a whole.
 
 All translations in this dossier are new. Chinese quotations follow the files of the [dzg2.0 corpus](https://github.com/qinxiaozhi/dzg2.0); paths and line numbers refer to it.
 
@@ -818,6 +818,86 @@ No surviving text describes a "seal of the Five Brilliances". The sources gather
 | all three together | the Seal of the Five Ancients sealing the Five Emperors' talismans into the staff, with five-coloured light streaming over it, "communicating with the numinous" and "controlling the hundred sprites" |
 
 The best guess the texts allow is a seal of the Five Emperors of the five directions, whose light, like the Lingbao staff's, gives its bearer command over sprites and a hearing among spirits. It stays a guess.
+
+---
+
+## 9. The gifts as a whole
+
+![The six gifts of the Mysterious Woman](img/six-gifts-overview.svg)
+
+### 9.1 Two halves of one war
+
+Read against the surviving manuals, the Mysterious Woman's list falls into two halves.
+
+**Time and the battlefield.** Three of the gifts are the "Three Boards" (三式), and a fourth is the formation that puts them to work:
+
+| Board | What it reckons | Unit of time | What it decides |
+|---|---|---|---|
+| Taiyi (ch. 3) | the ruler Taiyi and his ten essences moving through eight palaces | years and eras, a 24-year round | the fortune of states and campaigns; host against guest |
+| Dunjia (ch. 4) | the hidden Jia, the stars, gates and marvels | configurations of five days, hours | which direction to march or hide in at a given hour |
+| Liuren (ch. 5) | the monthly general over the hour; four lessons, three transmissions | the moment of casting | how a particular matter begins, develops and ends |
+| Woqi (ch. 2) | eight formations around the general's reserve | the moment of battle | regular and irregular, signalled by drum and gong |
+
+The manuals use them together. Wang Ximing's Taiyi manual tells the reader, once the Taiyi generals are placed, to "lay out the Liuren board … to know the Heavenly One's division of success and failure"; the Dunjia talisman of the Tang manual is inscribed "The Heavenly One before, the Great One behind". The boards answer the question of *when* and *where*; the formation answers *how*.
+
+**Mountains and spirits.** The other gifts work in the unseen world: the Five Talismans command ghosts and spirits, the True Forms of the Five Peaks bring the mountain lords out to meet their bearer, and the seal "subdues the uncanny and communicates with the numinous". In the story this half is not an extra. Chiyou's army is made of spirits:
+
+> 蚩尤驱魑魅杂妖以为阵，雨师风伯以为卫，应龙蓄水以征于帝。
+
+Chiyou drove goblins and assorted demons to form his ranks, with the Master of Rain and the Earl of Wind as his guard, and the Responding Dragon stored up water to attack the Emperor.
+
+Against such an enemy the Emperor needs both: boards to choose the hour and the direction, and talismans, charts and a seal to command the spirits on the field.
+
+### 9.2 One map of the world
+
+The gifts share a single map of space and time, built from a few numbers:
+
+| Number | Where it appears in the dossier |
+|---|---|
+| **5** | the Five Emperors and their talismans; the Five Peaks; the five colours of the Five Brilliances; the five generals of Taiyi; the five yin and five yang stems |
+| **8** | the eight formations of the Woqi; the eight gates of Taiyi and Dunjia; the eight trigrams; the Eight Scribes of the Sanhuang tradition |
+| **9** | the nine palaces of the Luoshu, kept by Dunjia and shifted by one place in Taiyi; the nine stars; the nine breaths of the Azure Emperor |
+| **12** | the twelve branches and twelve monthly generals of Liuren; the twelve generals around the Noble Person; the twelve knocks for the Yellow Emperor of the centre |
+
+A gate, a star, a colour or a mountain is always also a direction and a season, so a single board can be read for war, for travel into the mountains, or for the body's own palaces, as the thunder rites do with the Palace of the Five Brilliances.
+
+### 9.3 How such things were handed on
+
+Almost every source in the dossier hedges its gift with rules of secrecy:
+
+- The *Dragon-Head Scripture*: "If you cannot practise it, bury it beneath a famous mountain, below the third spring."
+- The *Golden Casket and Jade Crossbar*: "Keep it secret. If one is not the right person, the Way does not move in vain."
+- The Queen Mother on the True Forms: pass it on "to one person every forty years"; to give it to the wrong person "is called leaking the Way of Heaven".
+- Ge Hong on the Five Peaks and the Writ of the Three Sovereigns: "passed on once in forty years, with a covenant sealed in blood".
+- The oaths for the Five Peaks charts: kept "until the term of five times eight is complete", the "five times eight" of the Sanhuang ordination.
+- The *Five Talismans*: Helü seized a book "not opened to him by transmission", and lost his kingdom.
+
+The forty-year rule that runs through the Writ of the Three Sovereigns runs through the Mysterious Woman's gifts as well.
+
+### 9.4 The Mysterious Woman in the sources
+
+| Source | Age | How she appears |
+|---|---|---|
+| *The Yellow Emperor Asks the Mysterious Woman about Warfare* (fragments) | Han | a woman with a human head and a bird's body, who teaches the Emperor to strike from the Nine Heavens onto the Nine Earths |
+| *Five Talismans of Numinous Treasure* | early Lingbao | on Mount Wangwu she gives the Yellow Emperor the scripture of the Golden Liquid and the Nine-Times-Cycled Elixir |
+| *Taibai yinjing* | Tang, 759 | maker of the Liuren board, "the Mysterious Woman's board" |
+| *Huangdi longshou jing* | Daoist Canon | the Yellow Emperor's last words: "I received this scripture from the Mysterious Woman" |
+| *Yongcheng jixian lu* | 913 | the Yellow Emperor's teacher, who descends on a cinnabar phoenix and gives the six gifts |
+| *Liuyin dongwei dunjia zhenjing* | Daoist Canon | "Dunjia is the method of the Mysterious Woman"; spells end "by the statutes of the Mysterious Woman of the Nine Heavens" |
+
+Across a thousand years she is the same figure: the teacher who arrives when the Emperor has failed by force, and who gives him methods rather than victories.
+
+### 9.5 Legend and history
+
+The texts that make up the dossier come from many ages: Han fragments, Ge Hong in the fourth century, the early Lingbao scriptures and Lu Xiujing in the fifth, the Tang manuals of the eighth, Du Guangting at the start of the tenth, the Song Dunjia manual of the eleventh. The Qing editors of the *Siku quanshu* called the attribution of Liuren to the Yellow Emperor and the Mysterious Woman "groundless", while granting that the art "is not something a later diviner could have invented". The Song preface itself traces Dunjia through Fenghou, Taigong and Zhang Liang. Du Guangting's list of six gifts reads like a catalogue of the methods a Tang Daoist and strategist would have known, gathered into a single moment of revelation at the foot of Mount Tai.
+
+### 9.6 The last word
+
+The sources that hand down these powers also limit them. The *Woqi jing* ends its verses on formations with the *Daodejing*: "One who delights in killing will not achieve his aims in the world." Li Quan, after telling how the talisman came out of the river in a tortoise's mouth, adds: "Good or bad fortune, success or failure, lie in the Way, not in the talisman." And in the biography itself, after all the boards, charts, talismans and seals have been listed, the decisive act is a short one:
+
+> 帝画之，遂灭蚩尤。
+
+The Emperor drew it out, and so destroyed Chiyou.
 
 ---
 
