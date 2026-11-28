@@ -2,78 +2,322 @@
   "root": "../dzg2.0/道藏",
   "sets": {
     "pilot": [
-      {"id": "leifa_yixuan_pian", "path": "正统道藏正一部/雷法议玄篇.txt"},
-      {"id": "daofa_huiyuan_juan002", "path": "正统道藏正一部/道法会元.txt", "start_line": 246, "end_line": 340}
+      {
+        "id": "leifa_yixuan_pian",
+        "path": "正统道藏正一部/雷法议玄篇.txt"
+      },
+      {
+        "id": "daofa_huiyuan_juan002",
+        "path": "正统道藏正一部/道法会元.txt",
+        "start_line": 246,
+        "end_line": 340
+      }
     ],
     "thunder": [
-      {"id": "daofa_huiyuan", "path": "正统道藏正一部/道法会元.txt"},
-      {"id": "fahai_yizhu", "path": "正统道藏太平部/法海遗珠.txt"},
-      {"id": "shangqing_lingbao_dafa_song", "path": "正统道藏正一部/上清灵宝大法（宋）.txt"},
-      {"id": "shangqing_lingbao_dafa_jin_yunzhong", "path": "正统道藏正一部/上清灵宝大法（宋金尤中）.txt"},
-      {"id": "lingbao_duren_shangjing_dafa", "path": "正统道藏洞真部/方法类/灵宝无量度人上经大法.txt"},
-      {"id": "shenxiao_zishu_dafa", "path": "正统道藏正一部/高上神霄玉清真王紫书大法.txt"},
-      {"id": "zhuguo_jiumin_zongzhen_miyao", "path": "正统道藏正一部/太上助国救民总真秘要.txt"},
-      {"id": "sandong_shenzhou", "path": "正统道藏洞真部/本文类/太上三洞神咒.txt"},
-      {"id": "qingwei_yuanjiang_dafa", "path": "正统道藏洞真部/方法类/清微元降大法.txt"},
-      {"id": "qingwei_zhaifa", "path": "正统道藏洞真部/方法类/清微斋法.txt"},
-      {"id": "qingwei_shenlie_mifa", "path": "正统道藏洞真部/方法类/清微神烈秘法.txt"},
-      {"id": "qingwei_danjue", "path": "正统道藏洞真部/众术类/清微丹诀.txt"},
-      {"id": "qingwei_xianpu", "path": "正统道藏洞真部/谱箓类/清微仙谱.txt"},
-      {"id": "qingwei_xuanshu_zougao_yi", "path": "正统道藏洞真部/威仪类/清微玄枢奏告仪.txt"},
-      {"id": "shangqing_tianxin_zhengfa", "path": "正统道藏洞玄部/方法类/上清天心正法.txt"},
-      {"id": "shangqing_beiji_tianxin_zhengfa", "path": "正统道藏洞玄部/方法类/上清北极天心正法.txt"},
-      {"id": "beidi_fumo_shenzhou_miaojing", "path": "正统道藏正一部/太上元始天尊说北帝伏魔神咒妙经.txt"},
-      {"id": "beidi_fumo_jianfa_jiantan_yi", "path": "正统道藏正一部/北帝伏魔经法建坛仪.txt"},
-      {"id": "leifa_yixuan_pian", "path": "正统道藏正一部/雷法议玄篇.txt"},
-      {"id": "yushu_baojing", "path": "正统道藏洞真部/本文类/九天应元雷声普化天尊玉枢宝经.txt"},
-      {"id": "yushu_baojing_jizhu", "path": "正统道藏洞真部/玉诀类/九天应元雷声普化天尊玉枢宝经集注.txt"},
-      {"id": "yushu_baochan", "path": "正统道藏洞真部/威仪类/九天应元雷声普化天尊玉枢宝忏.txt"},
-      {"id": "leiting_yushu_youzui_fachan", "path": "正统道藏洞真部/威仪类/雷霆玉枢宥罪法忏.txt"},
-      {"id": "leiting_yujing", "path": "正统道藏洞真部/本文类/无上九霄玉清大梵紫微玄都雷霆玉经.txt"},
-      {"id": "chaotian_xielei_zhenjing", "path": "正统道藏洞真部/本文类/太上说朝天谢雷真经.txt"},
-      {"id": "guandou_zhongxiao_wulei_mifa", "path": "正统道藏洞玄部/众术类/贯斗忠孝五雷武侯秘法.txt"},
-      {"id": "qingxuan_leiling_jing", "path": "正统道藏正一部/太上说青玄雷令法行因地妙经.txt"},
-      {"id": "fenglei_yubu_zhimo_shenzhou_jing", "path": "正统道藏洞玄部/本文类/太上洞玄三洞开天风雷禹步制魔神咒经.txt"},
-      {"id": "yunlei_tiantong_yinfan_xianjing", "path": "正统道藏洞神部/本文类/太上泰清皇老帝君运雷天童隐梵仙经.txt"},
-      {"id": "nvqing_guilv", "path": "正统道藏洞神部/戒律类/女青鬼律.txt"},
-      {"id": "shangqing_gusui_lingwen_guilv", "path": "正统道藏洞玄部/戒律类/上清骨髓灵文鬼律.txt"}
+      {
+        "id": "daofa_huiyuan",
+        "path": "正统道藏正一部/道法会元.txt"
+      },
+      {
+        "id": "fahai_yizhu",
+        "path": "正统道藏太平部/法海遗珠.txt"
+      },
+      {
+        "id": "shangqing_lingbao_dafa_song",
+        "path": "正统道藏正一部/上清灵宝大法（宋）.txt"
+      },
+      {
+        "id": "shangqing_lingbao_dafa_jin_yunzhong",
+        "path": "正统道藏正一部/上清灵宝大法（宋金尤中）.txt"
+      },
+      {
+        "id": "lingbao_duren_shangjing_dafa",
+        "path": "正统道藏洞真部/方法类/灵宝无量度人上经大法.txt"
+      },
+      {
+        "id": "shenxiao_zishu_dafa",
+        "path": "正统道藏正一部/高上神霄玉清真王紫书大法.txt"
+      },
+      {
+        "id": "zhuguo_jiumin_zongzhen_miyao",
+        "path": "正统道藏正一部/太上助国救民总真秘要.txt"
+      },
+      {
+        "id": "sandong_shenzhou",
+        "path": "正统道藏洞真部/本文类/太上三洞神咒.txt"
+      },
+      {
+        "id": "qingwei_yuanjiang_dafa",
+        "path": "正统道藏洞真部/方法类/清微元降大法.txt"
+      },
+      {
+        "id": "qingwei_zhaifa",
+        "path": "正统道藏洞真部/方法类/清微斋法.txt"
+      },
+      {
+        "id": "qingwei_shenlie_mifa",
+        "path": "正统道藏洞真部/方法类/清微神烈秘法.txt"
+      },
+      {
+        "id": "qingwei_danjue",
+        "path": "正统道藏洞真部/众术类/清微丹诀.txt"
+      },
+      {
+        "id": "qingwei_xianpu",
+        "path": "正统道藏洞真部/谱箓类/清微仙谱.txt"
+      },
+      {
+        "id": "qingwei_xuanshu_zougao_yi",
+        "path": "正统道藏洞真部/威仪类/清微玄枢奏告仪.txt"
+      },
+      {
+        "id": "shangqing_tianxin_zhengfa",
+        "path": "正统道藏洞玄部/方法类/上清天心正法.txt"
+      },
+      {
+        "id": "shangqing_beiji_tianxin_zhengfa",
+        "path": "正统道藏洞玄部/方法类/上清北极天心正法.txt"
+      },
+      {
+        "id": "beidi_fumo_shenzhou_miaojing",
+        "path": "正统道藏正一部/太上元始天尊说北帝伏魔神咒妙经.txt"
+      },
+      {
+        "id": "beidi_fumo_jianfa_jiantan_yi",
+        "path": "正统道藏正一部/北帝伏魔经法建坛仪.txt"
+      },
+      {
+        "id": "leifa_yixuan_pian",
+        "path": "正统道藏正一部/雷法议玄篇.txt"
+      },
+      {
+        "id": "yushu_baojing",
+        "path": "正统道藏洞真部/本文类/九天应元雷声普化天尊玉枢宝经.txt"
+      },
+      {
+        "id": "yushu_baojing_jizhu",
+        "path": "正统道藏洞真部/玉诀类/九天应元雷声普化天尊玉枢宝经集注.txt"
+      },
+      {
+        "id": "yushu_baochan",
+        "path": "正统道藏洞真部/威仪类/九天应元雷声普化天尊玉枢宝忏.txt"
+      },
+      {
+        "id": "leiting_yushu_youzui_fachan",
+        "path": "正统道藏洞真部/威仪类/雷霆玉枢宥罪法忏.txt"
+      },
+      {
+        "id": "leiting_yujing",
+        "path": "正统道藏洞真部/本文类/无上九霄玉清大梵紫微玄都雷霆玉经.txt"
+      },
+      {
+        "id": "chaotian_xielei_zhenjing",
+        "path": "正统道藏洞真部/本文类/太上说朝天谢雷真经.txt"
+      },
+      {
+        "id": "guandou_zhongxiao_wulei_mifa",
+        "path": "正统道藏洞玄部/众术类/贯斗忠孝五雷武侯秘法.txt"
+      },
+      {
+        "id": "qingxuan_leiling_jing",
+        "path": "正统道藏正一部/太上说青玄雷令法行因地妙经.txt"
+      },
+      {
+        "id": "fenglei_yubu_zhimo_shenzhou_jing",
+        "path": "正统道藏洞玄部/本文类/太上洞玄三洞开天风雷禹步制魔神咒经.txt"
+      },
+      {
+        "id": "yunlei_tiantong_yinfan_xianjing",
+        "path": "正统道藏洞神部/本文类/太上泰清皇老帝君运雷天童隐梵仙经.txt"
+      },
+      {
+        "id": "nvqing_guilv",
+        "path": "正统道藏洞神部/戒律类/女青鬼律.txt"
+      },
+      {
+        "id": "shangqing_gusui_lingwen_guilv",
+        "path": "正统道藏洞玄部/戒律类/上清骨髓灵文鬼律.txt"
+      }
     ],
     "talismans": [
-      {"glob": "正统道藏洞玄部/神符类/*.txt"},
-      {"glob": "正统道藏洞真部/神符类/*.txt"},
-      {"glob": "正统道藏洞神部/神符类/*.txt"}
+      {
+        "id": "上清太一金阙玉玺金真纪",
+        "path": "正统道藏洞玄部/神符类/上清太一金阙玉玺金真纪.txt"
+      },
+      {
+        "id": "上清辖落七元符",
+        "path": "正统道藏洞玄部/神符类/上清辖落七元符.txt"
+      },
+      {
+        "id": "上清金母求仙上法",
+        "path": "正统道藏洞玄部/神符类/上清金母求仙上法.txt"
+      },
+      {
+        "id": "太上洞玄灵宝五岳真符",
+        "path": "正统道藏洞玄部/神符类/太上洞玄灵宝五岳真符.txt"
+      },
+      {
+        "id": "太上洞玄灵宝大纲钞",
+        "path": "正统道藏洞玄部/神符类/太上洞玄灵宝大纲钞.txt"
+      },
+      {
+        "id": "太上洞玄灵宝投简符文要诀",
+        "path": "正统道藏洞玄部/神符类/太上洞玄灵宝投简符文要诀.txt"
+      },
+      {
+        "id": "太上洞玄灵宝素灵真符",
+        "path": "正统道藏洞玄部/神符类/太上洞玄灵宝素灵真符.txt"
+      },
+      {
+        "id": "太上灵宝五符序",
+        "path": "正统道藏洞玄部/神符类/太上灵宝五符序.txt"
+      },
+      {
+        "id": "三洞神符记",
+        "path": "正统道藏洞真部/神符类/三洞神符记.txt"
+      },
+      {
+        "id": "上清洞真元经五籍符",
+        "path": "正统道藏洞真部/神符类/上清洞真元经五籍符.txt"
+      },
+      {
+        "id": "上清琼宫灵飞六甲左右上符",
+        "path": "正统道藏洞真部/神符类/上清琼宫灵飞六甲左右上符.txt"
+      },
+      {
+        "id": "太上洞真经洞章符",
+        "path": "正统道藏洞真部/神符类/太上洞真经洞章符.txt"
+      },
+      {
+        "id": "太上秘法镇宅灵符",
+        "path": "正统道藏洞真部/神符类/太上秘法镇宅灵符.txt"
+      },
+      {
+        "id": "洞真太微黄书天帝君石景金阳素经",
+        "path": "正统道藏洞真部/神符类/洞真太微黄书天帝君石景金阳素经.txt"
+      },
+      {
+        "id": "白羽黑翩灵飞玉符",
+        "path": "正统道藏洞真部/神符类/白羽黑翩灵飞玉符.txt"
+      },
+      {
+        "id": "上清丹天三气玉皇六辰飞纲司命大箓",
+        "path": "正统道藏洞神部/神符类/上清丹天三气玉皇六辰飞纲司命大箓.txt"
+      },
+      {
+        "id": "太上无极大道自然真一五称符上经",
+        "path": "正统道藏洞神部/神符类/太上无极大道自然真一五称符上经.txt"
+      },
+      {
+        "id": "太上老君混元三部符",
+        "path": "正统道藏洞神部/神符类/太上老君混元三部符.txt"
+      },
+      {
+        "id": "太上老君说益算神符妙经",
+        "path": "正统道藏洞神部/神符类/太上老君说益算神符妙经.txt"
+      },
+      {
+        "id": "无上三元镇宅灵箓",
+        "path": "正统道藏洞神部/神符类/无上三元镇宅灵箓.txt"
+      }
     ],
     "hierarchy": [
-      {"id": "zhenling_weiye_tu", "path": "正统道藏洞真部/谱箓类/洞玄灵宝真灵位业图.txt"},
-      {"id": "zhongxian_ji_zhenzhong_shu", "path": "正统道藏洞真部/谱箓类/元始上真众仙记 枕中书.txt"},
-      {"id": "laojun_kaitian_jing", "path": "正统道藏续道藏/太上老君开天经.txt"},
-      {"id": "jiutian_shengshen_zhangjing", "path": "正统道藏洞玄部/本文类/洞玄灵宝自然九天生神章经.txt"},
-      {"id": "duren_jing", "path": "正统道藏洞真部/本文类/灵宝无量度人上品妙经.txt"},
-      {"id": "wushang_biyao", "path": "正统道藏太平部/无上秘要.txt"}
+      {
+        "id": "zhenling_weiye_tu",
+        "path": "正统道藏洞真部/谱箓类/洞玄灵宝真灵位业图.txt"
+      },
+      {
+        "id": "zhongxian_ji_zhenzhong_shu",
+        "path": "正统道藏洞真部/谱箓类/元始上真众仙记 枕中书.txt"
+      },
+      {
+        "id": "laojun_kaitian_jing",
+        "path": "正统道藏续道藏/太上老君开天经.txt"
+      },
+      {
+        "id": "jiutian_shengshen_zhangjing",
+        "path": "正统道藏洞玄部/本文类/洞玄灵宝自然九天生神章经.txt"
+      },
+      {
+        "id": "duren_jing",
+        "path": "正统道藏洞真部/本文类/灵宝无量度人上品妙经.txt"
+      },
+      {
+        "id": "wushang_biyao",
+        "path": "正统道藏太平部/无上秘要.txt"
+      }
     ],
     "duren_commentaries": [
-      {"id": "duren_jing_sizhu", "path": "正统道藏洞真部/玉诀类/元始无量度人上品妙经四注.txt"},
-      {"id": "duren_jing_zhu", "path": "正统道藏洞真部/玉诀类/太上洞玄灵宝无量度人上品妙经注.txt"},
-      {"id": "duren_jing_fa", "path": "正统道藏洞真部/玉诀类/太上洞玄灵宝无量度人上品妙经法.txt"}
+      {
+        "id": "duren_jing_sizhu",
+        "path": "正统道藏洞真部/玉诀类/元始无量度人上品妙经四注.txt"
+      },
+      {
+        "id": "duren_jing_zhu",
+        "path": "正统道藏洞真部/玉诀类/太上洞玄灵宝无量度人上品妙经注.txt"
+      },
+      {
+        "id": "duren_jing_fa",
+        "path": "正统道藏洞真部/玉诀类/太上洞玄灵宝无量度人上品妙经法.txt"
+      }
     ],
     "yunji": [
-      {"id": "yunji_qiqian", "path": "正统道藏太玄部/云笈七签.txt"}
+      {
+        "id": "yunji_qiqian",
+        "path": "正统道藏太玄部/云笈七签.txt"
+      }
     ],
     "foundations": [
-      {"id": "taiping_jing", "path": "正统道藏太平部/太平经.txt"},
-      {"id": "taiping_jing_chao", "path": "正统道藏太平部/太平经钞.txt"},
-      {"id": "shangqing_dadong_zhenjing", "path": "正统道藏洞真部/本文类/上清大洞真经.txt"},
-      {"id": "huangting_neijing_yujing_zhu_bai_lvzhong", "path": "正统道藏洞玄部/玉诀类/黄庭内景玉经注（唐白履忠）.txt"},
-      {"id": "chisongzi_zhangli", "path": "正统道藏洞玄部/表奏类/赤松子章历.txt"},
-      {"id": "sandong_zhunang", "path": "正统道藏太平部/三洞珠囊.txt"},
-      {"id": "daojiao_yishu", "path": "正统道藏太平部/道教义枢.txt"},
-      {"id": "xuantian_shangdi_qisheng_lu", "path": "正统道藏洞神部/记传类/玄天上帝启圣录.txt"},
-      {"id": "zhenwu_benzhuan_shenzhou_miaojing_zhu", "path": "正统道藏洞神部/玉诀类/太上说玄天大圣真武本传神咒妙经注.txt"},
-      {"id": "zhouyi_cantong_qi_fahui", "path": "正统道藏太玄部/周易参同契发挥.txt"},
-      {"id": "taishang_ganying_pian", "path": "正统道藏太清部/太上感应篇.txt"}
+      {
+        "id": "taiping_jing",
+        "path": "正统道藏太平部/太平经.txt"
+      },
+      {
+        "id": "taiping_jing_chao",
+        "path": "正统道藏太平部/太平经钞.txt"
+      },
+      {
+        "id": "shangqing_dadong_zhenjing",
+        "path": "正统道藏洞真部/本文类/上清大洞真经.txt"
+      },
+      {
+        "id": "huangting_neijing_yujing_zhu_bai_lvzhong",
+        "path": "正统道藏洞玄部/玉诀类/黄庭内景玉经注（唐白履忠）.txt"
+      },
+      {
+        "id": "chisongzi_zhangli",
+        "path": "正统道藏洞玄部/表奏类/赤松子章历.txt"
+      },
+      {
+        "id": "sandong_zhunang",
+        "path": "正统道藏太平部/三洞珠囊.txt"
+      },
+      {
+        "id": "daojiao_yishu",
+        "path": "正统道藏太平部/道教义枢.txt"
+      },
+      {
+        "id": "xuantian_shangdi_qisheng_lu",
+        "path": "正统道藏洞神部/记传类/玄天上帝启圣录.txt"
+      },
+      {
+        "id": "zhenwu_benzhuan_shenzhou_miaojing_zhu",
+        "path": "正统道藏洞神部/玉诀类/太上说玄天大圣真武本传神咒妙经注.txt"
+      },
+      {
+        "id": "zhouyi_cantong_qi_fahui",
+        "path": "正统道藏太玄部/周易参同契发挥.txt"
+      },
+      {
+        "id": "taishang_ganying_pian",
+        "path": "正统道藏太清部/太上感应篇.txt"
+      }
     ],
     "jidu_jinshu": [
-      {"id": "lingbao_lingjiao_jidu_jinshu", "path": "正统道藏洞玄部/威仪类/灵宝领教济度金书.txt"}
+      {
+        "id": "lingbao_lingjiao_jidu_jinshu",
+        "path": "正统道藏洞玄部/威仪类/灵宝领教济度金书.txt"
+      }
     ]
   }
 }

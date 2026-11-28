@@ -166,8 +166,10 @@ The [`curated/`](curated/) folder holds translations of the surviving scriptures
 | `texts.json` | the named sets of source texts, as paths relative to `root`. An entry may limit a text to a line range (`start_line`/`end_line`) or match several files with `glob` |
 | `glossary.md` | fixed renderings, sent with the instructions in every request |
 | `translations/main/` | the assembled translations, one Markdown file per text |
-| `curated/` | the individually made Writ of the Three Sovereigns translations (not produced by the pipeline) |
+| `curated/` | the individually made Writ of the Three Sovereigns translations and the sayings collection (not produced by the pipeline) |
 | `work/` | chunks, raw per-chunk output and the manifest (not tracked by git) |
+| `build_site.py`, `site_assets/`, `site_titles.json` | the reading-site generator, its stylesheet, script and icon, and the English and Chinese titles shown in the library |
+| `.github/workflows/pages.yml` | builds the site and deploys it to GitHub Pages on every push to `main` |
 
 ### Commands
 
@@ -215,6 +217,22 @@ python -I -X utf8 translate.py submit thunder --tag main --only empty,wrong_lang
 ```
 
 Chunks that are not `done` appear in the assembled file as a marked placeholder.
+
+## Reading site
+
+`build_site.py` turns `translations/main/` and `curated/` into a static website in `site/` (not tracked by git):
+
+```
+pip install markdown
+python -I -X utf8 build_site.py
+python -m http.server --directory site
+```
+
+- The library page lists every text by group. Each text has a contents page and one page per scroll. Consecutive chunks of the same scroll are joined, and scrolls longer than 150,000 characters are split into parts at their section headings.
+- The ☆ beside a paragraph bookmarks it. The bookmarks page lists all bookmarks with notes, and exports or imports them as a JSON file.
+- The last-read paragraph of each text is remembered and offered as a "Continue" link on the library and contents pages.
+- Bookmarks and reading positions are stored in the browser's `localStorage`.
+- Colours follow the system light or dark setting.
 
 ## License
 
