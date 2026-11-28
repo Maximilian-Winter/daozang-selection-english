@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 560" width="780" height="560" font-family="Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif">
+  <rect width="780" height="560" fill="#fbf8f1"/>
+  <text x="390" y="32" text-anchor="middle" font-size="19" fill="#24211c" font-weight="bold">How a True Form is drawn: the conventions of the charts</text>
+  <text x="390" y="54" text-anchor="middle" font-size="13" fill="#8a2f1c">An illustration of the rules given in the text. It is not one of the historical True Forms, whose images are not in the source files.</text>
+
+  <rect x="40" y="75" width="420" height="380" fill="#fffdf7" stroke="#a59d8f" stroke-width="1"/>
+  <!-- black mountain forms: winding, brush-like ridges seen from above -->
+  <g fill="none" stroke="#1d1b18" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M110 330 C 90 260 150 220 140 170 C 132 130 190 110 230 130 C 270 150 250 200 290 210 C 340 222 370 180 400 200 C 430 220 410 280 380 300 C 350 320 360 370 320 390 C 280 410 240 380 210 395 C 170 415 125 380 110 330 Z" stroke-width="7"/>
+    <path d="M175 300 C 165 260 200 240 215 210 C 228 185 262 190 268 225" stroke-width="5"/>
+    <path d="M300 250 C 330 245 345 270 335 300 C 328 322 300 330 290 352" stroke-width="5"/>
+    <path d="M150 180 C 160 160 185 158 195 172" stroke-width="3.5"/>
+    <path d="M360 230 C 372 238 378 252 372 266" stroke-width="3.5"/>
+  </g>
+  <!-- red water sources -->
+  <g fill="none" stroke="#b23a28" stroke-linecap="round" stroke-width="3.2">
+    <path d="M238 300 C 250 320 240 345 258 370 C 270 388 262 410 280 430"/>
+    <path d="M330 175 C 345 160 340 140 360 128 C 375 118 372 100 390 92"/>
+    <path d="M128 250 C 112 245 100 230 82 232 C 66 234 60 222 50 214"/>
+  </g>
+  <!-- yellow dots: cave openings -->
+  <g fill="#d4a017" stroke="#8a6a10" stroke-width="1">
+    <circle cx="238" cy="296" r="6"/>
+    <circle cx="330" cy="178" r="6"/>
+    <circle cx="200" cy="250" r="6"/>
+  </g>
+
+  <!-- legend -->
+  <g font-size="14" fill="#24211c">
+    <line x1="490" y1="110" x2="545" y2="110" stroke="#1d1b18" stroke-width="7" stroke-linecap="round"/>
+    <text x="560" y="106">黑者，山形</text><text x="560" y="124" font-size="12.5" fill="#6d665a">black: the shape of the mountain</text>
+    <line x1="490" y1="170" x2="545" y2="170" stroke="#b23a28" stroke-width="3.2" stroke-linecap="round"/>
+    <text x="560" y="166">赤者，水源</text><text x="560" y="184" font-size="12.5" fill="#6d665a">red: the sources of water</text>
+    <circle cx="517" cy="230" r="6" fill="#d4a017" stroke="#8a6a10"/>
+    <text x="560" y="226">黄点者，洞穴口</text><text x="560" y="244" font-size="12.5" fill="#6d665a">yellow dots: cave openings</text>
+    <text x="560" y="262" font-size="12" fill="#6d665a">(an earlier caption: white)</text>
+  </g>
+  <g font-size="13" fill="#24211c">
+    <text x="490" y="310">画小则丘陵微，画大则陇岫壮。</text>
+    <text x="490" y="330">"Drawn small, the hills are slight;</text>
+    <text x="490" y="348">drawn large, the ridges are mighty."</text>
+    <text x="490" y="378">高下随形，长短取象。</text>
+    <text x="490" y="398">"High and low follow the shape;</text>
+    <text x="490" y="416">long and short take the image." (Ge Hong)</text>
+  </g>
+
+  <g font-size="13.5" fill="#24211c">
+    <text x="40" y="486">五岳真形者，山水之象也。盘曲回转陵阜，形势高下参差……云林玄黄，有如书字之状。</text>
+    <text x="40" y="508">"The True Forms of the Five Peaks are images of mountains and waters: winding hills and turning ridges, high and low</text>
+    <text x="40" y="528">in uneven ranks … clouds and forests, dark and yellow, like written characters." The forms are both map and script.</text>
+  </g>
+</svg>

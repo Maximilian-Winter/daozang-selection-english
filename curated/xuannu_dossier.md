@@ -1,6 +1,6 @@
 # The Gifts of the Mysterious Woman (九天玄女): A Dossier
 
-This dossier collects what the texts say about the gifts the Mysterious Woman of the Nine Heavens gave to the Yellow Emperor (黄帝) for his war against Chiyou (蚩尤), and reconstructs the methods behind them from the technical manuals that survive. It covers the formation charts of the *Woqi jing* (握奇经) and the three divination boards (三式) behind the gifts: Taiyi (太乙), Dunjia (遁甲) and Liuren (六壬), the board the Tang sources call "the Mysterious Woman's board".
+This dossier collects what the texts say about the gifts the Mysterious Woman of the Nine Heavens gave to the Yellow Emperor (黄帝) for his war against Chiyou (蚩尤), and reconstructs the methods behind them from the technical manuals that survive. It covers the formation charts of the *Woqi jing* (握奇经), the three divination boards (三式) behind the gifts: Taiyi (太乙), Dunjia (遁甲) and Liuren (六壬), the board the Tang sources call "the Mysterious Woman's board", and the Charts of the True Forms of the Five Peaks (五岳真形图).
 
 All translations in this dossier are new. Chinese quotations follow the files of the [dzg2.0 corpus](https://github.com/qinxiaozhi/dzg2.0); paths and line numbers refer to it.
 
@@ -522,6 +522,106 @@ The chapter ends with the camp itself laid out as a map of heaven: the ruler und
 
 ---
 
+## 6. The True Forms of the Five Peaks (五岳真形图)
+
+**Sources:** *Dongxuan lingbao wuyue guben zhenxing tu* (洞玄灵宝五岳古本真形图, "The Ancient True Form Charts of the Five Peaks"), with a preface under the name of Dongfang Shuo (东方朔), in the Daoist Canon (`道藏/正统道藏洞玄部/灵图类/洞玄灵宝五岳古本真形图.txt`); *Wuyue zhenxing xulun* (五岳真形序论, "Prefaces and Discussions on the True Forms", `道藏/正统道藏正一部/五岳真形序论.txt`); *Yunji qiqian* scroll 79, which collects the same material (`道藏/正统道藏太玄部/云笈七签.txt`, lines 11955–12010); Ge Hong, *Baopuzi neipian* (抱朴子内篇).
+
+### 6.1 Xuannü's sixth gift
+
+The *Yunji qiqian* reading of the sixth gift is 五岳河图策精之诀, "the instructions of the Five Peaks and the River Chart, on the essence of the counting-lots". Its rare last term, 策精, belongs in the Daoist texts of this collection almost entirely to one story: the scene, told in the *Han Wudi neizhuan* (汉武帝内传) and copied into the *Yunji qiqian*, in which the Queen Mother of the West gives the True Forms of the Five Peaks to Emperor Wu of the Han. There Lady Shangyuan (上元夫人) tells the emperor that the charts alone are useless without twelve further texts, among them "the book of the sixth Wu of the Great Yang for summoning spirits, of Heavenly Light and the essence of the lots" (太阳六戊招神天光策精之书), and she has the "texts of the Six Jia of Numinous Flight, Left and Right, on the essence of the lots" (六甲灵飞左右策精之文) fetched for him. The Five Peaks charts and the Six Jia talismans are given together, as in Xuannü's list (gifts 1 and 6). The *Six Jia Talismans of Numinous Flight* survive in this collection as 上清琼宫灵飞六甲左右上符.
+
+The "River Chart" of the same gift points back to the war: the *Yunji* annals of the Yellow Emperor cite a *River Chart Instructions for Sending out the Army* (河图出军诀), in which "the Yellow Emperor obtained the Queen Mother's military talisman", and the Song Dunjia preface says that "the books of Dunjia come from the River Chart" (section 4.1).
+
+### 6.2 What a True Form is
+
+> 五岳真形者，山水之象也。盘曲回转陵阜，形势高下参差，长短卷舒，波流似于奋笔，锋芒畅乎岭崿。云林玄黄，有如书字之状。是以天真道君下观规矩，拟纵趋向，因如字之韵，而随形而名山焉。
+
+The True Forms of the Five Peaks are images of mountains and waters. Winding and turning, hills and ridges rise and fall in uneven ranks, long and short, rolling and unrolling; the flowing waves are like a brush dashing across the page, and the sharp peaks run free like the tip of the brush. Clouds and forests, dark and yellow, look like written characters. So the Heavenly Perfected Lord of the Way looked down upon their patterns, traced their directions, and following their character-like rhythm, named each mountain after its form.
+
+> 东方朔言：古书五岳真形首目者，乃是神农前世，太上八会群方飞天之书法，殆鸟迹之先代也。
+
+Dongfang Shuo said: The headings of the ancient True Forms of the Five Peaks are the flying celestial script of the Eight Assemblies of the Most High, from the age before the Divine Farmer; they come from before the bird-track writing.
+
+[The "Eight Assemblies" script is the cloud-seal writing that, in the *Yunji* preface on the origin of the teaching, "congealed in the void" and "had nothing to do with Cang Jie's invention" (*Yunji qiqian*, scroll 3, "How the Daoist Teaching Arose").]
+
+> 黑者山形，赤者水源，黄点者洞穴口也。画小则丘陵微，画大则陇岫壮。葛洪谓：高下随形，长短取象。
+
+Black is the shape of the mountain, red is the source of the water, yellow dots are the mouths of caves. Drawn small, the hills are slight; drawn large, the ridges are mighty. Ge Hong says: high and low follow the shape; long and short take the image.
+
+[An earlier caption in the same text reads "white is the mouth of a grotto" (白者，是室穴口也), and adds that the marks for divine herbs and stone chambers were added to the charts later by immortals.]
+
+A True Form is therefore both a map seen from above and a piece of celestial writing. The images themselves are not in the text files of this collection; the chart below shows only the drawing rules.
+
+![How a True Form is drawn](img/true-form-conventions.svg)
+
+### 6.3 The Yellow Emperor's mountains
+
+> 昔黄帝……察四岳并有佐命之山，而南岳独孤峙无辅，乃章祠三天太上道君，命霍山、潜山为储君。奏可。帝乃自造山，躬写形像，连五图之后。拜青城为丈人，署庐山为使者，形皆以次相续，此适始于黄帝耳。
+
+Long ago the Yellow Emperor … saw that four of the Peaks each had mountains to assist them, but the Southern Peak stood alone without a helper. So he sent a memorial to the Lord of the Way, Most High of the Three Heavens, asking that Mount Huo and Mount Qian be made heirs [of the Southern Peak]. The request was granted. **The Emperor then made the mountains himself and drew their forms with his own hand, attaching them after the five charts.** He honoured Qingcheng as the Elder and appointed Lushan as the Envoy, and their forms follow in order. This began with the Yellow Emperor.
+
+The charts therefore number nine: the five Peaks and the four mountains of the Yellow Emperor. Each chart is captioned with its circuit and its region:
+
+| Chart | Circuit | Region |
+|---|---|---|
+| 东岳泰山 Eastern Peak, Tai | 2,000 *li* | Langye |
+| 南岳衡山 Southern Peak, Heng | 2,000 *li* | Changsha |
+| 中岳嵩山 Central Peak, Song | 1,000 *li* | Liyang |
+| 西岳华山 Western Peak, Hua | 4,000 *li* | Huayin |
+| 北岳常山 Northern Peak, Chang (Heng) | 3,000 *li* | Changshan |
+| 霍山 Mount Huo, heir of the Southern Peak | 1,000 *li* | Kuaiji |
+| 潜山 Mount Qian, heir of the Southern Peak | 3,300 *li* | north of Lujiang |
+| 青城山 Mount Qingcheng, the Elder | 2,700 *li* | Shu commandery |
+| 庐山 Mount Lu, the Envoy | 1,100 *li* | south of Lujiang |
+
+### 6.4 The lords who come to meet you
+
+Each chart is a passport. The bearer who enters a mountain realm is met at its border by its lord:
+
+> 东岳泰山君，领群神五千九百人，主治死生，百鬼之主帅也。……诸得佩五岳形，入经山林及诣泰山，君及诸山百川神，皆出境拜迎子也。泰山君服青袍，戴苍碧七称之冠，佩通阳太明之印，乘青龙，从群官来迎子。
+
+The Lord of Mount Tai, the Eastern Peak, commands five thousand nine hundred spirits. He governs death and life and is the commander of the hundred ghosts. … Whoever wears the form of the Five Peaks and passes through mountains and forests or goes to Mount Tai will be met at the border by the Lord and by the spirits of all the mountains and rivers, who bow and welcome you. The Lord of Mount Tai wears an azure robe and a crown of blue-green jade with seven tiers, carries the seal of Penetrating Yang and Great Brightness, rides a green dragon, and comes to meet you with his officials.
+
+And what each form gives its bearer:
+
+> 子有东岳形，令人神安命延，存身长久，入山履川，百芝自聚。子有南岳形，五瘟不加，辟除火光，谋恶我者，返还自伤。子有中岳形，所向惟利，致财巨亿，愿愿克合，不劳身力。子有西岳形，消辟五兵，入刃不伤，山川名神，尊奉司迎。子有北岳形，入水却灾，百毒灭伏，役使蛟龙，长享福禄。子尽有五岳形，横天纵地，弥沦四方，见我欢悦，人神攸同。
+
+If you have the form of the Eastern Peak, your spirit is calm and your life is lengthened; you keep your body long; when you enter mountains and cross rivers, the hundred fungi gather of themselves. If you have the form of the Southern Peak, the five plagues do not touch you, fire is averted, and whoever plots evil against you harms himself instead. If you have the form of the Central Peak, every direction brings profit; wealth comes by the hundred million, every wish is fulfilled without labour. If you have the form of the Western Peak, the five weapons are dispelled, blades enter without wounding, and the famous spirits of mountains and rivers receive you with honour. If you have the form of the Northern Peak, you enter water and calamity turns back, the hundred poisons are subdued, you command the flood dragons and enjoy blessings long. **If you have all five forms, you cross heaven and earth and fill the four quarters; men and spirits alike rejoice to see you.**
+
+![The court of the Five Peaks](img/five-peaks-court.svg)
+
+### 6.5 How the charts came down
+
+The Queen Mother of the West tells Emperor Wu of the Han how the forms were made:
+
+> 上皇清虚元年，三天太上道君下观六合，瞻海河之长短，察丘山之高卑……乃因山源之规矩，睹河岳之盘曲，陵回阜转，山高陇长，周旋逶迤，形似书字。是故因象制名，定实之号，画形秘于玄台，而出为灵真之信。诸仙佩之，皆如传章；道士执之，经行山川，百神群灵，尊奉亲迎。
+
+In the first year of Clear Emptiness of the Highest Sovereign, the Lord of the Way, Most High of the Three Heavens, looked down upon the six directions, surveyed the length of the seas and rivers and examined the height of hills and mountains. … Following the patterns of the mountain sources and observing the windings of the rivers and peaks, the turning ridges and circling hills, the high mountains and long slopes, winding and coiling, **their shapes resembling written characters**, he made names from the images and fixed titles for the realities. He drew the forms and kept them secret on the Dark Terrace, and gave them out as tallies of the numinous and perfected. The immortals wear them like credentials; a Daoist who holds them and travels through mountains and rivers is welcomed in person by the hundred spirits and the host of numina.
+
+She adds the rule of transmission, which is the rule of the Writ of the Three Sovereigns:
+
+> 受之者，四十年传一人；如无其人，八十年可顿受二人。……传非其人，谓之泄天道；得人不传，是为蔽天宝；非限妄传，是谓轻天老；受而不敬，是谓慢天藻。
+
+One who receives it may pass it on to one person every forty years; if there is no such person, after eighty years he may give it to two at once. … To pass it to the wrong person is called leaking the Way of Heaven; to find the right person and not pass it on is called hiding the treasure of Heaven; to pass it on outside the limits is called slighting the Elder of Heaven; to receive it without reverence is called scorning the patterns of Heaven.
+
+Ge Hong ranks it at the top of all Daoist books, with the Writ of the Three Sovereigns:
+
+> 抱朴子曰：余闻郑君言，道书之重者，莫过于三皇文、五岳真形图也。古者仙官至人，尊秘此道，非有仙名者，不可授也。受之四十年一传，传之歃血而盟，委质为约。诸名山五岳，皆有此书，但藏之于石室幽隐之地。应得道者入山，精诚思之，则山神自开山，令人见之。
+
+Master Baopu says: I heard Master Zheng say that of all Daoist books none is weightier than the Writ of the Three Sovereigns and the Charts of the True Forms of the Five Peaks. The immortal officials and perfected people of old held this way in honour and secret; no one without an immortal's name could receive it. It is passed on once in forty years, with a covenant sealed in blood and pledges given. Every famous mountain and each of the Five Peaks has these books, hidden in stone chambers in secluded places. When someone destined to attain the Way enters the mountain and thinks on it with utmost sincerity, the mountain spirit opens the mountain and lets him see them. (`道藏/正统道藏太清部/抱朴子内篇.txt`, line 626)
+
+Elsewhere he gives the practical use: "A superior adept entering the mountains carries the Inner Writ of the Three Sovereigns and the True Forms of the Five Peaks; wherever he goes he can summon the mountain spirits … and the goblins of trees and rocks and the sprites of mountains and rivers dare not come to test him" (line 563).
+
+The *Yunji* chapter keeps the rites of the lineage that Ge Hong received from Zheng Yin: a yearly sacrifice to the chart at midnight, facing west, with rice cakes, dried meat and clear wine; an invocation to the Five Peaks, their heirs, the Elder and the Envoy; and the oaths for giving and receiving the chart, which promise to keep it "until the term of five times eight is complete" (五八有期), the same forty years that the Sanhuang ordination calls "five times eight" (see `dongshen_sanhuang_ordination.md`). Bao Jing (鲍靓), who in the *Yunji* account found the Writ of the Three Sovereigns carved in a cave on Mount Song, adds a last image:
+
+> 西王母紫兰宫室，通画此象，在诸宫墉玉女仙人服衣，皆以此形画之。
+
+In the Purple Orchid Palace of the Queen Mother of the West these images are painted everywhere, and the robes of the jade maidens and immortals of her walled palaces are all painted with these forms.
+
+The "walled palaces" (宫墉) are the Walled City of the *Yongcheng jixian lu*, where Du Guangting placed the Mysterious Woman's biography.
+
+---
+
 ## Sources in this collection
 
 | Text | File in dzg2.0 |
@@ -542,4 +642,7 @@ The chapter ends with the camp itself laid out as a map of heaven: the ruler und
 | 黄帝金匮玉衡经 | `道藏/正统道藏洞真部/众术类/黄帝金匮玉衡经.txt`, line 4 |
 | 六壬大全 (Siku summary; entering the board; stem lodges; war readings) | `易藏/术数/六壬大全.txt`: lines 4, 10–22, 2383–2392 |
 | 太乙金镜式经 (twelve generals; Liuren used with Taiyi) | `易藏/术数/太乙金镜式经.txt`, lines 151–168 |
+| 洞玄灵宝五岳古本真形图 | `道藏/正统道藏洞玄部/灵图类/洞玄灵宝五岳古本真形图.txt`: definition line 5, benefits lines 6–11, the Yellow Emperor's mountains line 12, the lords lines 13–21, celestial script line 22, chart captions lines 40–64, drawing rules lines 65 and 93 |
+| 五岳真形序论 | `道藏/正统道藏正一部/五岳真形序论.txt` |
+| 云笈七签, scroll 79 | `道藏/正统道藏太玄部/云笈七签.txt`: the Queen Mother and Emperor Wu lines 11972–11984, Ge Hong and Zheng Yin lines 11986–11988, the Yellow Emperor's appointments line 11997, Bao Jing line 12003 |
 | 抱朴子内篇 | `道藏/正统道藏太清部/抱朴子内篇.txt`, lines 395, 563, 626 |
