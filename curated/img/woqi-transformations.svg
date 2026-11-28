@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" width="700" height="480" font-family="Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a2f1c"/>
+    </marker>
+  </defs>
+  <rect width="700" height="480" fill="#fbf8f1"/>
+  <text x="350" y="34" text-anchor="middle" font-size="19" fill="#24211c" font-weight="bold">Standing and moving: how the regular become the irregular</text>
+  <text x="165" y="70" text-anchor="middle" font-size="15" fill="#6d665a">STILL · 静则为陈 · the array</text>
+  <text x="535" y="70" text-anchor="middle" font-size="15" fill="#8a2f1c">MOVING · 动则为奇 · the irregular</text>
+
+  <text x="350" y="96" text-anchor="middle" font-size="13.5" fill="#24211c">围绕之义 · the sense of ENCIRCLING</text>
+  <g font-size="14" fill="#24211c" text-anchor="middle">
+    <rect x="40" y="108" width="250" height="60" fill="#fff" stroke="#24211c" stroke-width="1.5"/>
+    <text x="165" y="135" font-size="18">天地前冲</text><text x="165" y="157">front charges of Heaven and Earth</text>
+    <rect x="410" y="108" width="250" height="60" fill="#f1e6d8" stroke="#8a2f1c" stroke-width="1.5"/>
+    <text x="535" y="135" font-size="18">虎翼</text><text x="535" y="157">Tiger's Wings: spreads to advance</text>
+    <line x1="292" y1="138" x2="406" y2="138" stroke="#8a2f1c" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="40" y="180" width="250" height="60" fill="#fff" stroke="#24211c" stroke-width="1.5"/>
+    <text x="165" y="207" font-size="18">风</text><text x="165" y="229">Wind, attached to Heaven</text>
+    <rect x="410" y="180" width="250" height="60" fill="#f1e6d8" stroke="#8a2f1c" stroke-width="1.5"/>
+    <text x="535" y="207" font-size="18">蛇蟠</text><text x="535" y="229">Coiled Snake: coils at both ends</text>
+    <line x1="292" y1="210" x2="406" y2="210" stroke="#8a2f1c" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+
+  <text x="350" y="276" text-anchor="middle" font-size="13.5" fill="#24211c">突击之义 · the sense of SUDDEN STRIKE</text>
+  <g font-size="14" fill="#24211c" text-anchor="middle">
+    <rect x="40" y="288" width="250" height="60" fill="#fff" stroke="#24211c" stroke-width="1.5"/>
+    <text x="165" y="315" font-size="18">天地后冲</text><text x="165" y="337">rear charges of Heaven and Earth</text>
+    <rect x="410" y="288" width="250" height="60" fill="#f1e6d8" stroke="#8a2f1c" stroke-width="1.5"/>
+    <text x="535" y="315" font-size="18">飞龙</text><text x="535" y="337">Flying Dragon: spreads to advance</text>
+    <line x1="292" y1="318" x2="406" y2="318" stroke="#8a2f1c" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="40" y="360" width="250" height="60" fill="#fff" stroke="#24211c" stroke-width="1.5"/>
+    <text x="165" y="387" font-size="18">云</text><text x="165" y="409">Cloud, attached to Earth</text>
+    <rect x="410" y="360" width="250" height="60" fill="#f1e6d8" stroke="#8a2f1c" stroke-width="1.5"/>
+    <text x="535" y="387" font-size="18">翔鸟</text><text x="535" y="409">Soaring Bird: soars from the flanks</text>
+    <line x1="292" y1="390" x2="406" y2="390" stroke="#8a2f1c" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+
+  <text x="350" y="455" text-anchor="middle" font-size="13.5" fill="#24211c">以正合，以奇胜。 "Join battle with the regular; win with the irregular."</text>
+</svg>

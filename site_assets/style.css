@@ -174,3 +174,5 @@ button, .button {
   field-sizing: content;
 }
 .bm-item .remove { margin-top: 0.3rem; font-size: 0.85rem; }
+
+.reader img { display: block; max-width: 100%; height: auto; margin: 1.5rem auto; border-radius: 4px; }

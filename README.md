@@ -17,9 +17,9 @@ The collection centres on thunder rites (雷法), talismans (符), exorcism, and
 
 All source texts come from the **Daizhige 2.0 corpus (殆知阁 2.0)**, published by qinxiaozhi at **[github.com/qinxiaozhi/dzg2.0](https://github.com/qinxiaozhi/dzg2.0)** under the GNU GPL v3. The texts used are in its `道藏` folder, from commit [`42f8944`](https://github.com/qinxiaozhi/dzg2.0/tree/42f8944f29cdb954fd838f4e558441250f0fcc70). Each translation begins with the path of its source file, and the tables below link every translation to that file.
 
-## Curated translations: the Writ of the Three Sovereigns (三皇文)
+## Curated translations
 
-The [`curated/`](curated/) folder holds translations of the surviving scriptures of the Writ of the Three Sovereigns (三皇文) tradition of the Cavern of Spirit (洞神). This was the text Ge Hong called the weightiest of all Daoist books, and the Tang court banned it in the 640s. Each text was translated in full, one at a time, by Claude Opus 5.5, and each comes with an introduction, notes and cross-references to the other texts. The first file also gives the history of the Writ, from Ge Hong and Bao Jing to the Tang ban, with references to the *Baopuzi* and the *Yunji qiqian*.
+The [`curated/`](curated/) folder holds individually made translations. The first four are the surviving scriptures of the Writ of the Three Sovereigns (三皇文) tradition of the Cavern of Spirit (洞神). This was the text Ge Hong called the weightiest of all Daoist books, and the Tang court banned it in the 640s. Each text was translated in full, one at a time, by Claude Opus 5.5, and each comes with an introduction, notes and cross-references to the other texts. The first file also gives the history of the Writ, from Ge Hong and Bao Jing to the Tang ban, with references to the *Baopuzi* and the *Yunji qiqian*.
 
 | Translation | Chinese title | Source file in dzg2.0 |
 |---|---|---|
@@ -27,6 +27,8 @@ The [`curated/`](curated/) folder holds translations of the surviving scriptures
 | [Scripture of the Primal Transformations of the Eight Emperors](curated/dongshen_badi_yuanbian_jing.md) | 洞神八帝元变经 | [正统道藏正一部/洞神八帝元变经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%AD%A3%E4%B8%80%E9%83%A8/%E6%B4%9E%E7%A5%9E%E5%85%AB%E5%B8%9D%E5%85%83%E5%8F%98%E7%BB%8F.txt) |
 | [Scripture of the Wondrous Essence of the Eight Emperors](curated/dongshen_badi_miaojing.md) | 洞神八帝妙精经 | [正统道藏洞神部/本文类/洞神八帝妙精经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%A5%9E%E9%83%A8/%E6%9C%AC%E6%96%87%E7%B1%BB/%E6%B4%9E%E7%A5%9E%E5%85%AB%E5%B8%9D%E5%A6%99%E7%B2%BE%E7%BB%8F.txt) |
 | [The Ordination Rites of the Three Sovereigns](curated/dongshen_sanhuang_ordination.md) | 太上洞神三皇仪, 太上洞神三皇传授仪 | [正统道藏洞神部/威仪类/太上洞神三皇仪.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%A5%9E%E9%83%A8/%E5%A8%81%E4%BB%AA%E7%B1%BB/%E5%A4%AA%E4%B8%8A%E6%B4%9E%E7%A5%9E%E4%B8%89%E7%9A%87%E4%BB%AA.txt), [正统道藏正一部/太上洞神三皇传授仪.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%AD%A3%E4%B8%80%E9%83%A8/%E5%A4%AA%E4%B8%8A%E6%B4%9E%E7%A5%9E%E4%B8%89%E7%9A%87%E4%BC%A0%E6%8E%88%E4%BB%AA.txt) |
+
+[`curated/xuannu_dossier.md`](curated/xuannu_dossier.md) gathers the texts on the gifts the Mysterious Woman of the Nine Heavens (九天玄女) gave the Yellow Emperor, with new translations and charts reconstructed from the surviving manuals. It covers the biography in Du Guangting's *Yongcheng jixian lu*, the formation charts of the *Woqi jing* and the Taiyi board of the *Taiyi jinjing shijing*. Sources: [道藏/正统道藏洞神部/谱箓类/墉城集仙录.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%A5%9E%E9%83%A8/%E8%B0%B1%E7%AE%93%E7%B1%BB/%E5%A2%89%E5%9F%8E%E9%9B%86%E4%BB%99%E5%BD%95.txt), [子藏/兵家/握奇经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E5%AD%90%E8%97%8F/%E5%85%B5%E5%AE%B6/%E6%8F%A1%E5%A5%87%E7%BB%8F.txt), [易藏/术数/太乙金镜式经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E6%98%93%E8%97%8F/%E6%9C%AF%E6%95%B0/%E5%A4%AA%E4%B9%99%E9%87%91%E9%95%9C%E5%BC%8F%E7%BB%8F.txt).
 
 [`curated/sayings.md`](curated/sayings.md) collects short passages from all the translations, each with its Chinese, source and a note.
 
@@ -166,7 +168,7 @@ The [`curated/`](curated/) folder holds translations of the surviving scriptures
 | `texts.json` | the named sets of source texts, as paths relative to `root`. An entry may limit a text to a line range (`start_line`/`end_line`) or match several files with `glob` |
 | `glossary.md` | fixed renderings, sent with the instructions in every request |
 | `translations/main/` | the assembled translations, one Markdown file per text |
-| `curated/` | the individually made Writ of the Three Sovereigns translations and the sayings collection (not produced by the pipeline) |
+| `curated/` | the individually made translations (Writ of the Three Sovereigns, the Xuannü dossier with its charts in `curated/img/`) and the sayings collection, not produced by the pipeline |
 | `work/` | chunks, raw per-chunk output and the manifest (not tracked by git) |
 | `build_site.py`, `site_assets/`, `site_titles.json` | the reading-site generator, its stylesheet, script and icon, and the English and Chinese titles shown in the library |
 | `.github/workflows/pages.yml` | builds the site and deploys it to GitHub Pages on every push to `main` |

@@ -47,6 +47,7 @@ CURATED_FILES = [
     "dongshen_badi_yuanbian_jing",
     "dongshen_badi_miaojing",
     "dongshen_sanhuang_ordination",
+    "xuannu_dossier",
 ]
 
 SCROLL_KEY_RE = re.compile(r"卷(?:之)?([一二三四五六七八九十百千零〇两]+)")
@@ -131,6 +132,7 @@ def render_md(text):
 
 def inline_md(text):
     """Render a single line of Markdown without the surrounding <p>."""
+    text = re.sub(r"^(\d+)\. ", r"\1\\. ", text)
     out = markdown.markdown(text.replace("<", "&lt;"))
     return re.sub(r"^<p>|</p>$", "", out.strip())
 
@@ -213,7 +215,7 @@ def build_text(out, text_id, md_path, kind):
         body = (f'<p class="crumb"><a href="index.html">{html.escape(display)}</a> · {n} of {len(pages)}</p>'
                 f"{nav_html}"
                 f'<h1 class="page-title">{inline_md(page.heading)}</h1>'
-                f'<article class="reader">{render_md(page.text)}</article>'
+                f'<article class="reader">{render_md(page.text).replace(chr(34) + "img/", chr(34) + "../../img/")}</article>'
                 f"{nav_html}")
         attrs = attrs_base + (f' data-page="{n:03d}" data-page-title="{html.escape(plain(page.heading), quote=True)}"'
                               ' class="reading"')
@@ -241,6 +243,7 @@ def build(out):
     (out / "assets").mkdir(parents=True)
     for f in ASSETS.iterdir():
         shutil.copy(f, out / "assets" / f.name)
+    shutil.copytree(CURATED / "img", out / "img")
 
     sets = json.loads((HERE / "texts.json").read_text("utf-8"))["sets"]
     library = []
@@ -261,7 +264,7 @@ def build(out):
              "<p>English translations of Daoist scriptures from the Ming-dynasty Daoist Canon (正统道藏): "
              "thunder rites, talismans, the hierarchies of heaven, and the foundational texts. "
              "Tap the ☆ beside any paragraph to bookmark it; your bookmarks and reading position are saved in this browser.</p>",
-             '<section><h2>Curated: the Writ of the Three Sovereigns (三皇文)</h2><ul class="library">',
+             '<section><h2>Curated translations</h2><ul class="library">',
              "".join(item_html(it) for it in curated), "</ul></section>"]
     for set_title, items in library:
         parts.append(f'<section><h2>{html.escape(set_title)}</h2><ul class="library">')
