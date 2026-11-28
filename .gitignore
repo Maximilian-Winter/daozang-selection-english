@@ -1,0 +1,7 @@
+work/
+translations/pilot_*/
+__pycache__/
+*.tmp
+translation_key.txt
+README_head.md
+README_tail.md
