@@ -28,6 +28,8 @@ The [`curated/`](curated/) folder holds translations of the surviving scriptures
 | [Scripture of the Wondrous Essence of the Eight Emperors](curated/dongshen_badi_miaojing.md) | 洞神八帝妙精经 | [正统道藏洞神部/本文类/洞神八帝妙精经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%A5%9E%E9%83%A8/%E6%9C%AC%E6%96%87%E7%B1%BB/%E6%B4%9E%E7%A5%9E%E5%85%AB%E5%B8%9D%E5%A6%99%E7%B2%BE%E7%BB%8F.txt) |
 | [The Ordination Rites of the Three Sovereigns](curated/dongshen_sanhuang_ordination.md) | 太上洞神三皇仪, 太上洞神三皇传授仪 | [正统道藏洞神部/威仪类/太上洞神三皇仪.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%A5%9E%E9%83%A8/%E5%A8%81%E4%BB%AA%E7%B1%BB/%E5%A4%AA%E4%B8%8A%E6%B4%9E%E7%A5%9E%E4%B8%89%E7%9A%87%E4%BB%AA.txt), [正统道藏正一部/太上洞神三皇传授仪.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%AD%A3%E4%B8%80%E9%83%A8/%E5%A4%AA%E4%B8%8A%E6%B4%9E%E7%A5%9E%E4%B8%89%E7%9A%87%E4%BC%A0%E6%8E%88%E4%BB%AA.txt) |
 
+[`curated/sayings.md`](curated/sayings.md) collects short passages from all the translations, each with its Chinese, source and a note.
+
 ## About the batch translations (`translations/main/`)
 
 - They were made by Claude Sonnet 5.5 (Anthropic) through the Message Batches API. Each text was split into chunks of about 3,000–4,000 characters, which were translated in order.
