@@ -111,6 +111,14 @@ The [`curated/`](curated/) folder holds translations of the surviving scriptures
 | [duren_jing](translations/main/duren_jing.md) | 灵宝无量度人上品妙经 | 447,561 | [正统道藏洞真部/本文类/灵宝无量度人上品妙经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%9C%9F%E9%83%A8/%E6%9C%AC%E6%96%87%E7%B1%BB/%E7%81%B5%E5%AE%9D%E6%97%A0%E9%87%8F%E5%BA%A6%E4%BA%BA%E4%B8%8A%E5%93%81%E5%A6%99%E7%BB%8F.txt) |
 | [wushang_biyao](translations/main/wushang_biyao.md) | 无上秘要 | 299,455 | [正统道藏太平部/无上秘要.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E5%A4%AA%E5%B9%B3%E9%83%A8/%E6%97%A0%E4%B8%8A%E7%A7%98%E8%A6%81.txt) |
 
+### Commentaries on the Duren jing
+
+| Translation | Chinese title | Characters | Source file in dzg2.0 |
+|---|---|---:|---|
+| [duren_jing_sizhu](translations/main/duren_jing_sizhu.md) | 元始无量度人上品妙经四注 | 67,633 | [正统道藏洞真部/玉诀类/元始无量度人上品妙经四注.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%9C%9F%E9%83%A8/%E7%8E%89%E8%AF%80%E7%B1%BB/%E5%85%83%E5%A7%8B%E6%97%A0%E9%87%8F%E5%BA%A6%E4%BA%BA%E4%B8%8A%E5%93%81%E5%A6%99%E7%BB%8F%E5%9B%9B%E6%B3%A8.txt) |
+| [duren_jing_zhu](translations/main/duren_jing_zhu.md) | 太上洞玄灵宝无量度人上品妙经注 | 52,153 | [正统道藏洞真部/玉诀类/太上洞玄灵宝无量度人上品妙经注.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%9C%9F%E9%83%A8/%E7%8E%89%E8%AF%80%E7%B1%BB/%E5%A4%AA%E4%B8%8A%E6%B4%9E%E7%8E%84%E7%81%B5%E5%AE%9D%E6%97%A0%E9%87%8F%E5%BA%A6%E4%BA%BA%E4%B8%8A%E5%93%81%E5%A6%99%E7%BB%8F%E6%B3%A8.txt) |
+| [duren_jing_fa](translations/main/duren_jing_fa.md) | 太上洞玄灵宝无量度人上品经法 | 52,610 | [正统道藏洞真部/玉诀类/太上洞玄灵宝无量度人上品妙经法.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%9C%9F%E9%83%A8/%E7%8E%89%E8%AF%80%E7%B1%BB/%E5%A4%AA%E4%B8%8A%E6%B4%9E%E7%8E%84%E7%81%B5%E5%AE%9D%E6%97%A0%E9%87%8F%E5%BA%A6%E4%BA%BA%E4%B8%8A%E5%93%81%E5%A6%99%E7%BB%8F%E6%B3%95.txt) |
+
 ### Encyclopedia
 
 | Translation | Chinese title | Characters | Source file in dzg2.0 |
@@ -143,7 +151,7 @@ The [`curated/`](curated/) folder holds translations of the surviving scriptures
   ```
   parent/
     dzg2.0/
-    translation_pipeline/   (this repository)
+    daozang-selection-english/   (this repository)
   ```
 
 - An Anthropic API key, either in the `ANTHROPIC_API_KEY` environment variable or in `~/.config/anthropic/translation_key.txt`. The `--key-file` option takes another path.

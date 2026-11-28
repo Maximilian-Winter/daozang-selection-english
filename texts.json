@@ -51,6 +51,11 @@
       {"id": "duren_jing", "path": "正统道藏洞真部/本文类/灵宝无量度人上品妙经.txt"},
       {"id": "wushang_biyao", "path": "正统道藏太平部/无上秘要.txt"}
     ],
+    "duren_commentaries": [
+      {"id": "duren_jing_sizhu", "path": "正统道藏洞真部/玉诀类/元始无量度人上品妙经四注.txt"},
+      {"id": "duren_jing_zhu", "path": "正统道藏洞真部/玉诀类/太上洞玄灵宝无量度人上品妙经注.txt"},
+      {"id": "duren_jing_fa", "path": "正统道藏洞真部/玉诀类/太上洞玄灵宝无量度人上品妙经法.txt"}
+    ],
     "yunji": [
       {"id": "yunji_qiqian", "path": "正统道藏太玄部/云笈七签.txt"}
     ],
