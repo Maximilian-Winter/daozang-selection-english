@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" font-family="Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a2f1c"/>
+    </marker>
+  </defs>
+  <rect width="760" height="520" fill="#fbf8f1"/>
+  <text x="380" y="32" text-anchor="middle" font-size="19" fill="#24211c" font-weight="bold">Four lessons and three transmissions (day jiazi, 登明 over 卯)</text>
+
+  <text x="250" y="70" text-anchor="middle" font-size="15" fill="#8a2f1c">四课 · the four lessons (read right to left)</text>
+  <g fill="#fff" stroke="#24211c" stroke-width="1.4">
+    <rect x="40" y="85" width="100" height="170"/><rect x="145" y="85" width="100" height="170"/><rect x="250" y="85" width="100" height="170"/>
+    <rect x="355" y="85" width="100" height="170" fill="#f1e6d8" stroke="#8a2f1c" stroke-width="2.5"/>
+  </g>
+  <g text-anchor="middle" fill="#24211c">
+    <text x="90" y="108" font-size="12" fill="#6d665a">4th lesson</text><text x="90" y="150" font-size="30">辰</text><text x="90" y="172" font-size="12" fill="#6d665a">earth</text><line x1="60" y1="185" x2="120" y2="185" stroke="#24211c"/><text x="90" y="220" font-size="30">申</text><text x="90" y="242" font-size="12" fill="#6d665a">metal</text>
+    <text x="195" y="108" font-size="12" fill="#6d665a">3rd lesson</text><text x="195" y="150" font-size="30">申</text><text x="195" y="172" font-size="12" fill="#6d665a">metal</text><line x1="165" y1="185" x2="225" y2="185" stroke="#24211c"/><text x="195" y="220" font-size="30">子</text><text x="195" y="242" font-size="12" fill="#6d665a">water · branch</text>
+    <text x="300" y="108" font-size="12" fill="#6d665a">2nd lesson</text><text x="300" y="150" font-size="30">午</text><text x="300" y="172" font-size="12" fill="#6d665a">fire</text><line x1="270" y1="185" x2="330" y2="185" stroke="#24211c"/><text x="300" y="220" font-size="30">戌</text><text x="300" y="242" font-size="12" fill="#6d665a">earth</text>
+    <text x="405" y="108" font-size="12" fill="#8a2f1c">1st lesson</text><text x="405" y="150" font-size="30">戌</text><text x="405" y="172" font-size="12" fill="#6d665a">earth</text><line x1="375" y1="185" x2="435" y2="185" stroke="#24211c"/><text x="405" y="220" font-size="30">甲</text><text x="405" y="242" font-size="12" fill="#6d665a">wood · stem</text>
+  </g>
+  <path d="M440 210 Q 470 175 440 145" fill="none" stroke="#8a2f1c" stroke-width="2.2" marker-end="url(#ar)"/>
+  <text x="476" y="170" font-size="12.5" fill="#8a2f1c">wood</text>
+  <text x="476" y="186" font-size="12.5" fill="#8a2f1c">overcomes</text>
+  <text x="476" y="202" font-size="12.5" fill="#8a2f1c">earth</text>
+
+  <text x="640" y="70" text-anchor="middle" font-size="15" fill="#8a2f1c">三传 · three transmissions</text>
+  <g text-anchor="middle" fill="#24211c">
+    <rect x="565" y="85" width="150" height="62" fill="#fff" stroke="#8a2f1c" stroke-width="2"/>
+    <text x="640" y="113" font-size="22">戌 · 六合</text><text x="640" y="136" font-size="12" fill="#6d665a">initial: upper of 1st lesson</text>
+    <line x1="640" y1="148" x2="640" y2="172" stroke="#8a2f1c" stroke-width="2" marker-end="url(#ar)"/>
+    <rect x="565" y="175" width="150" height="62" fill="#fff" stroke="#8a2f1c" stroke-width="2"/>
+    <text x="640" y="203" font-size="22">午 · 白虎</text><text x="640" y="226" font-size="12" fill="#6d665a">middle: spirit over 戌</text>
+    <line x1="640" y1="238" x2="640" y2="262" stroke="#8a2f1c" stroke-width="2" marker-end="url(#ar)"/>
+    <rect x="565" y="265" width="150" height="62" fill="#fff" stroke="#8a2f1c" stroke-width="2"/>
+    <text x="640" y="293" font-size="22">寅 · 天后</text><text x="640" y="316" font-size="12" fill="#6d665a">final: spirit over 午</text>
+  </g>
+
+  <g font-size="13.5" fill="#24211c">
+    <text x="40" y="300">1st: 甲 lodges in 寅; over 寅 stands 戌. 2nd: over 戌 stands 午.</text>
+    <text x="40" y="320">3rd: over the day branch 子 stands 申. 4th: over 申 stands 辰.</text>
+    <text x="40" y="350">Only one lesson has a clash: in the 1st, the lower 甲 (wood) overcomes</text>
+    <text x="40" y="370">the upper 戌 (earth). 先以下贼上为用: "first take the lower</text>
+    <text x="40" y="390">robbing the upper as the one in use." Its upper spirit 戌 starts the chain.</text>
+    <text x="40" y="420">A lower overcoming an upper is called 重审, "repeated inquiry". The Ming manual</text>
+    <text x="40" y="440">reads it for war: 此时行军，利主不利客, "at this time the defender is favoured,</text>
+    <text x="40" y="460">not the attacker". The three transmissions 戌 午 寅 complete the fire triad.</text>
+  </g>
+  <text x="40" y="500" font-size="12" fill="#6d665a">Rules: 太白阴经, scroll 9, "Setting the Four Lessons"; 六壬大全, "Entering the Board" and "Hexagram Bodies".</text>
+</svg>

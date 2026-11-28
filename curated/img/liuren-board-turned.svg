@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" width="760" height="760" font-family="Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif">
+  <rect width="760" height="760" fill="#fbf8f1"/>
+  <text x="380" y="32" text-anchor="middle" font-size="19" fill="#24211c" font-weight="bold">The board turned: day jiazi (甲子), first month, hour mao (卯)</text>
+  <text x="380" y="56" text-anchor="middle" font-size="13" fill="#6d665a">登明 (亥), general of the first month, is set over the hour 卯. Each cell: heaven spirit · general · earth branch.</text>
+  <rect x="80" y="80" width="150" height="125" fill="#f6ead9" stroke="#24211c" stroke-width="1.4"/>
+  <text x="155" y="120" text-anchor="middle" font-size="27" fill="#24211c">丑 <tspan font-size="14">大吉</tspan></text>
+  <text x="155" y="148" text-anchor="middle" font-size="16" fill="#8a2f1c">天乙 <tspan font-size="13">Noble</tspan></text>
+  <text x="155" y="185" text-anchor="middle" font-size="13" fill="#6d665a">over 巳</text>
+  <rect x="230" y="80" width="150" height="125" fill="#f1e6d8" stroke="#8a2f1c" stroke-width="2.5"/>
+  <text x="305" y="120" text-anchor="middle" font-size="27" fill="#24211c">寅 <tspan font-size="14">功曹</tspan></text>
+  <text x="305" y="148" text-anchor="middle" font-size="16" fill="#24211c">天后 <tspan font-size="13">Empress</tspan></text>
+  <text x="305" y="185" text-anchor="middle" font-size="13" fill="#6d665a">over 午</text>
+  <rect x="380" y="80" width="150" height="125" fill="#fff" stroke="#24211c" stroke-width="1.4"/>
+  <text x="455" y="120" text-anchor="middle" font-size="27" fill="#24211c">卯 <tspan font-size="14">太冲</tspan></text>
+  <text x="455" y="148" text-anchor="middle" font-size="16" fill="#24211c">太阴 <tspan font-size="13">Great Yin</tspan></text>
+  <text x="455" y="185" text-anchor="middle" font-size="13" fill="#6d665a">over 未</text>
+  <rect x="530" y="80" width="150" height="125" fill="#fff" stroke="#24211c" stroke-width="1.4"/>
+  <text x="605" y="120" text-anchor="middle" font-size="27" fill="#24211c">辰 <tspan font-size="14">天罡</tspan></text>
+  <text x="605" y="148" text-anchor="middle" font-size="16" fill="#24211c">玄武 <tspan font-size="13">Dark Warrior</tspan></text>
+  <text x="605" y="185" text-anchor="middle" font-size="13" fill="#6d665a">over 申</text>
+  <rect x="80" y="205" width="150" height="125" fill="#fff" stroke="#24211c" stroke-width="1.4"/>
+  <text x="155" y="245" text-anchor="middle" font-size="27" fill="#24211c">子 <tspan font-size="14">神后</tspan></text>
+  <text x="155" y="273" text-anchor="middle" font-size="16" fill="#24211c">螣蛇 <tspan font-size="13">Soaring Snake</tspan></text>
+  <text x="155" y="310" text-anchor="middle" font-size="13" fill="#6d665a">over 辰</text>
+  <rect x="530" y="205" width="150" height="125" fill="#fff" stroke="#24211c" stroke-width="1.4"/>
+  <text x="605" y="245" text-anchor="middle" font-size="27" fill="#24211c">巳 <tspan font-size="14">太乙</tspan></text>
+  <text x="605" y="273" text-anchor="middle" font-size="16" fill="#24211c">太常 <tspan font-size="13">Great Constant</tspan></text>
+  <text x="605" y="310" text-anchor="middle" font-size="13" fill="#6d665a">over 酉</text>
+  <rect x="80" y="330" width="150" height="125" fill="#e9ded0" stroke="#24211c" stroke-width="1.4"/>
+  <text x="155" y="370" text-anchor="middle" font-size="27" fill="#24211c">亥 <tspan font-size="14">登明</tspan></text>
+  <text x="155" y="398" text-anchor="middle" font-size="16" fill="#24211c">朱雀 <tspan font-size="13">Vermilion Bird</tspan></text>
+  <text x="155" y="435" text-anchor="middle" font-size="13" fill="#8a2f1c">over 卯 · the hour</text>
+  <rect x="530" y="330" width="150" height="125" fill="#f1e6d8" stroke="#8a2f1c" stroke-width="2.5"/>
+  <text x="605" y="370" text-anchor="middle" font-size="27" fill="#24211c">午 <tspan font-size="14">胜光</tspan></text>
+  <text x="605" y="398" text-anchor="middle" font-size="16" fill="#24211c">白虎 <tspan font-size="13">White Tiger</tspan></text>
+  <text x="605" y="435" text-anchor="middle" font-size="13" fill="#6d665a">over 戌</text>
+  <rect x="80" y="455" width="150" height="125" fill="#f1e6d8" stroke="#8a2f1c" stroke-width="2.5"/>
+  <text x="155" y="495" text-anchor="middle" font-size="27" fill="#24211c">戌 <tspan font-size="14">河魁</tspan></text>
+  <text x="155" y="523" text-anchor="middle" font-size="16" fill="#24211c">六合 <tspan font-size="13">Six Harmonies</tspan></text>
+  <text x="155" y="560" text-anchor="middle" font-size="13" fill="#8a2f1c">over 寅 · lodge of 甲</text>
+  <rect x="230" y="455" width="150" height="125" fill="#fff" stroke="#24211c" stroke-width="1.4"/>
+  <text x="305" y="495" text-anchor="middle" font-size="27" fill="#24211c">酉 <tspan font-size="14">从魁</tspan></text>
+  <text x="305" y="523" text-anchor="middle" font-size="16" fill="#24211c">勾陈 <tspan font-size="13">Coiled Array</tspan></text>
+  <text x="305" y="560" text-anchor="middle" font-size="13" fill="#6d665a">over 丑</text>
+  <rect x="380" y="455" width="150" height="125" fill="#fff" stroke="#24211c" stroke-width="1.4"/>
+  <text x="455" y="495" text-anchor="middle" font-size="27" fill="#24211c">申 <tspan font-size="14">传送</tspan></text>
+  <text x="455" y="523" text-anchor="middle" font-size="16" fill="#24211c">青龙 <tspan font-size="13">Green Dragon</tspan></text>
+  <text x="455" y="560" text-anchor="middle" font-size="13" fill="#8a2f1c">over 子 · day branch</text>
+  <rect x="530" y="455" width="150" height="125" fill="#fff" stroke="#24211c" stroke-width="1.4"/>
+  <text x="605" y="495" text-anchor="middle" font-size="27" fill="#24211c">未 <tspan font-size="14">小吉</tspan></text>
+  <text x="605" y="523" text-anchor="middle" font-size="16" fill="#24211c">天空 <tspan font-size="13">Heavenly Void</tspan></text>
+  <text x="605" y="560" text-anchor="middle" font-size="13" fill="#6d665a">over 亥</text>
+  <text x="380" y="275" text-anchor="middle" font-size="14" fill="#6d665a">every spirit stands</text>
+  <text x="380" y="295" text-anchor="middle" font-size="14" fill="#6d665a">eight branches ahead</text>
+  <text x="380" y="315" text-anchor="middle" font-size="14" fill="#6d665a">of its home</text>
+  <text x="380" y="335" text-anchor="middle" font-size="14" fill="#6d665a"></text>
+  <text x="380" y="355" text-anchor="middle" font-size="14" fill="#8a2f1c">framed in red:</text>
+  <text x="380" y="375" text-anchor="middle" font-size="14" fill="#8a2f1c">the three transmissions</text>
+  <text x="40" y="620" font-size="13.5" fill="#24211c">1. 常以月将加正时: the first month's general 登明 (亥) is set over the hour 卯, and the whole heaven plate turns with it.</text>
+  <text x="40" y="644" font-size="13.5" fill="#24211c">2. The Noble Person: on 甲 days at dawn he governs 大吉 (丑), which now stands over 巳, in the south.</text>
+  <text x="40" y="668" font-size="13.5" fill="#24211c">3. 在南方、北方，则东方为前: "when the Noble is in the south or north, east is in front". From 巳 the front runs</text>
+  <text x="40" y="692" font-size="13.5" fill="#24211c">    辰, 卯, 寅 …: the five generals before him (Snake, Bird, Harmonies, Array, Dragon) go that way, the six behind</text>
+  <text x="40" y="716" font-size="13.5" fill="#24211c">    him (Empress, Great Yin, Warrior, Constant, Tiger, Void) the other way. Rules from 太白阴经, scroll 9.</text>
+</svg>

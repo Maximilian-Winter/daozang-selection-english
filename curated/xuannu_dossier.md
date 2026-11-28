@@ -1,6 +1,6 @@
 # The Gifts of the Mysterious Woman (九天玄女): A Dossier
 
-This dossier collects what the texts say about the gifts the Mysterious Woman of the Nine Heavens gave to the Yellow Emperor (黄帝) for his war against Chiyou (蚩尤), and reconstructs the methods behind them from the technical manuals that survive. It covers three of the gifts so far: the formation charts of the *Woqi jing* (握奇经), the Taiyi (太乙) board, and the Dunjia (遁甲) board.
+This dossier collects what the texts say about the gifts the Mysterious Woman of the Nine Heavens gave to the Yellow Emperor (黄帝) for his war against Chiyou (蚩尤), and reconstructs the methods behind them from the technical manuals that survive. It covers the formation charts of the *Woqi jing* (握奇经) and the three divination boards (三式) behind the gifts: Taiyi (太乙), Dunjia (遁甲) and Liuren (六壬), the board the Tang sources call "the Mysterious Woman's board".
 
 All translations in this dossier are new. Chinese quotations follow the files of the [dzg2.0 corpus](https://github.com/qinxiaozhi/dzg2.0); paths and line numbers refer to it.
 
@@ -375,6 +375,153 @@ Above the Nine Heavens it is good to display the troops; hidden in the Nine Eart
 
 ---
 
+## 5. The Mysterious Woman's board: Liuren (六壬)
+
+**Sources:** Li Quan, *Taibai yinjing* (太白阴经, 759), scroll 9, "Assorted Boards", chapter "The Xuannü Board" (`子藏/兵家/太白阴经.txt`, lines 2416–2490); *Huangdi longshou jing* (黄帝龙首经, "The Yellow Emperor's Dragon-Head Scripture") and *Huangdi jinkui yuheng jing* (黄帝金匮玉衡经, "The Yellow Emperor's Scripture of the Golden Casket and the Jade Crossbar"), both in the Daoist Canon (`道藏/正统道藏洞真部/众术类/`); *Liuren daquan* (六壬大全, Ming) with its *Siku quanshu* summary (`易藏/术数/六壬大全.txt`).
+
+### 5.1 "Made by the Mysterious Woman"
+
+Of the three boards, only Liuren carries her name. The Tang military manual opens its chapter with it:
+
+> 玄女式者，一名六壬式。玄女所造，主北方万物之始，因六甲之壬，故曰六壬。六甲之上运斗柄，设十二月之合神，为十二将，间置十干，次列二十八宿、三十六禽，以月将加正时，课日辰，用为天乙所理十二神将，以断吉凶成败。
+
+**The Xuannü board, also called the Liuren board, was made by the Mysterious Woman.** It governs the north, the beginning of the myriad things; it takes its name from the *ren* among the six Jia, and so it is called "Six Ren". Above the six Jia it turns the handle of the Dipper and sets out the conjoined spirits of the twelve months as twelve generals, with the ten stems placed between them, and next the twenty-eight lunar lodges and the thirty-six animals. The monthly general is set over the hour; the day stem and day branch are cast into lessons; and the twelve spirit-generals governed by the Heavenly One are used to judge good and bad fortune, success and failure.
+
+[The file writes 元女 for 玄女, the Qing substitution; the quotation restores 玄.]
+
+The *Dragon-Head Scripture* puts the same claim in the Yellow Emperor's mouth, as his last words before ascending to heaven:
+
+> 黄帝将上天，次召其三子而告之曰："吾昔受此龙首经于玄女，经、章、传、义十有二绪。〔言六壬十二经也。〕盖吾所口受不传者。……若不能行，则埋之名山三泉之下，慎无妄泄，使不神。"
+
+When the Yellow Emperor was about to ascend to heaven, he called his three sons in turn and told them: **"Long ago I received this *Dragon-Head Scripture* from the Mysterious Woman**: scripture, chapters, transmissions and meanings, twelve threads in all. [Commentary: this means the twelve scriptures of Liuren.] It is what I received by word of mouth and never passed on. … If you cannot practise it, bury it beneath a famous mountain, below the third spring, and take care never to let it leak out, lest it lose its power."
+
+The preface goes on to describe the Heavenly One (天一) at the centre of the board:
+
+> 天一常居太渊之宫……以四时气游于四方。……其居一也。右玄冥，少阴也；左明光，少阳也；背太阴，向正阳；翳华盖，西乘玉衡，回璇玑而临八方。将四七，使三……
+
+The Heavenly One always dwells in the Palace of the Great Abyss … and with the qi of the four seasons wanders to the four quarters. … It dwells in the One. On its right is Dark Obscurity, the lesser yin; on its left Bright Radiance, the lesser yang; its back to the great yin, its face to full yang. Shaded by the Canopy, it rides the Jade Crossbar in the west and turns the Pivot of the Dipper to look down on the eight directions. It commands the four sevens [the twenty-eight lunar lodges] …
+
+The *Golden Casket and Jade Crossbar* opens in the same voice:
+
+> 黄帝曰：吾授汝此图金匮、玉衡经二，子秘之。苟非其人，道不虚行。……不出房户，可知天下。……天一贵神，位在中宫，据璇玑，把玉衡，统御四时，揽撮阴阳。
+
+The Yellow Emperor said: I give you this chart, the two scriptures of the Golden Casket and the Jade Crossbar; keep them secret. If one is not the right person, the Way does not move in vain. … Without leaving your room you can know the whole world. … The Heavenly One, the noble spirit, stands in the central palace; it holds the Pivot of the Dipper and grasps the Jade Crossbar, rules the four seasons and gathers up yin and yang.
+
+The Qing editors of the *Siku quanshu* were less credulous, but still impressed:
+
+> 六壬与遁甲、太乙，世谓之"三式"，而六壬其传尤古，或谓出于黄帝玄女，固属无稽，要其为术，固非后世方技家所能造。大抵数根于五行，而五行始于水，举阴以起阳，故称壬焉；举成以该生，故用六焉。
+
+Liuren, Dunjia and Taiyi are known in the world as the "Three Boards", and of these Liuren has the oldest transmission. Some say it came from the Yellow Emperor and the Mysterious Woman, which is groundless; still, as an art it is not something a later diviner could have invented. In general its numbers are rooted in the Five Phases, and the Five Phases begin with water. **It names the yin to raise the yang, and so it is called *ren* [the yang water stem]; it names the completion to include the generation, and so it uses six** [six being the completing number of water, one its generating number].
+
+The Tang Taiyi manual shows the three boards working together: after the Taiyi generals are placed, Wang Ximing writes, "lay out the Liuren board by setting the sun's degree over the hour, to know the Heavenly One's division of success and failure" (更以日度加时，因步六壬式，知天乙成败之分; `易藏/术数/太乙金镜式经.txt`, line 168).
+
+### 5.2 The board
+
+A Liuren board (式盘) has a square earth plate (地盘) marked with the twelve earthly branches and a round heaven plate (天盘) carrying the twelve monthly generals (月将). The heaven plate turns.
+
+> 登明，正月将，加在亥，水神。河魁，二月将，加在戌，土神。从魁，三月将，加在酉，金神。传送，四月将，加在申，金神。小吉，五月将，加在未，土神。胜光，六月将，加在午，火神。太乙，七月将，加在巳，火神。天罡，八月将，加在辰，土神。太冲，九月将，加在卯，木神。功曹，十月将，加在寅，木神。大吉，十一月将，加在丑，土神。神后，十二月将，加在子，水神。
+
+| Month | General | Translation | Branch | Phase |
+|---|---|---|---|---|
+| 1 | 登明 | Ascending Brightness | 亥 | water |
+| 2 | 河魁 | River Chief | 戌 | earth |
+| 3 | 从魁 | Following Chief | 酉 | metal |
+| 4 | 传送 | Transmitter | 申 | metal |
+| 5 | 小吉 | Lesser Fortune | 未 | earth |
+| 6 | 胜光 | Victorious Light | 午 | fire |
+| 7 | 太乙 | Great One | 巳 | fire |
+| 8 | 天罡 | Heavenly Mainstay | 辰 | earth |
+| 9 | 太冲 | Great Thrust | 卯 | wood |
+| 10 | 功曹 | Merit Officer | 寅 | wood |
+| 11 | 大吉 | Greater Fortune | 丑 | earth |
+| 12 | 神后 | Divine Empress | 子 | water |
+
+[The file reads 天乙 for 太乙 in the seventh month. The months run from the middle solar terms: in the Ming manual 登明 governs from Rain Water, 河魁 from the Spring Equinox, and so on. The monthly general is the station of the sun, which moves backward through the branches as the months move forward.]
+
+> 乾天门，坤人门，巽地户，艮鬼路。
+
+The four corners: Qian (亥) is the Gate of Heaven, Kun (申) the Gate of Man, Xun (巳) the Door of Earth, Gen (寅) the Road of Ghosts.
+
+![The Xuannü (Liuren) board at rest](img/liuren-board-at-rest.svg)
+
+### 5.3 The four lessons and the three transmissions
+
+> 常以月将加正时，视干日、支辰、阴阳，以为四课。干日上神为日之阳，日上神本位所得之神为日之阴；支辰上神为辰之阳，辰上神本位所得之神为辰之阴，谓之四课。四课之中察其五行，取相克者为用。先以下贼上为用；若无下贼上，以上克下为用。
+
+Always set the monthly general over the hour of the casting, and look at the day stem and the day branch, with their yang and yin, to make the four lessons. The spirit standing over the day stem is the yang of the day; the spirit standing over that spirit's own place is the yin of the day. The spirit standing over the day branch is the yang of the branch; the spirit standing over that spirit's own place is the yin of the branch. These are called the four lessons. Among the four lessons, examine their five phases and take the one with a clash as the one in use. **First take a lower robbing an upper; if there is none, take an upper overcoming a lower.**
+
+The manual then lists the fallback rules for every other case: several clashes (take the one that matches the day's yin or yang), equal matches (take the one whose clash runs "deepest"), no direct clash (take a distant clash), no clash at all (the "Pleiades" method, looking at the spirit over 酉), and the special cases of "hidden groaning" and "reversed groaning". The Ming manual sets the same rules to verse as the nine methods of "entering the board" (入式).
+
+Each day stem has a fixed lodge among the branches, since the board has no stems of its own:
+
+> 甲课寅兮乙课辰，丙戊课巳不须论。丁己课未庚申上，辛戌壬亥是其真。癸课原来丑宫坐，分明不用四正神。
+
+Jia lodges in 寅 and Yi in 辰; Bing and Wu lodge in 巳, no question. Ding and Ji lodge in 未, Geng in 申; Xin in 戌 and Ren in 亥: this is true. Gui lodges in 丑; clearly the four cardinal branches are never used.
+
+From the lesson in use, three spirits are drawn out in a chain, the three transmissions (三传): the upper spirit of that lesson is the initial transmission; the spirit standing over it is the middle; the spirit standing over the middle is the final (初传之上名中次，中上加临是末居). The chain is read as the beginning, course and end of the matter.
+
+![Four lessons and three transmissions](img/liuren-lessons.svg)
+
+### 5.4 The Heavenly One and the twelve generals
+
+> 天乙者，贵人也，家在丑。甲戊之日，旦理大吉，暮理小吉。乙己之日，旦理神后，暮理传送。丙丁之日，旦理登明，暮理从魁。庚辛之日，旦理胜光，暮理功曹。壬癸之日，旦理太乙，暮理太冲。天乙在东方、西方，则南方为前，北方为后；在南方、北方，则东方为前，西方为后。常以星没为旦，星出为暮。
+
+The Heavenly One is the Noble Person; his home is in 丑. On *jia* and *wu* days he governs Greater Fortune (丑) by day and Lesser Fortune (未) by night. On *yi* and *ji* days, the Divine Empress (子) by day and the Transmitter (申) by night. On *bing* and *ding* days, Ascending Brightness (亥) by day and the Following Chief (酉) by night. On *geng* and *xin* days, Victorious Light (午) by day and the Merit Officer (寅) by night. On *ren* and *gui* days, the Great One (巳) by day and the Great Thrust (卯) by night. **When the Heavenly One is in the east or west, south is in front and north behind; when he is in the south or north, east is in front and west behind.** Day begins when the stars set, night when the stars come out.
+
+[The rule for the Noble Person varies between manuals: the Tang Taiyi manual gives the day and night spirits for *jia* the other way round, and assigns *geng* with *wu*. The worked example follows the *Taibai yinjing*.]
+
+Eleven generals stand around the Noble Person, five in front and six behind. The *Taibai yinjing* gives each one's meaning when it starts the transmission in a war casting:
+
+| Position | General | Military reading in the *Taibai yinjing* |
+|---|---|---|
+| — | 天乙 the Noble Person | lead the troops: great victory, the land opened for a thousand *li* |
+| front 1 | 螣蛇 Soaring Snake | the troops are often alarmed; above and below clash |
+| front 2 | 朱雀 Vermilion Bird | the soldiers take fright and spread rumours |
+| front 3 | 六合 Six Harmonies | victory in battle; women, jade and silk are taken |
+| front 4 | 勾陈 Coiled Array | the soldiers die in battle |
+| front 5 | 青龙 Green Dragon | great victory |
+| rear 1 | 天后 Heavenly Empress | defeat without a battle |
+| rear 2 | 太阴 Great Yin | the soldiers are timid and weak |
+| rear 3 | 玄武 Dark Warrior | [missing in the text] |
+| rear 4 | 太常 Great Constant | neither good nor bad |
+| rear 5 | 白虎 White Tiger | the army is lost |
+| rear 6 | 天空 Heavenly Void | the soldiers die and are deceived by the enemy |
+
+> 天乙理十一将，前尽于五，后尽于六。
+
+The Heavenly One governs eleven generals: in front they end at five, behind at six.
+
+The same twelve generals appear, with civil meanings, in the Tang Taiyi manual (`易藏/术数/太乙金镜式经.txt`, lines 156–167), which is where the Dark Warrior's entry survives: "rear three, the Dark Warrior: water; governs thieves and robbers, loss and theft of goods; inauspicious."
+
+### 5.5 A worked casting
+
+A *jiazi* day in the first month, cast at dawn, the hour 卯.
+
+1. **Turn the board.** The first month's general is Ascending Brightness, 登明 (亥). Set it over the hour 卯. The whole heaven plate turns with it, and every spirit now stands eight branches ahead of its home: 子 stands over 辰, 戌 over 寅, 午 over 戌, and so on.
+2. **Cast the four lessons.** The day stem 甲 lodges in 寅, and over 寅 stands 戌: the first lesson is 戌 over 甲. Over 戌 stands 午: the second lesson is 午 over 戌. Over the day branch 子 stands 申: the third lesson is 申 over 子. Over 申 stands 辰: the fourth lesson is 辰 over 申.
+3. **Find the lesson in use.** Compare the phases. In the first lesson the lower 甲 (wood) overcomes the upper 戌 (earth): a lower robbing an upper. The other three lessons have no clash (fire produces earth, metal produces water, earth produces metal). So the first lesson is in use, and the casting is of the type 重审, "repeated inquiry".
+4. **Draw the three transmissions.** Initial: 戌, the upper spirit of the first lesson. Middle: the spirit over 戌, which is 午. Final: the spirit over 午, which is 寅. The chain 戌 午 寅 is the complete fire triad.
+5. **Place the generals.** On a *jia* day at dawn the Noble Person governs 大吉 (丑), which now stands over 巳, in the south. In the south, east is in front: the generals in front run from 巳 towards 辰, 卯, 寅, and those behind run towards 午, 未, 申. The initial transmission 戌 carries the Six Harmonies, the middle 午 the White Tiger, the final 寅 the Heavenly Empress.
+6. **Read it.** By the *Taibai yinjing*'s table, the chain begins with the Six Harmonies (victory and booty), passes through the White Tiger (the army lost) and ends with the Heavenly Empress (defeat without a battle). The Ming manual reads a "repeated inquiry" casting for war as "the defender is favoured, not the attacker" (此时行军，利主不利客). Read together: an army that marches out on this morning may win at first and lose in the end; better to hold the position.
+
+![The board turned: day jiazi, first month, hour mao](img/liuren-board-turned.svg)
+
+### 5.6 Using the board in the field
+
+The *Taibai yinjing* adds rules for an army on campaign. Two of them:
+
+> 凡兴师动众，勿取伏吟之时，必见固守，行者不坐，坐者不起。返吟时，前胜后负。诸神自临其冲曰返吟，诸神自临曰伏吟。
+
+Never raise troops at a time of hidden groaning: the enemy will be found holding fast; those marching cannot sit down, those sitting cannot rise. At a time of reversed groaning, the first engagement is won and the last lost. When every spirit stands over its opposite, it is called reversed groaning; when every spirit stands over itself, hidden groaning.
+
+> 斗加孟，神在内，道路壅塞，出军凶；斗加季，神在外，出师吉；斗加仲，神在门，或战胜密谋。
+
+When the Dipper [天罡, 辰] stands over a first-month branch of a season, the spirits are inside: the roads are blocked, and marching out is unlucky. When it stands over a last-month branch, the spirits are outside: marching out is lucky. When it stands over a middle-month branch, the spirits are at the gate: there may be victory by a secret plan.
+
+The chapter ends with the camp itself laid out as a map of heaven: the ruler under the four stars of the Dipper, the front general under Taiwei, the rear general under the Canopy, the armoury under the Heavenly Treasury, the prison under the Heavenly Jail, "following the decade by the method, never acting at random" (顺旬依法，不可妄举).
+
+---
+
 ## Sources in this collection
 
 | Text | File in dzg2.0 |
@@ -390,4 +537,9 @@ Above the Nine Heavens it is good to display the troops; hidden in the Nine Eart
 | 秘藏通玄变化六阴洞微遁甲真经 | `道藏/正统道藏洞神部/方法类/秘藏通玄变化六阴洞微遁甲真经.txt`: Xuannü's casket line 43, invisibility spell line 27 |
 | 奇门遁甲统宗 (worked placements, turning plate) | `易藏/术数/奇门遁甲统宗.txt`, lines 231–237 |
 | 遁甲演义 (verse on the Nine Heavens and Nine Earths) | `易藏/术数/遁甲演义.txt`, line 700 |
+| 太白阴经, scroll 9, 玄女式 | `子藏/兵家/太白阴经.txt`: origin line 2416, monthly generals 2418, four corners 2422, four lessons 2436, the Heavenly One 2442, twelve generals 2446, groaning 2452, spirits inside and outside 2460, the camp 2484 |
+| 黄帝龙首经 | `道藏/正统道藏洞真部/众术类/黄帝龙首经.txt`, preface lines 3–4 |
+| 黄帝金匮玉衡经 | `道藏/正统道藏洞真部/众术类/黄帝金匮玉衡经.txt`, line 4 |
+| 六壬大全 (Siku summary; entering the board; stem lodges; war readings) | `易藏/术数/六壬大全.txt`: lines 4, 10–22, 2383–2392 |
+| 太乙金镜式经 (twelve generals; Liuren used with Taiyi) | `易藏/术数/太乙金镜式经.txt`, lines 151–168 |
 | 抱朴子内篇 | `道藏/正统道藏太清部/抱朴子内篇.txt`, lines 395, 563, 626 |
