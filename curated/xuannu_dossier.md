@@ -1,6 +1,6 @@
 # The Gifts of the Mysterious Woman (九天玄女): A Dossier
 
-This dossier collects what the texts say about the gifts the Mysterious Woman of the Nine Heavens gave to the Yellow Emperor (黄帝) for his war against Chiyou (蚩尤), and reconstructs the methods behind them from the technical manuals that survive. It covers the formation charts of the *Woqi jing* (握奇经), the three divination boards (三式) behind the gifts: Taiyi (太乙), Dunjia (遁甲) and Liuren (六壬), the board the Tang sources call "the Mysterious Woman's board", and the Charts of the True Forms of the Five Peaks (五岳真形图).
+This dossier collects what the texts say about the gifts the Mysterious Woman of the Nine Heavens gave to the Yellow Emperor (黄帝) for his war against Chiyou (蚩尤), and reconstructs the methods behind them from the technical manuals that survive. It covers the formation charts of the *Woqi jing* (握奇经), the three divination boards (三式) behind the gifts: Taiyi (太乙), Dunjia (遁甲) and Liuren (六壬), the board the Tang sources call "the Mysterious Woman's board", the Charts of the True Forms of the Five Peaks (五岳真形图), and the Five Talismans of Numinous Treasure (灵宝五符).
 
 All translations in this dossier are new. Chinese quotations follow the files of the [dzg2.0 corpus](https://github.com/qinxiaozhi/dzg2.0); paths and line numbers refer to it.
 
@@ -622,6 +622,124 @@ The "walled palaces" (宫墉) are the Walled City of the *Yongcheng jixian lu*, 
 
 ---
 
+## 7. The Five Talismans of Numinous Treasure (灵宝五符)
+
+**Source:** *Taishang dongxuan lingbao wufu xu* (太上洞玄灵宝五符序, "Preface to the Five Talismans of Numinous Treasure of the Most High, Cavern of Mystery"), three scrolls, in the Daoist Canon (`道藏/正统道藏洞玄部/神符类/太上灵宝五符序.txt`). The whole text is translated in this collection as `translations/main/太上灵宝五符序.md` (*The Five Talismans of Numinous Treasure*); the passages below are new translations. Ge Hong, *Baopuzi neipian*, lines 351 and 425.
+
+### 7.1 Xuannü's second gift
+
+The *Yongcheng jixian lu* calls the second gift "the writ of the Five Emperors of Numinous Treasure for commanding ghosts and spirits" (灵宝五帝策使鬼神之书); the *Yunji qiqian* names the book: "the *Five Talismans of Numinous Treasure*, for commanding ghosts and spirits" (《灵宝五符》策使鬼神之书). The book that survives under that name begins, like the dossier, with the Yellow Emperor's war:
+
+> 及轩辕之时，神农世衰，诸侯相侵……蚩尤作乱，不用帝命，于是黄帝乃征师，与蚩尤战于涿鹿之野，遂克之。诸侯因尊轩辕为天子，代神农氏。
+
+In the time of Xuanyuan, the age of the Divine Farmer was in decline and the lords attacked one another. … Chiyou rebelled and would not obey the Emperor's command. So the Yellow Emperor raised an army, fought Chiyou in the wilds of Zhuolu and defeated him. The lords then honoured Xuanyuan as Son of Heaven in place of the Divine Farmer.
+
+It then follows his line down to his great-grandson, Emperor Ku, who receives the celestial book.
+
+### 7.2 How the talismans came down
+
+> 其时有天人神真之官降之，乘宝盖玄车而御九龙……自称九天真王、三天真皇……到于牧德之台，授帝喾以《九天真灵经》、《三天真宝符》。……然其文繁盛，天书难了……是以帝喾自恨其才下，徒贵其书而不知其向。帝喾乃祭天帝北河之坛，藏于钟山之峰，封以青玉之匮，以期后圣有功德者。
+
+At that time officials of the heavenly perfected came down, riding a dark carriage with a jewelled canopy and driving nine dragons … They called themselves the Perfected King of the Nine Heavens and the Perfected Sovereign of the Three Heavens … At the Terrace of Mude they gave Emperor Ku the *Scripture of the Perfected Numina of the Nine Heavens* and the *Perfected Treasure Talismans of the Three Heavens*. … But the writing was dense, and the celestial book hard to understand … Emperor Ku lamented that his gifts were too low: he could only treasure the book without knowing where it led. So he sacrificed at the altar of the Heavenly Emperor by the Northern River and hid it on the peak of Mount Zhong, sealed in a casket of green jade, to wait for a later sage with merit and virtue.
+
+Mount Zhong (钟山) lies "nineteen thousand *li* north of the Weak River"; its own light shines day and night, "for the sages say heaven is lacking in the northwest, and Mount Zhong lights the depths of the nine yin". After the flood, Yu climbs it, finds the book, and receives oral instructions on long life from a Perfected One. Then he reworks it:
+
+> 更撰真灵之玄要，集天宫之宝书，差次品第，分别所修，行五色定其方面，名其帝号。太上本名为灵宝五符天文，藏于玄台之中，坚石之碽，隐于苗山之岫。
+
+He composed anew the mysterious essentials of the perfected numina and gathered the treasure books of the heavenly palace. He ranked them in order and distinguished what each was for; **he set out the five colours to fix their directions and named their emperors.** The Most High's own name for it is *The Celestial Text of the Five Talismans of Numinous Treasure*. He hid it in a stone casket on the Dark Terrace, concealed in a cave of Mount Miao.
+
+A second copy, written on red silk and sealed in a golden case, went to the water spirits, "to be given to the water-master Fu Bochang at the meeting of three thousand [years]".
+
+### 7.3 The king of Wu and Confucius
+
+Centuries later King Helü of Wu sends the hermit of Bao Shan, whom he names "Dragon-Awe Elder" (龙威丈人), into the grottoes. After a hundred and seventy-four days underground, past stone wells of sweet water and walls of shining white stone, the hermit reaches the "Ruins of Dongting of the Nine Springs" and a palace whose gate reads "Detached Palace of the Heavenly Empress" (天后别宫). On a table in a jade room lies a scroll of red silk in characters he cannot read. He takes it; behind him the doors close by themselves, and he hears pipes and drums, men and horses inside.
+
+Helü cannot read it either, and sends it to Confucius with a false story of a red crow that dropped it before his chariot. Confucius does not open the case:
+
+> 丘昔游于西河之上，闻童谣歌曰："吴王出游观震湖，龙威丈人名隐居，北上包山入灵墟，乃造洞庭窃禹书。天帝大文不可舒，此傅伯长百六初，今虽取出丧国庐。"……丘恐此书，必灵宝符太上真文也。
+
+Once, travelling on the Western River, I heard children singing: *"The king of Wu goes out to view the shaking lake; the Dragon-Awe Elder is a hermit's name. North up Bao Shan he enters the numinous ruins, goes to Dongting and steals Yu's book. The great writ of the Heavenly Emperor cannot be unrolled; this is for Fu Bochang at the start of the hundred-and-six. Though it is taken out now, the kingdom will be lost."* … I fear this book must be the true text of the Most High, the talismans of Numinous Treasure.
+
+Zilu wants the lying envoy punished; Confucius lets him go ("can the light of the sun be covered with a raised hand?"), and tells him: "Only immortals can use its writing; kings cannot obtain its art." The scroll later vanishes from its sealed case. Fuchai finds it again on Mount Lao and is destroyed; Helü's kingdom falls to Goujian of Yue. The text draws the lesson:
+
+> 夫神文非启授而揽之者，鲜不为祸也。天书非道同而传之者，无有不婴罚于玄都也。
+
+Those who seize a divine text that was not opened to them by transmission seldom escape disaster. Those who pass on a celestial book to someone not of the same Way never fail to be punished in the Mysterious Capital.
+
+Ge Hong tells a shorter version: Helü's workmen find "a book of golden slips in purple script" inside split rock, and Confucius explains that it is "the recipe of Numinous Treasure, the method of long life, which Yu took … hidden in the land of waters" (`抱朴子内篇`, line 425).
+
+![How the Five Talismans came down, and how they were lost](img/lingbao-transmission.svg)
+
+The *Yunji qiqian* passage on the origin of the Daoist teaching (scroll 3), from which the sayings collection takes its first entry, compresses the same lineage into one line: the Sovereign Person gave the Numinous Treasure scriptures to the Yellow Emperor on Mount Emei and to Emperor Ku at the Terrace of Mude; "Yu of Xia received them by divine response at Mount Zhong, and Helü secretly peeked at them at Mount Gouqu."
+
+### 7.4 The Five Emperors
+
+> 东方灵威仰，号曰苍帝，其神甲乙，服色尚青，驾苍龙，建青旗，气为木，星为岁，从群神九十万人，上和春气，下生万物。
+
+The east: Ling Weiyang, titled the Azure Emperor. His spirits are *jia* and *yi*; his colour is green; he drives the azure dragon and raises a green banner; his breath is wood, his star Jupiter; nine hundred thousand spirits follow him. Above he harmonizes the breath of spring; below he gives birth to the myriad things.
+
+| Direction | Secret name | Title | Stems | Phase, star | Following | Work | Heaven |
+|---|---|---|---|---|---|---|---|
+| East | 灵威仰 | Azure Emperor | 甲乙 | wood, Jupiter | 900,000 | gives birth to things | Azure Sprouts, nine breaths (青牙九气) |
+| South | 赤飘弩 | Red Emperor | 丙丁 | fire, Mars | 300,000 | makes things grow | Vermilion Cinnabar, three breaths (朱丹三气) |
+| Centre | 含枢纽 | Yellow Emperor | 戊己 | earth, Saturn | 120,000 | bears up the nine heavens | Mountain of the Great Emperor, yellow breath |
+| West | 曜魄宝 | White Emperor | 庚辛 | metal, Venus | 700,000 | gathers in the harvest | Bright Stone, seven breaths (明石七气) |
+| North | 隐侯局 | Black Emperor | 壬癸 | water, Mercury | 500,000 | stores things away | Dark Moisture, five breaths (玄滋五气) |
+
+**Note:** The eastern, southern and central secret names are those of the Five Emperors in the Han apocrypha, as the *Sui shu* astronomical treatise records them (灵威仰, 赤熛怒, 含枢纽). The western and northern names differ: the *Sui shu* gives 白招拒 and 叶光纪, and uses 耀魄宝 for the Heavenly Sovereign Great Emperor of the Pole Star (天皇大帝).
+
+The talismans form a cycle. Each one, in the order of the Five Phases, gives rise to the next:
+
+> 东方青帝符灵宝九气天文，化生赤帝气。……夏禹敷东文，出南帝书。……夏禹敷南文，出戊己黄帝书。……夏禹敷中文，出白帝书。……夏禹敷西文，出北帝书。……夏禹敷北文，出青帝书。
+
+The talisman of the Azure Emperor of the east, the celestial text of the nine breaths of Numinous Treasure, transforms into the breath of the Red Emperor. … Yu set out the eastern text, and it brought forth the book of the Southern Emperor. … Yu set out the southern text, and it brought forth the book of the Yellow Emperor of *wu* and *ji*. … The central text brought forth the book of the White Emperor; the western text the book of the Northern Emperor; the northern text the book of the Azure Emperor.
+
+![The Five Talismans of Numinous Treasure](img/lingbao-five-talismans.svg)
+
+The talisman figures themselves are not in the text files of this collection.
+
+### 7.5 Using the talismans
+
+**The offering.** Before wearing the talismans, the recipient holds a night offering: eleven cups of clear wine on three trays, five kinds of incense, a dimmed lamp ("if the light spreads wide, the numinous breath scatters"), and the talismans laid on red and green silk behind the seat. He invites each emperor in turn, bowing twice for each:
+
+> 奉请降东方灵威仰苍帝君、青牙九气天君、太上真王、青腰玉女，东乡诸灵官。……奉请降文命夏禹帝君、五岳灵山真人、江河四渎灵官、地仙玉女、甪里先生诸仙官。
+
+I respectfully invite to descend: Lord Ling Weiyang, Azure Emperor of the east, the Heavenly Lord of the nine breaths of the Azure Sprouts, the Perfected King of the Most High, the Jade Maiden of the Azure Waist, and all the numinous officials of the east. … I respectfully invite to descend: Lord Yu of Xia, named Wenming, the Perfected of the numinous mountains of the Five Peaks, the numinous officials of the rivers and the four great waterways, the jade maidens of the earthly immortals, Master Luli and all the immortal officials.
+
+**Entering the mountains.** The eastern talisman carries an incantation for entering the mountains, the nine-character spell that Ge Hong also teaches as "the secret incantation of the Six Jia" (`抱朴子内篇`, line 568):
+
+> 入山咒曰：临兵斗者，皆陈列前行。九字耳，常秘咒，无所不辟。
+
+The incantation for entering the mountains: *Lin bing dou zhe, jie chen lie qian xing* [roughly: "Let the warriors who come to the fight all stand in ranks before me"]. Nine characters only; keep the incantation secret always, and there is nothing it does not ward off.
+
+> 夏禹受钟山真人：入山水之日，当以保日及义日、专日，大吉，易得道。以制日、伐日入山，必死。……保者，支干上生下之日，甲午、乙巳是也。义日，支干下生上之日，壬申、癸酉日是也。制日，支干上克下之日，戊子、己亥是也。伐日，支干下克上之日，甲申、乙酉日是也。
+
+Yu of Xia received from the Perfected of Mount Zhong: on the day you enter mountains or waters, use a day of protection, a day of righteousness, or a day of unity: greatly auspicious, and the Way is easily attained. Enter the mountains on a day of control or a day of attack, and you will surely die. … A day of protection is one whose stem produces its branch, such as *jiawu* or *yisi*. A day of righteousness is one whose branch produces its stem, such as *renshen* or *guiyou*. A day of control is one whose stem overcomes its branch, such as *wuzi* or *jihai*. A day of attack is one whose branch overcomes its stem, such as *jiashen* or *yiyou*.
+
+[The same terms as the Liuren lessons in section 5: what matters is whether the upper overcomes the lower or the lower the upper.]
+
+Ge Hong names "the Five Talismans of Numinous Treasure of Laozi for entering the mountains" as the condition for seeing the rare fungi: without long fasting and these talismans, "one cannot see these plants" (`抱朴子内篇`, line 351).
+
+**Eating the five sprouts.** The talismans have an inner counterpart: at cockcrow the adept swallows the breath of the five directions, one after the other.
+
+> 东方青芽，服食青芽，饮以朝华。……南方朱丹，服食朱丹，饮以丹池。……中央戊己，昂昂泰山，服食精气，饮以醴泉。……西方明石，服食明石，饮以灵液。……北方玄滋，服食玄滋，饮以玉饴。
+
+Azure Sprouts of the east, I eat the azure sprouts and drink the morning flower. … Vermilion Cinnabar of the south, I eat the vermilion cinnabar and drink from the cinnabar pool. … Wu and Ji of the centre, lofty Mount Tai, I eat the essential breath and drink the sweet spring. … Bright Stone of the west, I eat the bright stone and drink the numinous liquid. … Dark Moisture of the north, I eat the dark moisture and drink the jade syrup.
+
+After each verse the tongue touches the teeth or the palate in a fixed way, the saliva is swallowed three times and the teeth are knocked.
+
+### 7.6 The Yellow Emperor's journey
+
+The third scroll closes the circle. The Yellow Emperor has read the *Scripture of the Perfected One of the Heavenly Sovereign* but does not understand the breath of the Three Ones, and he travels the world in search of an explanation:
+
+> 东到青丘，过风山，见紫府先生，受《三皇内文天文大字》，以劾召万神，役使群灵。……还陟王屋之山，受《金液九转神丹经》于玄女。乃复游云台青城山，见宁先生……又乃到峨嵋山，清斋三月，得与皇人相见。
+
+In the east he reached Qingqiu, passed Mount Feng, and saw the Master of the Purple Court, **who gave him the *Inner Writ of the Three Sovereigns, the Great Characters of the Celestial Script*, to summon the myriad spirits and command the host of numina.** … Returning, he climbed Mount Wangwu and **received the *Scripture of the Golden Liquid and the Nine-Times-Cycled Divine Elixir* from the Mysterious Woman.** Then he travelled to the Cloud Terrace and Mount Qingcheng and saw Master Ning … At last he reached Mount Emei, fasted for three months, and was able to meet the Sovereign Person (皇人).
+
+In this account the Mysterious Woman is the Yellow Emperor's teacher of the elixir, and the Writ of the Three Sovereigns, the subject of the other curated translations in this collection, is one of the books he collected on the same journey.
+
+---
+
 ## Sources in this collection
 
 | Text | File in dzg2.0 |
@@ -644,5 +762,7 @@ The "walled palaces" (宫墉) are the Walled City of the *Yongcheng jixian lu*, 
 | 太乙金镜式经 (twelve generals; Liuren used with Taiyi) | `易藏/术数/太乙金镜式经.txt`, lines 151–168 |
 | 洞玄灵宝五岳古本真形图 | `道藏/正统道藏洞玄部/灵图类/洞玄灵宝五岳古本真形图.txt`: definition line 5, benefits lines 6–11, the Yellow Emperor's mountains line 12, the lords lines 13–21, celestial script line 22, chart captions lines 40–64, drawing rules lines 65 and 93 |
 | 五岳真形序论 | `道藏/正统道藏正一部/五岳真形序论.txt` |
+| 太上灵宝五符序 | `道藏/正统道藏洞玄部/神符类/太上灵宝五符序.txt`: the Yellow Emperor, Emperor Ku and Yu line 4, Helü and Confucius line 5, the Five Emperors lines 16–20, the offering lines 222–235, talismans and entering the mountains lines 239–254, the Yellow Emperor's journey line 273, the five sprouts lines 270–278 |
+| 隋书, astronomical treatise (names of the Five Emperors and 耀魄宝) | `史藏/正史/隋书.txt`, lines 1965 and 1973 |
 | 云笈七签, scroll 79 | `道藏/正统道藏太玄部/云笈七签.txt`: the Queen Mother and Emperor Wu lines 11972–11984, Ge Hong and Zheng Yin lines 11986–11988, the Yellow Emperor's appointments line 11997, Bao Jing line 12003 |
 | 抱朴子内篇 | `道藏/正统道藏太清部/抱朴子内篇.txt`, lines 395, 563, 626 |

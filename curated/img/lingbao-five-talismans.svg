@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 760" width="820" height="760" font-family="Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a2f1c"/>
+    </marker>
+  </defs>
+  <rect width="820" height="760" fill="#fbf8f1"/>
+  <text x="410" y="32" text-anchor="middle" font-size="19" fill="#24211c" font-weight="bold">The Five Talismans of Numinous Treasure: each brings forth the next</text>
+  <text x="410" y="54" text-anchor="middle" font-size="13" fill="#6d665a">South at the top. Arrows: 夏禹敷东文，出南帝书 "Yu set out the Eastern text, and it brought forth the book of the Southern Emperor" …</text>
+
+  <!-- South (top) -->
+  <g text-anchor="middle">
+    <rect x="290" y="75" width="240" height="150" fill="#fff" stroke="#b23a28" stroke-width="2"/>
+    <rect x="290" y="75" width="240" height="8" fill="#b23a28"/>
+    <text x="410" y="108" font-size="18" fill="#24211c">南 · 赤帝 Red Emperor</text>
+    <text x="410" y="132" font-size="15" fill="#8a2f1c">secret name 赤飘弩</text>
+    <text x="410" y="154" font-size="12.5" fill="#24211c">Heaven of Vermilion Cinnabar, 3 breaths</text>
+    <text x="410" y="172" font-size="12.5" fill="#24211c">丙丁 · fire · Mars · red dragon</text>
+    <text x="410" y="190" font-size="12.5" fill="#24211c">300,000 spirits · grows the myriad things</text>
+    <text x="410" y="212" font-size="12" fill="#6d665a">Jade Maiden of Great Cinnabar</text>
+  </g>
+  <!-- East (left) -->
+  <g text-anchor="middle">
+    <rect x="30" y="300" width="240" height="150" fill="#fff" stroke="#3d7a5a" stroke-width="2"/>
+    <rect x="30" y="300" width="240" height="8" fill="#3d7a5a"/>
+    <text x="150" y="333" font-size="18" fill="#24211c">东 · 苍帝 Azure Emperor</text>
+    <text x="150" y="357" font-size="15" fill="#8a2f1c">secret name 灵威仰</text>
+    <text x="150" y="379" font-size="12.5" fill="#24211c">Heaven of Azure Sprouts, 9 breaths</text>
+    <text x="150" y="397" font-size="12.5" fill="#24211c">甲乙 · wood · Jupiter · azure dragon</text>
+    <text x="150" y="415" font-size="12.5" fill="#24211c">900,000 spirits · gives birth to things</text>
+    <text x="150" y="437" font-size="12" fill="#6d665a">Jade Maiden of the Azure Waist</text>
+  </g>
+  <!-- Centre -->
+  <g text-anchor="middle">
+    <rect x="290" y="300" width="240" height="150" fill="#fbf3e3" stroke="#c9a227" stroke-width="2"/>
+    <rect x="290" y="300" width="240" height="8" fill="#c9a227"/>
+    <text x="410" y="333" font-size="18" fill="#24211c">中 · 黄帝 Yellow Emperor</text>
+    <text x="410" y="357" font-size="15" fill="#8a2f1c">secret name 含枢纽</text>
+    <text x="410" y="379" font-size="12.5" fill="#24211c">Mountain of the Great Emperor</text>
+    <text x="410" y="397" font-size="12.5" fill="#24211c">戊己 · earth · Saturn · yellow dragon</text>
+    <text x="410" y="415" font-size="12.5" fill="#24211c">120,000 spirits · bears up the nine heavens</text>
+    <text x="410" y="437" font-size="12" fill="#6d665a">Perfected Zidan · Granary Maiden</text>
+  </g>
+  <!-- West (right) -->
+  <g text-anchor="middle">
+    <rect x="550" y="300" width="240" height="150" fill="#fff" stroke="#8c877c" stroke-width="2"/>
+    <rect x="550" y="300" width="240" height="8" fill="#d9d6cf" stroke="#a59d8f" stroke-width="0.5"/>
+    <text x="670" y="333" font-size="18" fill="#24211c">西 · 白帝 White Emperor</text>
+    <text x="670" y="357" font-size="15" fill="#8a2f1c">secret name 曜魄宝</text>
+    <text x="670" y="379" font-size="12.5" fill="#24211c">Heaven of Bright Stone, 7 breaths</text>
+    <text x="670" y="397" font-size="12.5" fill="#24211c">庚辛 · metal · Venus · white dragon</text>
+    <text x="670" y="415" font-size="12.5" fill="#24211c">700,000 spirits · gathers in the harvest</text>
+    <text x="670" y="437" font-size="12" fill="#6d665a">Plain Maiden of the Most High</text>
+  </g>
+  <!-- North (bottom) -->
+  <g text-anchor="middle">
+    <rect x="290" y="525" width="240" height="150" fill="#fff" stroke="#2b2b33" stroke-width="2"/>
+    <rect x="290" y="525" width="240" height="8" fill="#2b2b33"/>
+    <text x="410" y="558" font-size="18" fill="#24211c">北 · 黑帝 Black Emperor</text>
+    <text x="410" y="582" font-size="15" fill="#8a2f1c">secret name 隐侯局</text>
+    <text x="410" y="604" font-size="12.5" fill="#24211c">Heaven of Dark Moisture, 5 breaths</text>
+    <text x="410" y="622" font-size="12.5" fill="#24211c">壬癸 · water · Mercury · black dragon</text>
+    <text x="410" y="640" font-size="12.5" fill="#24211c">500,000 spirits · stores the myriad things</text>
+    <text x="410" y="662" font-size="12" fill="#6d665a">Jade Maiden of Night Light</text>
+  </g>
+
+  <!-- generation cycle: E -> S -> C -> W -> N -> E -->
+  <g fill="none" stroke="#8a2f1c" stroke-width="2.4" marker-end="url(#ar)">
+    <path d="M150 296 Q 150 150 284 150"/>
+    <path d="M410 229 L 410 294"/>
+    <path d="M534 375 L 546 375"/>
+    <path d="M670 454 Q 670 600 536 600"/>
+    <path d="M286 600 Q 150 600 150 456"/>
+  </g>
+  <g font-size="12.5" fill="#8a2f1c">
+    <text x="60" y="190">wood → fire</text>
+    <text x="418" y="268">fire → earth</text>
+    <text x="602" y="500">metal → water</text>
+    <text x="80" y="560">water → wood</text>
+  </g>
+  <text x="540" y="290" font-size="12.5" fill="#8a2f1c">earth → metal</text>
+
+  <g font-size="13.5" fill="#24211c">
+    <text x="40" y="712">东方青帝符灵宝九气天文，化生赤帝气。 "The talisman of the Azure Emperor of the east, the celestial text of the</text>
+    <text x="40" y="734">nine breaths of Numinous Treasure, transforms into the breath of the Red Emperor." Source: 太上洞玄灵宝五符序.</text>
+  </g>
+</svg>
