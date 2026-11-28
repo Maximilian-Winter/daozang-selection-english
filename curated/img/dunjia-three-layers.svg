@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif">
+  <rect width="900" height="480" fill="#fbf8f1"/>
+  <text x="450" y="32" text-anchor="middle" font-size="19" fill="#24211c" font-weight="bold">The Dunjia board in three layers, at rest (south at the top)</text>
+  <text x="450" y="56" text-anchor="middle" font-size="13.5" fill="#24211c">造式三重，法象三才：上层象天布九星；中层象人开八门；下层象地布八卦。</text>
+
+  <!-- layer titles -->
+  <g font-size="15" text-anchor="middle">
+    <text x="160" y="92" fill="#8a2f1c">Upper layer · Heaven · 九星</text>
+    <text x="450" y="92" fill="#8a2f1c">Middle layer · Man · 八门</text>
+    <text x="740" y="92" fill="#8a2f1c">Lower layer · Earth · 九宫八卦</text>
+  </g>
+
+  <!-- grid frames -->
+  <g fill="#fff" stroke="#24211c" stroke-width="1.4">
+    <rect x="40" y="105" width="80" height="80"/><rect x="120" y="105" width="80" height="80"/><rect x="200" y="105" width="80" height="80"/>
+    <rect x="40" y="185" width="80" height="80"/><rect x="120" y="185" width="80" height="80" fill="#eee5d6"/><rect x="200" y="185" width="80" height="80"/>
+    <rect x="40" y="265" width="80" height="80"/><rect x="120" y="265" width="80" height="80"/><rect x="200" y="265" width="80" height="80"/>
+
+    <rect x="330" y="105" width="80" height="80"/><rect x="410" y="105" width="80" height="80"/><rect x="490" y="105" width="80" height="80"/>
+    <rect x="330" y="185" width="80" height="80"/><rect x="410" y="185" width="80" height="80" fill="#eee5d6"/><rect x="490" y="185" width="80" height="80"/>
+    <rect x="330" y="265" width="80" height="80"/><rect x="410" y="265" width="80" height="80"/><rect x="490" y="265" width="80" height="80"/>
+
+    <rect x="620" y="105" width="80" height="80"/><rect x="700" y="105" width="80" height="80"/><rect x="780" y="105" width="80" height="80"/>
+    <rect x="620" y="185" width="80" height="80"/><rect x="700" y="185" width="80" height="80" fill="#eee5d6"/><rect x="780" y="185" width="80" height="80"/>
+    <rect x="620" y="265" width="80" height="80"/><rect x="700" y="265" width="80" height="80"/><rect x="780" y="265" width="80" height="80"/>
+  </g>
+
+  <!-- stars -->
+  <g text-anchor="middle" fill="#24211c">
+    <g font-size="20">
+      <text x="80" y="145">天辅</text><text x="160" y="145">天英</text><text x="240" y="145">天芮</text>
+      <text x="80" y="225">天冲</text><text x="160" y="225">天禽</text><text x="240" y="225">天柱</text>
+      <text x="80" y="305">天任</text><text x="160" y="305">天蓬</text><text x="240" y="305">天心</text>
+    </g>
+    <g font-size="11.5" fill="#6d665a">
+      <text x="80" y="168">Assistant · 4</text><text x="160" y="168">Brilliance · 9</text><text x="240" y="168">Grain · 2</text>
+      <text x="80" y="248">Thrust · 3</text><text x="160" y="248">Fowl · 5</text><text x="240" y="248">Pillar · 7</text>
+      <text x="80" y="328">Burden · 8</text><text x="160" y="328">Canopy · 1</text><text x="240" y="328">Heart · 6</text>
+    </g>
+  </g>
+
+  <!-- gates -->
+  <g text-anchor="middle" fill="#24211c">
+    <g font-size="20">
+      <text x="370" y="145">杜门</text><text x="450" y="145">景门</text><text x="530" y="145">死门</text>
+      <text x="370" y="225">伤门</text><text x="450" y="225" fill="#a59d8f">—</text><text x="530" y="225">惊门</text>
+      <text x="370" y="305">生门</text><text x="450" y="305">休门</text><text x="530" y="305">开门</text>
+    </g>
+    <g font-size="11.5">
+      <text x="370" y="168" fill="#6d665a">Block · bad</text><text x="450" y="168" fill="#6d665a">View · fair</text><text x="530" y="168" fill="#6d665a">Death · bad</text>
+      <text x="370" y="248" fill="#6d665a">Harm · bad</text><text x="450" y="248" fill="#a59d8f">no gate</text><text x="530" y="248" fill="#6d665a">Fright · bad</text>
+      <text x="370" y="328" fill="#8a2f1c">Life · good</text><text x="450" y="328" fill="#8a2f1c">Rest · good</text><text x="530" y="328" fill="#8a2f1c">Open · good</text>
+    </g>
+  </g>
+
+  <!-- earth -->
+  <g text-anchor="middle" fill="#24211c">
+    <g font-size="26">
+      <text x="660" y="148">4</text><text x="740" y="148">9</text><text x="820" y="148">2</text>
+      <text x="660" y="228">3</text><text x="740" y="228">5</text><text x="820" y="228">7</text>
+      <text x="660" y="308">8</text><text x="740" y="308">1</text><text x="820" y="308">6</text>
+    </g>
+    <g font-size="11.5" fill="#6d665a">
+      <text x="660" y="170">巽 SE</text><text x="740" y="170">离 S</text><text x="820" y="170">坤 SW</text>
+      <text x="660" y="250">震 E</text><text x="740" y="250">centre</text><text x="820" y="250">兑 W</text>
+      <text x="660" y="330">艮 NE</text><text x="740" y="330">坎 N</text><text x="820" y="330">乾 NW</text>
+    </g>
+  </g>
+
+  <g font-size="13.5" fill="#24211c">
+    <text x="40" y="385">"In ancient times the Yellow Emperor received the method of the dragon-horse and commanded Fenghou to develop it into Dunjia.</text>
+    <text x="40" y="405">He made the board in three layers, modelled on the Three Powers: the upper layer, like Heaven, sets out the nine stars;</text>
+    <text x="40" y="425">the middle layer, like Man, opens the eight gates; the lower layer, like Earth, sets out the eight trigrams."</text>
+  </g>
+  <g font-size="12" fill="#6d665a">
+    <text x="40" y="452">Each star and gate is shown in its home palace. Dunjia keeps the plain Luoshu numbering; Taiyi shifts it by one place.</text>
+    <text x="40" y="470">Source: 遁甲符应经 (Song, Yang Weide and others), "Making the Board"; home palaces from 太白阴经 (Tang, Li Quan), scroll 8.</text>
+  </g>
+</svg>

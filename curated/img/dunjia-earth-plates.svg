@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 560" width="820" height="560" font-family="Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif">
+  <rect width="820" height="560" fill="#fbf8f1"/>
+  <text x="410" y="32" text-anchor="middle" font-size="19" fill="#24211c" font-weight="bold">Hiding the Jia: the stems on the earth plate (south at the top)</text>
+
+  <text x="215" y="70" text-anchor="middle" font-size="15" fill="#8a2f1c">Yang-dun, configuration 1 (after the winter solstice)</text>
+  <text x="605" y="70" text-anchor="middle" font-size="15" fill="#8a2f1c">Yin-dun, configuration 9 (after the summer solstice)</text>
+
+  <g fill="#fff" stroke="#24211c" stroke-width="1.4">
+    <rect x="65" y="85" width="100" height="100"/><rect x="165" y="85" width="100" height="100"/><rect x="265" y="85" width="100" height="100"/>
+    <rect x="65" y="185" width="100" height="100"/><rect x="165" y="185" width="100" height="100" fill="#eee5d6"/><rect x="265" y="185" width="100" height="100"/>
+    <rect x="65" y="285" width="100" height="100"/><rect x="165" y="285" width="100" height="100"/><rect x="265" y="285" width="100" height="100"/>
+
+    <rect x="455" y="85" width="100" height="100"/><rect x="555" y="85" width="100" height="100"/><rect x="655" y="85" width="100" height="100"/>
+    <rect x="455" y="185" width="100" height="100"/><rect x="555" y="185" width="100" height="100" fill="#eee5d6"/><rect x="655" y="185" width="100" height="100"/>
+    <rect x="455" y="285" width="100" height="100"/><rect x="555" y="285" width="100" height="100"/><rect x="655" y="285" width="100" height="100"/>
+  </g>
+
+  <!-- yang 1: 4辛 9乙 2己 / 3庚 5壬 7丁 / 8丙 1戊 6癸 -->
+  <g text-anchor="middle">
+    <g font-size="30" fill="#24211c">
+      <text x="115" y="140">辛</text><text x="215" y="140" fill="#8a2f1c">乙</text><text x="315" y="140">己</text>
+      <text x="115" y="240">庚</text><text x="215" y="240">壬</text><text x="315" y="240" fill="#8a2f1c">丁</text>
+      <text x="115" y="340" fill="#8a2f1c">丙</text><text x="215" y="340">戊</text><text x="315" y="340">癸</text>
+    </g>
+    <g font-size="11.5" fill="#6d665a">
+      <text x="115" y="163">4 · hides 甲午</text><text x="215" y="163" fill="#8a2f1c">9 · Sun marvel</text><text x="315" y="163">2 · hides 甲戌</text>
+      <text x="115" y="263">3 · hides 甲申</text><text x="215" y="263">5 · hides 甲辰</text><text x="315" y="263" fill="#8a2f1c">7 · Star marvel</text>
+      <text x="115" y="363" fill="#8a2f1c">8 · Moon marvel</text><text x="215" y="363">1 · hides 甲子</text><text x="315" y="363">6 · hides 甲寅</text>
+    </g>
+  </g>
+
+  <!-- yin 9: 4癸 9戊 2丙 / 3丁 5壬 7庚 / 8己 1乙 6辛 -->
+  <g text-anchor="middle">
+    <g font-size="30" fill="#24211c">
+      <text x="505" y="140">癸</text><text x="605" y="140">戊</text><text x="705" y="140" fill="#8a2f1c">丙</text>
+      <text x="505" y="240" fill="#8a2f1c">丁</text><text x="605" y="240">壬</text><text x="705" y="240">庚</text>
+      <text x="505" y="340">己</text><text x="605" y="340" fill="#8a2f1c">乙</text><text x="705" y="340">辛</text>
+    </g>
+    <g font-size="11.5" fill="#6d665a">
+      <text x="505" y="163">4 · hides 甲寅</text><text x="605" y="163">9 · hides 甲子</text><text x="705" y="163" fill="#8a2f1c">2 · Moon marvel</text>
+      <text x="505" y="263" fill="#8a2f1c">3 · Star marvel</text><text x="605" y="263">5 · hides 甲辰</text><text x="705" y="263">7 · hides 甲申</text>
+      <text x="505" y="363">8 · hides 甲戌</text><text x="605" y="363" fill="#8a2f1c">1 · Sun marvel</text><text x="705" y="363">6 · hides 甲午</text>
+    </g>
+  </g>
+
+  <g font-size="13.5" fill="#24211c">
+    <text x="65" y="420">Order of placement: 戊 己 庚 辛 壬 癸 (the six ceremonials, 六仪), then 丁 丙 乙 (the three marvels, 三奇).</text>
+    <text x="65" y="442">Yang-dun counts the palaces forward from the configuration number (1, 2, 3 …); yin-dun counts backward (9, 8, 7 …).</text>
+    <text x="65" y="470">甲子常为六戊，甲戌常为六己，甲申常为六庚，甲午常为六辛，甲辰常为六壬，甲寅常为六癸。</text>
+    <text x="65" y="492">"Jiazi always becomes the sixth Wu, Jiaxu the sixth Ji, Jiashen the sixth Geng, Jiawu the sixth Xin,</text>
+    <text x="65" y="512">Jiachen the sixth Ren, Jiayin the sixth Gui." The commander-stem 甲 never appears: it hides under the ceremonials.</text>
+  </g>
+  <text x="65" y="542" font-size="12" fill="#6d665a">Marvels: 乙 Sun (日奇), 丙 Moon (月奇), 丁 Star (星奇). Sources: 太白阴经, scroll 8; 奇门遁甲统宗 for the two worked placements.</text>
+</svg>

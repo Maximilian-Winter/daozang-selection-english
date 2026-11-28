@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 640" width="820" height="640" font-family="Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif">
+  <rect width="820" height="640" fill="#fbf8f1"/>
+  <text x="410" y="32" text-anchor="middle" font-size="19" fill="#24211c" font-weight="bold">The board turned: yang-dun 1, the hour yichou (乙丑), south at the top</text>
+  <text x="410" y="56" text-anchor="middle" font-size="13" fill="#6d665a">In each palace: star of the heaven plate with the stem it carries · gate · stem of the earth plate</text>
+
+  <g fill="#fff" stroke="#24211c" stroke-width="1.4">
+    <rect x="185" y="75" width="150" height="150"/><rect x="335" y="75" width="150" height="150" fill="#f6ead9"/><rect x="485" y="75" width="150" height="150" fill="#e7d3bd" stroke="#8a2f1c" stroke-width="3"/>
+    <rect x="185" y="225" width="150" height="150"/><rect x="335" y="225" width="150" height="150" fill="#eee5d6"/><rect x="485" y="225" width="150" height="150"/>
+    <rect x="185" y="375" width="150" height="150"/><rect x="335" y="375" width="150" height="150"/><rect x="485" y="375" width="150" height="150"/>
+  </g>
+
+  <g text-anchor="middle" fill="#24211c">
+    <!-- palace 4 SE: star 天心 carries 癸, gate 惊, earth 辛 -->
+    <text x="260" y="98" font-size="11.5" fill="#6d665a">4 · 巽 SE</text>
+    <text x="260" y="130" font-size="19">天心 ‹癸›</text>
+    <text x="260" y="168" font-size="19">惊门</text>
+    <text x="260" y="208" font-size="19" fill="#6d665a">辛</text>
+
+    <!-- palace 9 S: 天蓬 carries 戊 (direct tally), gate 开, earth 乙 -->
+    <text x="410" y="98" font-size="11.5" fill="#6d665a">9 · 离 S</text>
+    <text x="410" y="130" font-size="19" fill="#8a2f1c">天蓬 ‹戊›</text>
+    <text x="410" y="168" font-size="19">开门</text>
+    <text x="410" y="208" font-size="19" fill="#6d665a">乙</text>
+
+    <!-- palace 2 SW: 天任 carries 丙, gate 休, earth 己 -->
+    <text x="560" y="98" font-size="11.5" fill="#6d665a">2 · 坤 SW</text>
+    <text x="560" y="130" font-size="19">天任 ‹<tspan fill="#8a2f1c">丙</tspan>›</text>
+    <text x="560" y="168" font-size="19" fill="#8a2f1c">休门</text>
+    <text x="560" y="208" font-size="19" fill="#6d665a">己</text>
+
+    <!-- palace 3 E: 天柱 carries 丁, gate 死, earth 庚 -->
+    <text x="260" y="248" font-size="11.5" fill="#6d665a">3 · 震 E</text>
+    <text x="260" y="280" font-size="19">天柱 ‹丁›</text>
+    <text x="260" y="318" font-size="19">死门</text>
+    <text x="260" y="358" font-size="19" fill="#6d665a">庚</text>
+
+    <!-- centre -->
+    <text x="410" y="248" font-size="11.5" fill="#6d665a">5 · centre</text>
+    <text x="410" y="300" font-size="14" fill="#6d665a">天禽 ‹壬› travels</text>
+    <text x="410" y="320" font-size="14" fill="#6d665a">with 天芮</text>
+    <text x="410" y="358" font-size="19" fill="#6d665a">壬</text>
+
+    <!-- palace 7 W: 天冲 carries 庚, gate 生, earth 丁 -->
+    <text x="560" y="248" font-size="11.5" fill="#6d665a">7 · 兑 W</text>
+    <text x="560" y="280" font-size="19">天冲 ‹庚›</text>
+    <text x="560" y="318" font-size="19">生门</text>
+    <text x="560" y="358" font-size="19" fill="#6d665a">丁</text>
+
+    <!-- palace 8 NE: 天芮 carries 己 (+天禽), gate 景, earth 丙 -->
+    <text x="260" y="398" font-size="11.5" fill="#6d665a">8 · 艮 NE</text>
+    <text x="260" y="430" font-size="19">天芮 ‹己›</text>
+    <text x="260" y="468" font-size="19">景门</text>
+    <text x="260" y="508" font-size="19" fill="#6d665a">丙</text>
+
+    <!-- palace 1 N: 天英 carries 乙, gate 杜, earth 戊 -->
+    <text x="410" y="398" font-size="11.5" fill="#6d665a">1 · 坎 N</text>
+    <text x="410" y="430" font-size="19">天英 ‹乙›</text>
+    <text x="410" y="468" font-size="19">杜门</text>
+    <text x="410" y="508" font-size="19" fill="#6d665a">戊</text>
+
+    <!-- palace 6 NW: 天辅 carries 辛, gate 伤, earth 癸 -->
+    <text x="560" y="398" font-size="11.5" fill="#6d665a">6 · 乾 NW</text>
+    <text x="560" y="430" font-size="19">天辅 ‹辛›</text>
+    <text x="560" y="468" font-size="19">伤门</text>
+    <text x="560" y="508" font-size="19" fill="#6d665a">癸</text>
+  </g>
+
+  <g font-size="13.5" fill="#24211c">
+    <text x="60" y="556">1. The hour yichou belongs to the decade of 甲子, which hides under 戊; its star, 天蓬, is the Direct Tally (直符).</text>
+    <text x="60" y="576">   "Set the Direct Tally over the hour stem": 天蓬 is carried over 乙 in palace 9, and the whole heaven plate turns with it.</text>
+    <text x="60" y="598">2. The gate of 甲子's palace, 休门, is the Direct Envoy (直使). It moves one palace per hour: 甲子 in 1, 乙丑 in 2.</text>
+    <text x="60" y="620">3. Read the board: in palace 2 (SW) the good gate 休 meets the Moon marvel 丙 on the heaven plate. Set out to the southwest.</text>
+  </g>
+</svg>

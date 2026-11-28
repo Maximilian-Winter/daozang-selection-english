@@ -1,6 +1,6 @@
 # The Gifts of the Mysterious Woman (九天玄女): A Dossier
 
-This dossier collects what the texts say about the gifts the Mysterious Woman of the Nine Heavens gave to the Yellow Emperor (黄帝) for his war against Chiyou (蚩尤), and reconstructs the methods behind them from the technical manuals that survive. It begins with two of the gifts: the formation charts of the *Woqi jing* (握奇经) and the Taiyi (太乙) board.
+This dossier collects what the texts say about the gifts the Mysterious Woman of the Nine Heavens gave to the Yellow Emperor (黄帝) for his war against Chiyou (蚩尤), and reconstructs the methods behind them from the technical manuals that survive. It covers three of the gifts so far: the formation charts of the *Woqi jing* (握奇经), the Taiyi (太乙) board, and the Dunjia (遁甲) board.
 
 All translations in this dossier are new. Chinese quotations follow the files of the [dzg2.0 corpus](https://github.com/qinxiaozhi/dzg2.0); paths and line numbers refer to it.
 
@@ -232,6 +232,149 @@ Read with both sources, Xuannü's "charts of the Great One, the Ten Essences and
 
 ---
 
+## 4. Concealing the Jia: the Dunjia board (遁甲式)
+
+**Sources:** Li Quan (李筌), *Taibai yinjing* (太白阴经, "The Hidden Classic of the White Planet", 759), scroll 8, "Dunjia" (`子藏/兵家/太白阴经.txt`, lines 2138–2262); Yang Weide (杨维德) and others, *Dunjia fuying jing* (遁甲符应经, "Scripture of Dunjia Talismans and Responses", compiled by imperial order in the Jingyou era, 1034–1038), with a preface by Emperor Renzong (`易藏/术数/遁甲符应经.txt`); *Liuyin dongwei dunjia zhenjing* (秘藏通玄变化六阴洞微遁甲真经, "True Scripture of Dunjia, Penetrating the Subtle through the Six Yin", in the Daoist Canon, `道藏/正统道藏洞神部/方法类/`).
+
+### 4.1 How the board came down
+
+The *Yongcheng jixian lu* calls this gift "the board of the five yin and five yang for concealing the Origin"; the *Yunji qiqian* reads "for concealing the Jia". The Tang military manual tells the same war story, with the Queen Mother's envoy in his black-fox cloak, and makes the board the outcome:
+
+> 经曰：黄帝征蚩尤，七十二战而不克。昼梦金人引领，长头，衣玄狐之裘，而言曰："某天帝之使，授符于帝。"帝惊悟，求其符不得，乃问风后、力牧。力牧曰："此天帝也。"乃于盛水之阳筑坛祭之。俄有玄龟、巨鳌从水中出，含符致于坛而去。似皮非皮，似绨非绨，以血为文，曰："天乙在前，太乙在后。"黄帝受符再拜，于是设九宫，置八门，布三奇、六仪，为阴阳二遁，凡一千八百局，名曰"天乙遁甲式"。
+
+The scripture says: The Yellow Emperor made war on Chiyou and fought seventy-two battles without victory. By day he dreamed of a golden man with a long neck and a tall head, dressed in a cloak of black fox, who said: "I am the envoy of the Heavenly Emperor, sent to give you a talisman." The Emperor woke with a start and looked for the talisman but could not find it. He asked Fenghou and Limu, and Limu said: "This is the Heavenly Emperor." So he built an altar on the north bank of the Sheng River and sacrificed there. Soon a black tortoise and a giant turtle came out of the water, carrying the talisman in their mouths; they laid it on the altar and left. It was like hide and not hide, like silk and not silk, and it was written in blood: **"The Heavenly One before, the Great One behind."** The Yellow Emperor received the talisman and bowed twice. He then set up the nine palaces, placed the eight gates, arranged the three marvels and the six ceremonials, and made the yin and yang concealments, eighteen hundred configurations in all. He called it **"the Heavenly One's board for concealing the Jia"**.
+
+[The black-fox cloak is the dress of the Queen Mother's envoy in the *Yongcheng jixian lu*. The file writes 元 for 玄 throughout, the Qing substitution for the Kangxi emperor's personal name; the quotation restores 玄.]
+
+Li Quan, a Daoist himself, ends the story with a warning:
+
+> 天道助顺，所以授黄帝符者，欲启圣人之心、赞圣人之事也。吉凶成败在乎道，不在乎符！今取其一家之书，以备参考耳。
+
+The Way of Heaven helps those who follow it. It gave the Yellow Emperor the talisman to open the heart of a sage and assist the work of a sage. **Good or bad fortune, success or failure, lie in the Way, not in the talisman!** I include this school's book here only for reference.
+
+The Song imperial preface gives the history of the configurations:
+
+> 稽夫遁甲之书出于《河图》。黄帝之世，命风后创名，始立阴阳二遁，共一千八十局。迨太公，约七十二局。留侯佐汉，议十八局。
+
+On examination, the books of Dunjia come from the River Chart. In the Yellow Emperor's time, Fenghou was commanded to name it, and first set up the yin and yang concealments, one thousand and eighty configurations in all. Taigong reduced them to seventy-two. When the Marquis of Liu [Zhang Liang] assisted the Han, he settled on eighteen.
+
+The Daoist Canon makes the attribution to the Mysterious Woman explicit. In the *Liuyin dongwei dunjia zhenjing*, six jade maidens bring the Yellow Emperor a casket of three scrolls "by the holy command of the Mysterious Woman of the Nine Heavens"; the first scroll teaches the elixir and holding the One, the second the ordering of the state, and
+
+> 下卷论战伐之事，遁甲者乃玄女之法。
+
+the third discusses war. **Dunjia is the method of the Mysterious Woman.**
+
+Its invisibility spell ends with her statutes:
+
+> 藏形隐迹，步我罡魁。我见其人，人无我知。……急急如九天玄女律令敕。
+
+I hide my form and conceal my tracks, pacing my Dipper stars. I see others; no one knows me. … Quickly, quickly, in accordance with the statutes of the Mysterious Woman of the Nine Heavens: so commanded!
+
+### 4.2 The board
+
+> 古法：遁者，隐也，幽隐之道。甲者，仪也，谓六甲六仪，在有直符天之贵神也，常隐于六戊之下。盖取用兵机，通神明之德，故以遁甲为名。
+
+The old method: *Dun* means to hide; it is the way of deep concealment. *Jia* is the ceremonial: the six Jia and six ceremonials, which hold the Direct Tally, the noble spirit of heaven, and which always hide beneath the sixth Wu. It takes the pivot of using troops and communicates with the virtue of the spirits; hence the name "concealing the Jia".
+
+> 昔黄帝受龙马之法，命风后演之而为遁甲，造式三重，法象三才：上层象天布九星；中层象人开八门；下层象地布八卦，以镇八方。随冬、夏二至，立阴、阳二遁，一顺一逆，以布三奇六仪也。
+
+In ancient times the Yellow Emperor received the method of the dragon-horse and commanded Fenghou to develop it into Dunjia. He made the board in three layers, modelled on the Three Powers: the upper layer, like Heaven, sets out the nine stars; the middle layer, like Man, opens the eight gates; the lower layer, like Earth, sets out the eight trigrams to hold down the eight directions. Following the winter and summer solstices he set up the yin and yang concealments, one running forward and one backward, to arrange the three marvels and six ceremonials.
+
+![The Dunjia board in three layers](img/dunjia-three-layers.svg)
+
+The Tang manual gives the fixed parts of the board:
+
+| Palace | Trigram | Star (九星) | Phase | Gate (八门) |
+|---|---|---|---|---|
+| 1 | 坎 N | 天蓬 Canopy | water | 休 Rest |
+| 2 | 坤 SW | 天芮 Grain | earth | 死 Death |
+| 3 | 震 E | 天冲 Thrust | wood | 伤 Harm |
+| 4 | 巽 SE | 天辅 Assistant | wood | 杜 Block |
+| 5 | centre | 天禽 Fowl | earth | — |
+| 6 | 乾 NW | 天心 Heart | metal | 开 Open |
+| 7 | 兑 W | 天柱 Pillar | earth | 惊 Fright |
+| 8 | 艮 NE | 天任 Burden | earth | 生 Life |
+| 9 | 离 S | 天英 Brilliance | fire | 景 View |
+
+Dunjia uses the plain Luoshu numbering. The Taiyi board shifts it by one place (section 3.1).
+
+### 4.3 Hiding the Jia
+
+> 直符者，六甲、六仪是也。甲子常为六戊，甲戌常为六己，甲申常为六庚，甲午常为六辛，甲辰常为六壬，甲寅常为六癸。三奇：乙为日奇，丙为月奇，丁为星奇。
+
+The Direct Tally is the six Jia and the six ceremonials. **Jiazi always becomes the sixth Wu; Jiaxu the sixth Ji; Jiashen the sixth Geng; Jiawu the sixth Xin; Jiachen the sixth Ren; Jiayin the sixth Gui.** The three marvels: Yi is the Sun marvel, Bing the Moon marvel, Ding the Star marvel.
+
+This is the "concealment" of the name. Of the ten heavenly stems, *jia* is the first, the commander. It never appears on the board: each of the six *jia* days that open a ten-day decade hides under one of the six ceremonials, 戊 to 癸. The remaining stems, 乙 丙 丁, are the three marvels, the bright helpers. "The five yin and five yang" of the *Yongcheng jixian lu* most probably refers to the ten stems, five of them yang (甲 丙 戊 庚 壬) and five yin (乙 丁 己 辛 癸).
+
+> 阳遁……逆布三奇，顺布六仪。阴遁……顺布三奇，逆布六仪。
+
+Yang-dun: lay out the three marvels backward and the six ceremonials forward. Yin-dun: lay out the three marvels forward and the six ceremonials backward.
+
+In practice the stems are placed in the order 戊 己 庚 辛 壬 癸 丁 丙 乙, starting in the palace of the configuration's number: forward through the palaces in yang-dun, backward in yin-dun. Placing the ceremonials "forward" then automatically places the marvels "backward" from the far end, which is what the Tang rule says.
+
+![Hiding the Jia: the stems on the earth plate](img/dunjia-earth-plates.svg)
+
+### 4.4 Which configuration: the calendar
+
+Yang-dun rules the half year after the winter solstice, yin-dun the half after the summer solstice. Each of the twenty-four solar terms (fifteen days) is divided into three periods of five days, the upper, middle and lower "origins" (上中下元), and each period uses one configuration:
+
+> 坎：冬至一七四，小寒二八五，大寒三九六。艮：立春八五二，雨水九六三，惊蛰一七四。震：春分三九六，清明四一七，谷雨五二八。巽：立夏四一七，小满五二八，芒种六三九。离：夏至九三六，小暑八二五，大暑七一四。坤：立秋二五八，处暑一四七，白露九三六。兑：秋分七一四，寒露六九三，霜降五八二。乾：立冬六九三，小雪五八二，大雪四七一。
+
+| Trigram | Solar term: configurations for the upper, middle and lower origin |
+|---|---|
+| 坎 (yang) | Winter Solstice 1·7·4 · Lesser Cold 2·8·5 · Greater Cold 3·9·6 |
+| 艮 (yang) | Spring Begins 8·5·2 · Rain Water 9·6·3 · Insects Awaken 1·7·4 |
+| 震 (yang) | Spring Equinox 3·9·6 · Clear and Bright 4·1·7 · Grain Rain 5·2·8 |
+| 巽 (yang) | Summer Begins 4·1·7 · Lesser Fullness 5·2·8 · Grain in Ear 6·3·9 |
+| 离 (yin) | Summer Solstice 9·3·6 · Lesser Heat 8·2·5 · Greater Heat 7·1·4 |
+| 坤 (yin) | Autumn Begins 2·5·8 · End of Heat 1·4·7 · White Dew 9·3·6 |
+| 兑 (yin) | Autumn Equinox 7·1·4 · Cold Dew 6·9·3 · Frost Descends 5·8·2 |
+| 乾 (yin) | Winter Begins 6·9·3 · Lesser Snow 5·8·2 · Greater Snow 4·7·1 |
+
+> 五日六十时为一元，五日竟一气……三百六十日当一岁之用。
+
+Five days of sixty double-hours make one origin … three hundred and sixty days serve for one year.
+
+[The verse form of this table in the *Dunjia fuying jing* names Lesser Fullness twice in the yang-dun half; the Tang prose table above is complete.]
+
+### 4.5 Turning the board
+
+> 凡课式之法，常以直符加时干。直符者，六甲也。时干者，时下所用之干也。假令阳用天元上元一局，甲己之日，夜半生甲子，即子在甲时也。授以直符，天蓬加北方六戊，所以加六戊者，以甲子常为六戊故也。鸡鸣乙丑，授以天蓬，直符加南方六乙，尽癸酉，十时皆以天蓬加干。至甲戌，则转直符用天芮。
+
+To work the board, always set the Direct Tally over the stem of the hour. The Direct Tally is the six Jia; the hour stem is the stem in use at that hour. Suppose yang-dun, heavenly origin, upper origin, configuration one, on a *jia* or *ji* day: at midnight *jiazi* is born, so the hour is the *jia* hour. Give it the Direct Tally: the star Canopy is set over the sixth Wu in the north. It is set over the sixth Wu because *jiazi* always becomes the sixth Wu. At cockcrow, *yichou*, give it Canopy again: the Direct Tally is set over the sixth Yi in the south. Through to *guiyou*, for ten hours, Canopy is always set over the stem. At *jiaxu* the Direct Tally changes and uses the star Grain.
+
+> 直事者，直八门事也……直事五日一易局，十时一易符，十时一易事。……阴遁逆行。
+
+The Direct Envoy is the gate on duty among the eight gates. … The configuration changes every five days, the Direct Tally every ten hours, the Direct Envoy every ten hours. … Yin-dun runs backward.
+
+> 凡子加子，直符、直事各伏其位，名曰伏吟。子加午，直符、直事各易其位，名曰反吟。虽致奇门，吉宿皆凶。
+
+When *zi* stands over *zi*, the Direct Tally and Direct Envoy each lie in their own place: this is called "hidden groaning" (伏吟). When *zi* stands over *wu*, each takes the opposite place: this is called "reversed groaning" (反吟). Even with marvels and gates and lucky stars, both are inauspicious.
+
+> 若开、休、生三吉门，有天上三奇合之，临一方，即其方之门为吉。道路清虚，可以出行修举，百事皆吉。
+
+If one of the three lucky gates, Open, Rest or Life, is joined by one of the three marvels on the heaven plate and faces a direction, the gate of that direction is auspicious. The road is clear and empty: one may set out and undertake things, and all affairs are auspicious.
+
+![The board turned: yang-dun 1, the hour yichou](img/dunjia-turning.svg)
+
+**The worked example**, step by step:
+
+1. The day is a *jia* or *ji* day in the upper origin after the winter solstice: yang-dun, configuration 1. The earth plate is laid out as in the previous chart, with 戊 in palace 1.
+2. The hour is *yichou*, the second hour of the decade that begins with *jiazi*. *Jiazi* hides under 戊 in palace 1, whose star is Canopy (天蓬): Canopy is the Direct Tally.
+3. The hour stem is 乙, which lies in palace 9 (south). Canopy is carried over palace 9, as the Tang manual says ("the Direct Tally is set over the sixth Yi in the south"). The whole heaven plate turns with it, and every star carries along the stem of its home palace.
+4. The gate of palace 1, Rest (休门), is the Direct Envoy. It moves one palace per hour in number order: *jiazi* in palace 1, *yichou* in palace 2. The other gates turn with it.
+5. Reading the board: in palace 2 (southwest) the lucky gate Rest meets the Moon marvel 丙, carried there on the heaven plate by the star Burden. By the Tang rule, the southwest is the auspicious direction at this hour.
+
+The example follows the turning-plate practice of the later manuals (*Qimen dunjia tongzong*), in which the stars keep their order around the eight outer palaces and the star of the centre travels with Grain. The Tang manual sometimes counts the palaces differently in its own examples, and its text there is hard to reconcile.
+
+**Note:** Later Dunjia boards add a fourth ring of eight spirits (八神), among them the Nine Heavens (九天) and the Nine Earths (九地). The Han fragments of *The Yellow Emperor Asks the Mysterious Woman about Warfare* already use the pair (section 3.4): strike from the Nine Heavens down onto the Nine Earths. A Ming Dunjia verse keeps the same rule:
+
+> 九天之上好扬兵，九地潜藏可立营。
+
+Above the Nine Heavens it is good to display the troops; hidden in the Nine Earths one can set up camp.
+
+---
+
 ## Sources in this collection
 
 | Text | File in dzg2.0 |
@@ -242,4 +385,9 @@ Read with both sources, Xuannü's "charts of the Great One, the Ten Essences and
 | 握奇经 | `子藏/兵家/握奇经.txt` |
 | 太乙金镜式经 | `易藏/术数/太乙金镜式经.txt`: palaces line 214, locating Taiyi line 61, five generals line 212, eight gates line 217, ten essences lines 431–470 and 677 |
 | 黄帝问玄女兵法 (fragments) | `子藏/兵家/黄帝问玄女兵法.txt` |
+| 太白阴经, scroll 8, 遁甲 | `子藏/兵家/太白阴经.txt`: origin story line 2140, Li Quan's warning line 2142, configuration table line 2158, Direct Tally line 2206, working the board line 2218 |
+| 遁甲符应经 | `易藏/术数/遁甲符应经.txt`: imperial preface line 5, definition line 13, three-layer board line 17 |
+| 秘藏通玄变化六阴洞微遁甲真经 | `道藏/正统道藏洞神部/方法类/秘藏通玄变化六阴洞微遁甲真经.txt`: Xuannü's casket line 43, invisibility spell line 27 |
+| 奇门遁甲统宗 (worked placements, turning plate) | `易藏/术数/奇门遁甲统宗.txt`, lines 231–237 |
+| 遁甲演义 (verse on the Nine Heavens and Nine Earths) | `易藏/术数/遁甲演义.txt`, line 700 |
 | 抱朴子内篇 | `道藏/正统道藏太清部/抱朴子内篇.txt`, lines 395, 563, 626 |
