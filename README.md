@@ -15,7 +15,18 @@ The collection centres on thunder rites (雷法), talismans (符), exorcism, and
 
 All source texts come from the **Daizhige 2.0 corpus (殆知阁 2.0)**, published by qinxiaozhi at **[github.com/qinxiaozhi/dzg2.0](https://github.com/qinxiaozhi/dzg2.0)** under the GNU GPL v3. The texts used are in its `道藏` folder, from commit [`42f8944`](https://github.com/qinxiaozhi/dzg2.0/tree/42f8944f29cdb954fd838f4e558441250f0fcc70). Each translation begins with the path of its source file, and the tables below link every translation to that file.
 
-## About the translations
+## Curated translations: the Writ of the Three Sovereigns (三皇文)
+
+The [`curated/`](curated/) folder holds translations of the surviving scriptures of the Writ of the Three Sovereigns (三皇文) tradition of the Cavern of Spirit (洞神). This was the text Ge Hong called the weightiest of all Daoist books, and the Tang court banned it in the 640s. Each text was translated in full, one at a time, by Claude Opus 5.5, and each comes with an introduction, notes and cross-references to the other texts. The first file also gives the history of the Writ, from Ge Hong and Bao Jing to the Tang ban, with references to the *Baopuzi* and the *Yunji qiqian*.
+
+| Translation | Chinese title | Source file in dzg2.0 |
+|---|---|---|
+| [The Writ of the Three Sovereigns and the Song-era *Inner Secret Writ*](curated/sanhuang_neimiwen_seal_chapters.md) | 太清金阙玉华仙书八极神章三皇内秘文 | [正统道藏洞神部/方法类/太清金阙玉华仙书八极神章三皇内秘文.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%A5%9E%E9%83%A8/%E6%96%B9%E6%B3%95%E7%B1%BB/%E5%A4%AA%E6%B8%85%E9%87%91%E9%98%99%E7%8E%89%E5%8D%8E%E4%BB%99%E4%B9%A6%E5%85%AB%E6%9E%81%E7%A5%9E%E7%AB%A0%E4%B8%89%E7%9A%87%E5%86%85%E7%A7%98%E6%96%87.txt) |
+| [Scripture of the Primal Transformations of the Eight Emperors](curated/dongshen_badi_yuanbian_jing.md) | 洞神八帝元变经 | [正统道藏正一部/洞神八帝元变经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%AD%A3%E4%B8%80%E9%83%A8/%E6%B4%9E%E7%A5%9E%E5%85%AB%E5%B8%9D%E5%85%83%E5%8F%98%E7%BB%8F.txt) |
+| [Scripture of the Wondrous Essence of the Eight Emperors](curated/dongshen_badi_miaojing.md) | 洞神八帝妙精经 | [正统道藏洞神部/本文类/洞神八帝妙精经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%A5%9E%E9%83%A8/%E6%9C%AC%E6%96%87%E7%B1%BB/%E6%B4%9E%E7%A5%9E%E5%85%AB%E5%B8%9D%E5%A6%99%E7%B2%BE%E7%BB%8F.txt) |
+| [The Ordination Rites of the Three Sovereigns](curated/dongshen_sanhuang_ordination.md) | 太上洞神三皇仪, 太上洞神三皇传授仪 | [正统道藏洞神部/威仪类/太上洞神三皇仪.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%B4%9E%E7%A5%9E%E9%83%A8/%E5%A8%81%E4%BB%AA%E7%B1%BB/%E5%A4%AA%E4%B8%8A%E6%B4%9E%E7%A5%9E%E4%B8%89%E7%9A%87%E4%BB%AA.txt), [正统道藏正一部/太上洞神三皇传授仪.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E6%AD%A3%E4%B8%80%E9%83%A8/%E5%A4%AA%E4%B8%8A%E6%B4%9E%E7%A5%9E%E4%B8%89%E7%9A%87%E4%BC%A0%E6%8E%88%E4%BB%AA.txt) |
+
+## About the batch translations (`translations/main/`)
 
 - They were made by Claude Sonnet 5.5 (Anthropic) through the Message Batches API. Each text was split into chunks of about 3,000–4,000 characters, which were translated in order.
 - Every chunk is translated in full, including litanies, lists of names and incantations. Interlinear notes in the source appear as `[Note: …]`.
@@ -24,7 +35,7 @@ All source texts come from the **Daizhige 2.0 corpus (殆知阁 2.0)**, publishe
 - Recipes that call for toxic substances (cinnabar, mercury, realgar, arsenic, lead) are translated as written and marked `[Toxic: …]`. They are historical documents, not instructions to follow.
 - These are reading translations made by a machine and not reviewed by a specialist. Rare technical terms may be rendered loosely. Check the source before quoting any passage as authoritative.
 
-## Contents
+## Contents of `translations/main/`
 
 ### Thunder rites, exorcism and spirit codes
 
@@ -127,6 +138,7 @@ All source texts come from the **Daizhige 2.0 corpus (殆知阁 2.0)**, publishe
 | `texts.json` | the named sets of source texts, as paths relative to `root`. An entry may limit a text to a line range (`start_line`/`end_line`) or match several files with `glob` |
 | `glossary.md` | fixed renderings, sent with the instructions in every request |
 | `translations/main/` | the assembled translations, one Markdown file per text |
+| `curated/` | the individually made Writ of the Three Sovereigns translations (not produced by the pipeline) |
 | `work/` | chunks, raw per-chunk output and the manifest (not tracked by git) |
 
 ### Commands
