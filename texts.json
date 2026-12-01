@@ -2,7 +2,8 @@
   "root": "../dzg2.0/道藏",
   "roots": {
     "dzg2.0/集藏": "../dzg2.0/集藏",
-    "dzg2.0/子藏": "../dzg2.0/子藏"
+    "dzg2.0/子藏": "../dzg2.0/子藏",
+    "dzg2.0/易藏": "../dzg2.0/易藏"
   },
   "sets": {
     "pilot": [
@@ -416,6 +417,32 @@
         "root": "dzg2.0/子藏",
         "path": "兵家/虎钤经.txt",
         "title": "虎钤经"
+      },
+      {
+        "id": "dunjia_fuying_jing",
+        "style": "manuals",
+        "names": "dunjia",
+        "root": "dzg2.0/易藏",
+        "path": "术数/遁甲符应经.txt",
+        "title": "遁甲符应经",
+        "start_line": 3
+      },
+      {
+        "id": "dunjia_yanyi",
+        "style": "manuals",
+        "names": "dunjia",
+        "root": "dzg2.0/易藏",
+        "path": "术数/遁甲演义.txt",
+        "title": "遁甲演义",
+        "start_line": 14
+      },
+      {
+        "id": "qimen_tongzong",
+        "style": "manuals",
+        "names": "dunjia",
+        "root": "dzg2.0/易藏",
+        "path": "术数/奇门遁甲统宗.txt",
+        "title": "奇门遁甲统宗"
       }
     ]
   }

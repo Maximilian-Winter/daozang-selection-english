@@ -13,13 +13,13 @@ The collection centres on thunder rites (雷法), talismans (符), exorcism, and
 - the *Taiping jing* (太平经), the Han-dynasty *Scripture of Great Peace*, in the 57 scrolls preserved in the Canon, with its Tang digest;
 - the *Great Cavern Scripture* (上清大洞真经), the *Yellow Court* (黄庭内景玉经) and the *Cantong qi* (周易参同契).
 
-It also includes Li Quan's *Hidden Classic of Taibai* (太白阴经, 759), a Tang war manual with chapters on the Dunjia board and on the Liuren board, which it says the Mysterious Woman made, and Xu Dong's *Tiger Seal Classic* (虎钤经), a Song war manual in 20 scrolls and 210 sections.
+It also includes Li Quan's *Hidden Classic of Taibai* (太白阴经, 759), a Tang war manual with chapters on the Dunjia board and on the Liuren board, which it says the Mysterious Woman made, and Xu Dong's *Tiger Seal Classic* (虎钤经), a Song war manual in 20 scrolls and 210 sections. Three books explain the Dunjia board: the Song *Dunjia Classic of Talismanic Response* (遁甲符应经), the Ming *Dunjia Explained* (遁甲演义) and the *Great Compendium of Qimen Dunjia* (奇门遁甲统宗).
 
 It also includes eight Ming and Qing novels of gods, immortals and demons, among them *Investiture of the Gods* (封神演义) and the *Unofficial History of the Female Immortals* (女仙外史), in which the Mysterious Woman of the Nine Heavens teaches the Heavenly Book.
 
 ## Source
 
-All source texts come from the **Daizhige 2.0 corpus (殆知阁 2.0)**, published by qinxiaozhi at **[github.com/qinxiaozhi/dzg2.0](https://github.com/qinxiaozhi/dzg2.0)** under the GNU GPL v3. The scriptures are in its `道藏` folder, the war manuals in its `子藏` folder and the novels in its `集藏` folder, from commit [`42f8944`](https://github.com/qinxiaozhi/dzg2.0/tree/42f8944f29cdb954fd838f4e558441250f0fcc70). Each translation begins with the path of its source file, and the tables below link every translation to that file.
+All source texts come from the **Daizhige 2.0 corpus (殆知阁 2.0)**, published by qinxiaozhi at **[github.com/qinxiaozhi/dzg2.0](https://github.com/qinxiaozhi/dzg2.0)** under the GNU GPL v3. The scriptures are in its `道藏` folder, the war manuals in its `子藏` folder, the Dunjia books in its `易藏` folder and the novels in its `集藏` folder, from commit [`42f8944`](https://github.com/qinxiaozhi/dzg2.0/tree/42f8944f29cdb954fd838f4e558441250f0fcc70). Each translation begins with the path of its source file, and the tables below link every translation to that file.
 
 ## Curated translations
 
@@ -60,6 +60,8 @@ The [`curated/`](curated/) folder holds individually made translations. The firs
 - In *The Hidden Classic of Taibai*, the English title and the heading levels were made consistent after translation, and a note was added in scroll 10 where the Six Ding is missing from the camp layout.
 - In *The Tiger Seal Classic*, each chunk was translated with the list of fixed names in [`styles/names/huqian.md`](styles/names/huqian.md). Two repeated headings were removed after translation. `虎钤经.txt` has 94 damaged characters, most of them rare characters replaced by a wrong symbol. Before translation, 63 of them were replaced or removed. [`repairs/huqian_jing.py`](repairs/huqian_jing.py) lists each repair with its evidence. The other 31 were left as they are in the source. Not all of them are marked `[…]` in the translation.
 - `神机制敌太白阴经.txt` is used for the *Taibai yinjing*. The other copy in dzg2.0, `太白阴经.txt`, has scrambled text in line 987.
+- The three Dunjia books were translated with the list of fixed titles and pattern names in [`styles/names/dunjia.md`](styles/names/dunjia.md). In *Dunjia Explained* and the *Great Compendium*, the numbers in the scroll headings were changed to digits after translation. The modern introductions in the files of the *Dunjia Classic of Talismanic Response* and *Dunjia Explained* are not translated (`start_line` in `texts.json`). References to figures that are not in the file of *Dunjia Explained* appear as `[diagram — image not in source]`.
+- Scroll 3 of the *Dunjia Classic of Talismanic Response* is missing in the source (卷下（缺）). Scrolls 4 to 9 of the *Great Compendium* are omitted in the source (卷之四～九（略）). Its table of contents lists the 18 yang and yin configurations for these scrolls.
 - Some recipes call for toxic substances. They are translated as written, and some are marked `[Toxic: …]`. A recipe without this mark may also be toxic. They are historical documents, not instructions to follow.
 - Like the other batch translations, these are reading translations made by a machine and not reviewed by a specialist. Check the source before relying on a rule or a number.
 
@@ -173,6 +175,9 @@ The [`curated/`](curated/) folder holds individually made translations. The firs
 |---|---|---:|---|
 | [The Hidden Classic of Taibai: Divine Devices for Mastering the Enemy](translations/handbooks/taibai_yinjing.md) | 神机制敌太白阴经 | 73,773 | [兵家/神机制敌太白阴经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E5%AD%90%E8%97%8F/%E5%85%B5%E5%AE%B6/%E7%A5%9E%E6%9C%BA%E5%88%B6%E6%95%8C%E5%A4%AA%E7%99%BD%E9%98%B4%E7%BB%8F.txt) |
 | [The Tiger Seal Classic](translations/handbooks/huqian_jing.md) | 虎钤经 | 84,812 | [兵家/虎钤经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E5%AD%90%E8%97%8F/%E5%85%B5%E5%AE%B6/%E8%99%8E%E9%92%A4%E7%BB%8F.txt) |
+| [The Dunjia Classic of Talismanic Response](translations/handbooks/dunjia_fuying_jing.md) | 遁甲符应经 | 11,972 | [术数/遁甲符应经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E6%98%93%E8%97%8F/%E6%9C%AF%E6%95%B0/%E9%81%81%E7%94%B2%E7%AC%A6%E5%BA%94%E7%BB%8F.txt), lines 3–end |
+| [Dunjia Explained](translations/handbooks/dunjia_yanyi.md) | 遁甲演义 | 41,956 | [术数/遁甲演义.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E6%98%93%E8%97%8F/%E6%9C%AF%E6%95%B0/%E9%81%81%E7%94%B2%E6%BC%94%E4%B9%89.txt), lines 14–end |
+| [The Great Compendium of Qimen Dunjia](translations/handbooks/qimen_tongzong.md) | 奇门遁甲统宗 | 48,052 | [术数/奇门遁甲统宗.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E6%98%93%E8%97%8F/%E6%9C%AF%E6%95%B0/%E5%A5%87%E9%97%A8%E9%81%81%E7%94%B2%E7%BB%9F%E5%AE%97.txt) |
 
 ## Contents of `translations/novels/`
 
@@ -192,7 +197,7 @@ The [`curated/`](curated/) folder holds individually made translations. The firs
 ### Requirements
 
 - Python 3.10 or later and the Anthropic Python SDK (`pip install anthropic`).
-- A clone of [dzg2.0](https://github.com/qinxiaozhi/dzg2.0) beside this repository. `texts.json` reads the scriptures from `../dzg2.0/道藏`, the war manuals from `../dzg2.0/子藏` and the novels from `../dzg2.0/集藏`:
+- A clone of [dzg2.0](https://github.com/qinxiaozhi/dzg2.0) beside this repository. `texts.json` reads the scriptures from `../dzg2.0/道藏`, the war manuals from `../dzg2.0/子藏`, the Dunjia books from `../dzg2.0/易藏` and the novels from `../dzg2.0/集藏`:
 
   ```
   parent/
