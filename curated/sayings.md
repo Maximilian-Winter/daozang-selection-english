@@ -69,3 +69,17 @@ Bosong was a real person: Zhang Song (张竦), a scholar the *Book of Han* calls
 **Note:** Someone describes an army that has the timing of Heaven and the advantage of ground, but its generals are arrogant and slack and its plans are careless. Xu Dong says it can be struck. When he is asked how, since it has both Heaven and Earth on its side, this is his answer.
 
 He begins with a famous line from the *Book of Rites*, in the chapter "The Evolution of Rites" (礼运): "Man is the heart of Heaven and Earth and the beginning of the Five Phases" (人者，天地之心也，五行之端也). There it places human beings at the centre of the world. Xu Dong uses it on the battlefield: if man is the heart, then Heaven's timing and good ground are only the outward form. An army with a crooked heart has nothing inside it. Next he is asked about the opposite case: a disciplined army under a wise general, with neither Heaven's timing nor good ground. His answer is that it cannot yet be struck.
+
+---
+
+## 6. The two snails
+
+> 田螺舞，能知风雨。敌若来迫，入我城所。……敌若不来，各守塌廓。急急如律令。
+
+> Pond snails, dance, you who know the wind and rain! If the enemy comes pressing, come into my city. … If the enemy does not come, each keep to your own walls. Quickly, quickly, in accordance with the statutes!
+
+**Source:** Yang Weide (杨维德) and others, *The Dunjia Classic of Talismanic Response* (遁甲符应经, Song), at the end of scroll 2, "Method Against Pestilence When the Army Marches" (出军疫疡携法). Chinese: [`易藏/术数/遁甲符应经.txt`](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E6%98%93%E8%97%8F/%E6%9C%AF%E6%95%B0/%E9%81%81%E7%94%B2%E7%AC%A6%E5%BA%94%E7%BB%8F.txt), line 540. English: [`translations/handbooks/dunjia_fuying_jing.md`](../translations/handbooks/dunjia_fuying_jing.md), at the end of scroll 2.
+
+**Note:** This is a military oracle. You take a dish, draw a black line across it, and put one snail on each side. The left one is you, the host; the right one is the guest, your enemy. You chant these words and leave the dish out under the stars. "If the left invades the right, you win. If the right invades the left, you lose. If neither invades the other, there is no battle" (左侵右则胜，右侵左则败，不相侵，不战也). So scroll 2 of a Song handbook that opens with an imperial preface ends with two snails on a plate. Scroll 3 is missing from the source file.
+
+The dots in the translation mark a garbled line in the source (田螺京索，风雨不着). 塌 in the last line is probably a misprint for 城, "city wall". The last line makes good advice on its own: if nobody is attacking, stay behind your own walls. Or, for a snail, in your shell.

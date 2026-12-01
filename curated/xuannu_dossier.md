@@ -270,6 +270,14 @@ Its invisibility spell ends with her statutes:
 
 I hide my form and conceal my tracks, pacing my Dipper stars. I see others; no one knows me. … Quickly, quickly, in accordance with the statutes of the Mysterious Woman of the Nine Heavens: so commanded!
 
+A later legend carries the gift on to Zhuge Liang (诸葛亮, 181–234). *The Complete Secret Book of Qimen Dunjia* (奇门遁甲秘笈大全) has a preface in the name of Liu Ji (刘基), dated 1371. In its last part it includes a book credited to Zhuge Liang, the *Golden Casket and Jade Mirror* (金函玉镜). The preface to that book says:
+
+> 是书始自上古圣皇轩辕氏破蚩尤不胜，斋戒上感九天玄女，传授驱役六丁玉女之神，诸遁甲旬内逐日遁时，书为八门定以吉凶，分内外胜负集为秘书一编传于世间，而孔明得之于龙门山岩穴之间。
+
+This book began in high antiquity, when the sage sovereign Xuanyuan [the Yellow Emperor] attacked Chiyou and could not prevail. **He fasted, and so moved the Mysterious Woman of the Nine Heavens above. She passed down the art of commanding the spirits of the Six Ding and the Jade Maidens,** with the Dunjia concealments for each day and each hour of the ten-day periods. These were written down under the eight gates, with good and bad fortune fixed, inner and outer and victory and defeat set apart, and gathered into one secret book that was handed down in the world. Kongming [Zhuge Liang] found it in a cave on Mount Longmen.
+
+[This is legend, not evidence that Zhuge Liang used Dunjia. The *Secret Book* credits its contents to famous men, and the sources used here do not date the preface. It links three things found elsewhere in this dossier: the Yellow Emperor's fast, the Six Ding and the Jade Maidens, and Dunjia as the Mysterious Woman's art. Source: `易藏/术数/奇门遁甲秘笈大全.txt`, line 5991.]
+
 ### 4.2 The board
 
 > 古法：遁者，隐也，幽隐之道。甲者，仪也，谓六甲六仪，在有直符天之贵神也，常隐于六戊之下。盖取用兵机，通神明之德，故以遁甲为名。
@@ -895,6 +903,7 @@ The forty-year rule that runs through the Writ of the Three Sovereigns runs thro
 | *Huangdi longshou jing* | Daoist Canon | the Yellow Emperor's last words: "I received this scripture from the Mysterious Woman" |
 | *Yongcheng jixian lu* | 913 | the Yellow Emperor's teacher, who descends on a cinnabar phoenix and gives the six gifts |
 | *Liuyin dongwei dunjia zhenjing* | Daoist Canon | "Dunjia is the method of the Mysterious Woman"; spells end "by the statutes of the Mysterious Woman of the Nine Heavens" |
+| Preface to the *Golden Casket and Jade Mirror* (in the *Complete Secret Book of Qimen Dunjia*) | undated here; the book is credited to Zhuge Liang | moved by the Yellow Emperor's fast, she passes down the Six Ding, the Jade Maidens and Dunjia; Zhuge Liang later finds the book in a cave |
 
 Across a thousand years she is the same figure: the teacher who arrives when the Emperor has failed by force, and who gives him methods rather than victories.
 
@@ -926,6 +935,7 @@ The Emperor drew it out, and so destroyed Chiyou.
 | 遁甲符应经 | `易藏/术数/遁甲符应经.txt`: imperial preface line 5, definition line 13, three-layer board line 17 |
 | 秘藏通玄变化六阴洞微遁甲真经 | `道藏/正统道藏洞神部/方法类/秘藏通玄变化六阴洞微遁甲真经.txt`: Xuannü's casket line 43, invisibility spell line 27 |
 | 奇门遁甲统宗 (worked placements, turning plate) | `易藏/术数/奇门遁甲统宗.txt`, lines 231–237 |
+| 奇门遁甲秘笈大全 (preface to the 金函玉镜; preface in the name of 刘基) | `易藏/术数/奇门遁甲秘笈大全.txt`, lines 5991 and 5–35 |
 | 遁甲演义 (verse on the Nine Heavens and Nine Earths) | `易藏/术数/遁甲演义.txt`, line 700 |
 | 太白阴经, scroll 9, 玄女式 | `子藏/兵家/太白阴经.txt`: origin line 2416, monthly generals 2418, four corners 2422, four lessons 2436, the Heavenly One 2442, twelve generals 2446, groaning 2452, spirits inside and outside 2460, the camp 2484 |
 | 五行大义 (the Mysterious Woman's Classic of the Board; the thirty-six animals) | `易藏/术数/五行大义.txt`, lines 238 and 264 |
