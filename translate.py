@@ -10,7 +10,7 @@ Commands
   assemble SET... --tag T            join finished chunks into one Markdown file per text
   cost --tag T                       sum the billed usage of tag T
 
-`submit --only refused,truncated,empty,wrong_language,errored` resubmits chunks in those states, e.g. with another model.
+`submit --only refused,truncated,empty,wrong_language,copied_source,stray_text,errored` resubmits chunks in those states, e.g. with another model.
 The API key is read from ANTHROPIC_API_KEY, or else from the file given by --key-file.
 """
 
@@ -25,6 +25,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 WORK = HERE / "work"
 CHUNKS = WORK / "chunks"
+STYLES = HERE / "styles"
 OUTPUT = HERE / "translations"
 DEFAULT_KEY_FILE = Path.home() / ".config" / "anthropic" / "translation_key.txt"
 
@@ -50,6 +51,11 @@ EST_INPUT_TOKENS_PER_CHAR = 1.2
 EST_OUTPUT_TOKENS_PER_CHAR = 1.8
 
 HEADING_RE = re.compile(r"卷之|^\s*卷[一二三四五六七八九十百千]+|^\s*第[一二三四五六七八九十百千]+[章品篇]")
+CHAPTER_NUMBER = "第[一二三四五六七八九十百零〇叁]+"
+# A novel chapter heading on its own line. The last character of 第N回 can be misprinted or missing.
+CHAPTER_RE = re.compile(rf"^\s*{CHAPTER_NUMBER}(?:回|国?(?:\s|$))")
+# The gap before a chapter heading that directly follows the end of a sentence on the same line.
+MIDLINE_CHAPTER_RE = re.compile(rf"(?<=[。！？；”])[ \u3000]*(?={CHAPTER_NUMBER}(?:回|国?[ \u3000]))")
 SENTENCE_END_RE = re.compile(r"(?<=[。！？；])")
 
 INSTRUCTIONS = """You translate classical Chinese Daoist scriptures into English for a reader who enjoys these texts for their content: their cosmology, hierarchies of deities, and ritual methods (thunder rites, talismans, incantations, visualizations). The reader is not a specialist.
@@ -82,16 +88,28 @@ def die(msg):
 def load_config():
     cfg = json.loads((HERE / "texts.json").read_text("utf-8"))
     root = (HERE / cfg["root"]).resolve()
-    return root, cfg["sets"]
+    roots = {name: (HERE / path).resolve() for name, path in cfg.get("roots", {}).items()}
+    return root, cfg["sets"], roots
+
+
+def read_source(path):
+    """Text of a source file with Unix line endings: UTF-16 if it starts with a UTF-16 BOM, else UTF-8."""
+    data = path.read_bytes()
+    if data[:2] in (b"\xff\xfe", b"\xfe\xff"):
+        text = data.decode("utf-16", errors="replace")
+    else:
+        text = data.decode("utf-8", errors="replace")
+    return text.removeprefix("\ufeff").replace("\r\n", "\n").replace("\r", "\n")
 
 
 def resolve_texts(set_names):
-    root, sets = load_config()
+    default_root, sets, roots = load_config()
     texts, seen = [], set()
     for name in set_names:
         if name not in sets:
             die(f"unknown set {name!r}; known sets: {', '.join(sets)}")
         for entry in sets[name]:
+            root = roots[entry["root"]] if "root" in entry else default_root
             if "glob" in entry:
                 folder = root / Path(entry["glob"]).parent
                 pattern = Path(entry["glob"]).name
@@ -136,7 +154,7 @@ def chunk_text(text):
             units.append(line)
     chunks, cur, cur_len = [], [], 0
     for unit in units:
-        is_heading = bool(HEADING_RE.search(unit))
+        is_heading = bool(HEADING_RE.search(unit)) or (text.style == "tales" and bool(CHAPTER_RE.search(unit)))
         if cur and (cur_len + len(unit) > MAX_CHARS
                     or cur_len >= TARGET_CHARS
                     or (is_heading and cur_len >= MIN_CHARS_BEFORE_HEADING)):
@@ -156,15 +174,23 @@ class Text:
         self.abspath = item["abspath"]
         self.start_line = item.get("start_line")
         self.end_line = item.get("end_line")
+        self.style = item.get("style")
+        self.names = item.get("names")
+        self.fixed_title = item.get("title")
+        self.source = item.get("root", "dzg2.0/道藏")
 
     def read_lines(self):
-        lines = self.abspath.read_text("utf-8", errors="replace").replace("\r\n", "\n").split("\n")
+        lines = read_source(self.abspath).split("\n")
         if self.start_line:
             lines = lines[self.start_line - 1:self.end_line]
+        if self.style == "tales":
+            lines = MIDLINE_CHAPTER_RE.sub("\n", "\n".join(lines)).split("\n")
         return [l.rstrip() for l in lines if l.strip()]
 
     def title(self):
-        lines = self.abspath.read_text("utf-8", errors="replace").split("\n", 1)
+        if self.fixed_title:
+            return self.fixed_title
+        lines = read_source(self.abspath).split("\n", 1)
         return lines[0].strip() or self.abspath.stem
 
     def chunk_dir(self):
@@ -228,10 +254,19 @@ def make_client(args):
     die(f"no API key: set ANTHROPIC_API_KEY or write the key to {key_file}")
 
 
-def system_blocks():
+def system_blocks(style=None, names=None):
+    """System prompt, followed by the glossary.
+
+    Without a style the prompt is INSTRUCTIONS. With one it is styles/voice.md and styles/<style>.md,
+    plus the book's own word list styles/names/<names>.md if the text has one.
+    """
+    instructions = INSTRUCTIONS
+    if style:
+        files = ["voice", style] + ([f"names/{names}"] if names else [])
+        instructions = "\n".join((STYLES / f"{name}.md").read_text("utf-8") for name in files)
     glossary = (HERE / "glossary.md").read_text("utf-8")
     return [
-        {"type": "text", "text": INSTRUCTIONS},
+        {"type": "text", "text": instructions},
         {"type": "text", "text": glossary, "cache_control": {"type": "ephemeral", "ttl": "1h"}},
     ]
 
@@ -254,6 +289,29 @@ def cjk_share(text):
     return cjk / (cjk + latin + 1)
 
 
+def has_untranslated_line(text):
+    """True if a line has at least 8 Chinese characters and no Latin letters.
+
+    Table rows and lines in parentheses (a chapter's Chinese title below its heading) are not checked.
+    """
+    return any(len(re.findall(r"[一-鿿]", line)) >= 8 and not re.search(r"[A-Za-z]", line)
+               for line in text.splitlines() if not line.lstrip().startswith(("|", "(", "（")))
+
+
+def has_stray_text(text):
+    """True if a novel chunk talks about the translation itself or has a chapter heading that is not from the source.
+
+    A heading counts as not from the source if it says "(continued)", or if neither it nor the line below it
+    contains Chinese.
+    """
+    if re.search(r"the chunk|translation follows|^hmm", text, re.IGNORECASE | re.MULTILINE):
+        return True
+    lines = [line for line in text.splitlines() if line.strip()]
+    return any(line.startswith("## ") and ("(continued)" in line
+                                           or not re.search(r"[一-鿿]", " ".join(lines[i:i + 2])))
+               for i, line in enumerate(lines))
+
+
 def custom_id(text_id, i):
     return f"{text_id}__{i:04d}"
 
@@ -265,10 +323,10 @@ def cmd_submit(args):
     texts = [Text(t) for t in resolve_texts(args.sets)]
     manifest = load_manifest(args.tag)
     resubmit = set(args.only.split(",")) if args.only else None
-    system = system_blocks()
-    requests, id_map = [], {}
+    requests, id_map, styles = [], {}, {}
     for t in texts:
         chunks = t.chunks()
+        system = system_blocks(t.style, t.names)
         if not chunks:
             die(f"no chunks for {t.id}; run prepare first")
         for i in range(len(chunks)):
@@ -290,6 +348,7 @@ def cmd_submit(args):
                 ),
             ))
             id_map[requests[-1]["custom_id"]] = cid
+            styles[cid] = t.style
     if not requests:
         print("nothing to submit")
         return
@@ -307,7 +366,9 @@ def cmd_submit(args):
             "collected": False, "ids": {r["custom_id"]: id_map[r["custom_id"]] for r in part},
         }
         for r in part:
-            manifest["chunks"][id_map[r["custom_id"]]] = {"status": "submitted", "batch": batch.id, "model": args.model}
+            cid = id_map[r["custom_id"]]
+            manifest["chunks"][cid] = {"status": "submitted", "batch": batch.id, "model": args.model,
+                                       "style": styles[cid]}
         save_manifest(args.tag, manifest)
         print(f"submitted batch {batch.id}: {len(part)} requests")
 
@@ -360,6 +421,10 @@ def cmd_collect(args):
                     entry["status"] = "empty"
                 elif cjk_share(text) > MAX_CJK_SHARE:
                     entry["status"] = "wrong_language"
+                elif entry.get("style") == "tales" and has_untranslated_line(text):
+                    entry["status"] = "copied_source"
+                elif entry.get("style") == "tales" and has_stray_text(text):
+                    entry["status"] = "stray_text"
                 else:
                     entry["status"] = "done"
                 if text:
@@ -395,10 +460,10 @@ def cmd_assemble(args):
             else:
                 missing.append(i + 1)
                 parts.append(f"> **[Chunk {i + 1} of {len(chunks)} not translated: {state or 'not submitted'}]**")
-        lines = f" (lines {t.start_line}–{t.end_line})" if t.start_line else ""
+        lines = f" (lines {t.start_line}–{t.end_line or 'end'})" if t.start_line else ""
+        images = "" if t.style == "tales" else "; talisman images are not in the source text"
         header = (f"# {t.title()}\n\n"
-                  f"*Source: `dzg2.0/道藏/{t.path}`{lines}. Machine translation, chunk by chunk; "
-                  f"talisman images are not in the source text.*\n\n---\n\n")
+                  f"*Source: `{t.source}/{t.path}`{lines}. Machine translation, chunk by chunk{images}.*\n\n---\n\n")
         (dest / f"{t.id}.md").write_text(header + "\n\n".join(parts) + "\n", "utf-8")
         status = f"{len(chunks) - len(missing)}/{len(chunks)} chunks"
         print(f"{t.id:45s} {status}" + (f"  missing: {missing[:20]}" if missing else ""))
@@ -444,7 +509,7 @@ def main():
     p.add_argument("--tag", required=True)
     p.add_argument("--model", default="claude-sonnet-5-5")
     p.add_argument("--effort", default="medium", choices=["low", "medium", "high", "xhigh", "max"])
-    p.add_argument("--only", help="comma-separated chunk states to resubmit, e.g. refused,truncated,empty,wrong_language,errored,expired")
+    p.add_argument("--only", help="comma-separated chunk states to resubmit, e.g. refused,truncated,empty,wrong_language,copied_source,stray_text,errored,expired")
     p.add_argument("--dry-run", action="store_true")
     p.set_defaults(func=cmd_submit)
 

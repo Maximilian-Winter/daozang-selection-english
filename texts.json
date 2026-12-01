@@ -1,5 +1,8 @@
 {
   "root": "../dzg2.0/道藏",
+  "roots": {
+    "dzg2.0/集藏": "../dzg2.0/集藏"
+  },
   "sets": {
     "pilot": [
       {
@@ -317,6 +320,84 @@
       {
         "id": "lingbao_lingjiao_jidu_jinshu",
         "path": "正统道藏洞玄部/威仪类/灵宝领教济度金书.txt"
+      }
+    ],
+    "novels": [
+      {
+        "id": "nvxian_waishi",
+        "style": "tales",
+        "names": "nvxian_waishi",
+        "root": "dzg2.0/集藏",
+        "path": "小说/女仙外史.txt",
+        "title": "女仙外史",
+        "start_line": 3
+      },
+      {
+        "id": "fengshen_yanyi",
+        "style": "tales",
+        "names": "fengshen",
+        "root": "dzg2.0/集藏",
+        "path": "演义/封神演义.txt",
+        "title": "封神演义",
+        "start_line": 56
+      },
+      {
+        "id": "xu_xiyouji",
+        "style": "tales",
+        "names": "xuxiyou",
+        "root": "dzg2.0/集藏",
+        "path": "小说/西游记补.txt",
+        "title": "续西游记",
+        "start_line": 401
+      },
+      {
+        "id": "xiyoubu",
+        "style": "tales",
+        "names": "xiyoubu",
+        "root": "dzg2.0/集藏",
+        "path": "小说/西游记补.txt",
+        "title": "西游补",
+        "start_line": 2,
+        "end_line": 400
+      },
+      {
+        "id": "dongyouji",
+        "style": "tales",
+        "names": "dongyou",
+        "root": "dzg2.0/集藏",
+        "path": "小说/四游记.txt",
+        "title": "东游记",
+        "start_line": 6,
+        "end_line": 359
+      },
+      {
+        "id": "nanyouji",
+        "style": "tales",
+        "names": "nanyou",
+        "root": "dzg2.0/集藏",
+        "path": "小说/四游记.txt",
+        "title": "南游记",
+        "start_line": 360,
+        "end_line": 515
+      },
+      {
+        "id": "xiyouji_yang",
+        "style": "tales",
+        "names": "xiyou_short",
+        "root": "dzg2.0/集藏",
+        "path": "小说/四游记.txt",
+        "title": "西游记 (杨志和)",
+        "start_line": 516,
+        "end_line": 965
+      },
+      {
+        "id": "beiyouji",
+        "style": "tales",
+        "names": "beiyou",
+        "root": "dzg2.0/集藏",
+        "path": "小说/四游记.txt",
+        "title": "北游记",
+        "start_line": 966
       }
     ]
   }

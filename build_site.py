@@ -1,9 +1,9 @@
-"""Build a static reading site from translations/main/ and curated/ into site/.
+"""Build a static reading site from translations/ and curated/ into site/.
 
 Run with:  python -I -X utf8 build_site.py [--out site]
 
 English and Chinese titles come from site_titles.json where present.
-Each text becomes a folder t/<text id>/ with an index page and one page per scroll.
+Each text becomes a folder t/<text id>/ with an index page and one page per scroll or chapter.
 Texts are split at their "## " headings. Consecutive headings that name the same
 scroll number (卷之N) are merged into one page, sections shorter than
 MIN_SECTION_CHARS are appended to the page before them, and pages longer than
@@ -21,7 +21,7 @@ import markdown
 
 HERE = Path(__file__).resolve().parent
 ASSETS = HERE / "site_assets"
-MAIN = HERE / "translations" / "main"
+TRANSLATIONS = HERE / "translations"
 CURATED = HERE / "curated"
 SITE_TITLE = "Daozang Selection in English"
 REPO_URL = "https://github.com/Maximilian-Winter/daozang-selection-english"
@@ -34,13 +34,15 @@ MIN_SECTION_CHARS = 1200
 MAX_PAGE_CHARS = 150_000
 PART_CHARS = 100_000
 
+# Set in texts.json, title on the library page, folder in translations/.
 GROUPS = [
-    ("thunder", "Thunder rites, exorcism and spirit codes"),
-    ("talismans", "Talisman texts"),
-    ("hierarchy", "Celestial hierarchies and cosmology"),
-    ("duren_commentaries", "Commentaries on the Duren jing"),
-    ("foundations", "Foundations: early scriptures, body gods, petitions, alchemy and morality"),
-    ("yunji", "Encyclopedia"),
+    ("thunder", "Thunder rites, exorcism and spirit codes", "main"),
+    ("talismans", "Talisman texts", "main"),
+    ("hierarchy", "Celestial hierarchies and cosmology", "main"),
+    ("duren_commentaries", "Commentaries on the Duren jing", "main"),
+    ("foundations", "Foundations: early scriptures, body gods, petitions, alchemy and morality", "main"),
+    ("yunji", "Encyclopedia", "main"),
+    ("novels", "Novels of gods, immortals and demons", "novels"),
 ]
 CURATED_FILES = [
     "sanhuang_neimiwen_seal_chapters",
@@ -169,7 +171,7 @@ def layout(title, body, root, main_attrs=""):
 <main{main_attrs}>
 {body}
 </main>
-<footer class="site-footer">Machine and curated English translations of texts from the <i>Zhengtong Daozang</i>.
+<footer class="site-footer">Machine and curated English translations of texts from the <i>Zhengtong Daozang</i>, and of Ming and Qing novels.
 Sources: <a href="https://github.com/qinxiaozhi/dzg2.0">dzg2.0</a>. <a href="{REPO_URL}">Repository</a>. GPL-3.0.</footer>
 </body>
 </html>
@@ -197,7 +199,7 @@ def build_text(out, text_id, md_path, kind):
     title, source, pages = split_text(md_path.read_text("utf-8"))
     if text_id in TITLES:
         en, zh = TITLES[text_id]
-    elif kind == "main":
+    elif kind != "curated":
         en, zh = english_title(title, pages, text_id), title
     else:
         en, zh = plain(title), ""
@@ -224,9 +226,10 @@ def build_text(out, text_id, md_path, kind):
     toc = "".join(f'<li><a href="{n:03d}.html">{inline_md(p.heading)}</a></li>'
                   for n, p in enumerate(pages, 1))
     intro = ""
-    if kind == "main":
+    if kind != "curated":
+        images = " Talisman images are not in the source text." if kind == "main" else ""
         intro = (source_link(source) +
-                 '<p class="note">Machine translation, made chunk by chunk. Talisman images are not in the source text.</p>')
+                 f'<p class="note">Machine translation, made chunk by chunk.{images}</p>')
     body = (f'<h1>{html.escape(en)}</h1>'
             + (f'<p class="zh">{html.escape(zh)}</p>' if zh else "")
             + intro
@@ -247,9 +250,9 @@ def build(out):
 
     sets = json.loads((HERE / "texts.json").read_text("utf-8"))["sets"]
     library = []
-    for set_name, set_title in GROUPS:
-        ids = [entry["id"] for entry in sets[set_name]]
-        items = [build_text(out, i, MAIN / f"{i}.md", "main") for i in ids if (MAIN / f"{i}.md").is_file()]
+    for set_name, set_title, folder in GROUPS:
+        paths = [TRANSLATIONS / folder / f'{entry["id"]}.md' for entry in sets[set_name]]
+        items = [build_text(out, p.stem, p, folder) for p in paths if p.is_file()]
         library.append((set_title, items))
     curated = [build_text(out, i, CURATED / f"{i}.md", "curated") for i in CURATED_FILES]
 
@@ -263,6 +266,7 @@ def build(out):
     parts = [f"<h1>{SITE_TITLE}</h1>",
              "<p>English translations of Daoist scriptures from the Ming-dynasty Daoist Canon (正统道藏): "
              "thunder rites, talismans, the hierarchies of heaven, and the foundational texts. "
+             "The library also has eight Ming and Qing novels of gods, immortals and demons. "
              "Tap the ☆ beside any paragraph to bookmark it; your bookmarks and reading position are saved in this browser.</p>",
              '<section><h2>Curated translations</h2><ul class="library">',
              "".join(item_html(it) for it in curated), "</ul></section>"]
