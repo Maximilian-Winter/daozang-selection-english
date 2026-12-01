@@ -377,7 +377,7 @@ Above the Nine Heavens it is good to display the troops; hidden in the Nine Eart
 
 ## 5. The Mysterious Woman's board: Liuren (六壬)
 
-**Sources:** Li Quan, *Taibai yinjing* (太白阴经, 759), scroll 9, "Assorted Boards", chapter "The Xuannü Board" (`子藏/兵家/太白阴经.txt`, lines 2416–2490); *Huangdi longshou jing* (黄帝龙首经, "The Yellow Emperor's Dragon-Head Scripture") and *Huangdi jinkui yuheng jing* (黄帝金匮玉衡经, "The Yellow Emperor's Scripture of the Golden Casket and the Jade Crossbar"), both in the Daoist Canon (`道藏/正统道藏洞真部/众术类/`); *Liuren daquan* (六壬大全, Ming) with its *Siku quanshu* summary (`易藏/术数/六壬大全.txt`).
+**Sources:** Li Quan, *Taibai yinjing* (太白阴经, 759), scroll 9, "Assorted Boards", chapter "The Xuannü Board" (`子藏/兵家/太白阴经.txt`, lines 2416–2490); Xiao Ji, *Wuxing dayi* (五行大义, Sui), chapters 20 and 24 (`易藏/术数/五行大义.txt`, lines 238 and 264); *Huangdi longshou jing* (黄帝龙首经, "The Yellow Emperor's Dragon-Head Scripture") and *Huangdi jinkui yuheng jing* (黄帝金匮玉衡经, "The Yellow Emperor's Scripture of the Golden Casket and the Jade Crossbar"), both in the Daoist Canon (`道藏/正统道藏洞真部/众术类/`); *Liuren daquan* (六壬大全, Ming) with its *Siku quanshu* summary (`易藏/术数/六壬大全.txt`).
 
 ### 5.1 "Made by the Mysterious Woman"
 
@@ -406,6 +406,16 @@ The *Golden Casket and Jade Crossbar* opens in the same voice:
 > 黄帝曰：吾授汝此图金匮、玉衡经二，子秘之。苟非其人，道不虚行。……不出房户，可知天下。……天一贵神，位在中宫，据璇玑，把玉衡，统御四时，揽撮阴阳。
 
 The Yellow Emperor said: I give you this chart, the two scriptures of the Golden Casket and the Jade Crossbar; keep them secret. If one is not the right person, the Way does not move in vain. … Without leaving your room you can know the whole world. … The Heavenly One, the noble spirit, stands in the central palace; it holds the Pivot of the Dipper and grasps the Jade Crossbar, rules the four seasons and gathers up yin and yang.
+
+More than a century before Li Quan, a Liuren scripture already went under her name. Xiao Ji (萧吉, d. 614) quotes it in his *Great Meaning of the Five Phases* (五行大义), in the chapter on the spirits:
+
+> 又玄女拭经云。六壬所使十二神者。神后主子。水神。大吉主丑。土神。功曹主寅。木神。大冲主卯。木神。天刚主辰。土神。太一主巳。火神。胜先主午。火神。小吉主未。土神。传送主申。金神。从魁主酉。金神。河魁主戌。土神。微明主亥。水神。
+
+Again, **the *Mysterious Woman's Classic of the Board* says: these are the twelve spirits that Liuren employs.** Divine Empress governs 子, a water spirit; Greater Fortune governs 丑, an earth spirit; Merit Officer governs 寅, a wood spirit; Great Thrust governs 卯, a wood spirit; Heavenly Mainstay governs 辰, an earth spirit; Great One governs 巳, a fire spirit; Victorious First governs 午, a fire spirit; Lesser Fortune governs 未, an earth spirit; Transmitter governs 申, a metal spirit; Following Chief governs 酉, a metal spirit; River Chief governs 戌, an earth spirit; Faint Brightness governs 亥, a water spirit.
+
+[拭, "to wipe", is read here as 栻, the diviner's board, also written 式.] These are the twelve monthly generals of the Tang board in 5.2, on the same branches and with the same phases. The names differ at 午, where Xiao Ji has 胜先 (Victorious First) for 胜光 (Victorious Light), and at 亥, where he has 微明 (Faint Brightness) for 登明 (Ascending Brightness). The file also writes 天刚 for 天罡. Xiao Ji goes on to explain each name and to say what each spirit governs, but he does not mark where his quotation ends. In his chapter on animals he adds that the thirty-six animals are "what the Board Scripture uses" (拭经所用也). Li Quan sets the same number of animals on the Xuannü board.
+
+The bibliographies of the dynastic histories list books with very similar titles, and both write 式. The treatise in the *Book of Sui* has *Essential Methods of the Mysterious Woman's Board Scripture* (玄女式经要法), in one scroll, four entries after a *Dragon-Head Scripture of the Yellow Emperor* (黄帝龙首经) in two scrolls. The *New Book of Tang* has *Essential Instructions of the Mysterious Woman's Board Scripture* (玄女式经要诀), in one scroll. Xiao Ji's book may be one of these, but the sources used here do not prove it. The Qing editors faced a similar question about another book, the *Scripture of the Mysterious Woman* (玄女经). They found no evidence that it was the one in the Sui list (无以证其即《玄女式经要法》否也).
 
 The Qing editors of the *Siku quanshu* were less credulous, but still impressed:
 
@@ -880,6 +890,7 @@ The forty-year rule that runs through the Writ of the Three Sovereigns runs thro
 |---|---|---|
 | *The Yellow Emperor Asks the Mysterious Woman about Warfare* (fragments) | Han | a woman with a human head and a bird's body, who teaches the Emperor to strike from the Nine Heavens onto the Nine Earths |
 | *Five Talismans of Numinous Treasure* | early Lingbao | on Mount Wangwu she gives the Yellow Emperor the scripture of the Golden Liquid and the Nine-Times-Cycled Elixir |
+| *Wuxing dayi* | Sui (Xiao Ji, d. 614) | her name is on a Liuren scripture, the *Mysterious Woman's Classic of the Board* |
 | *Taibai yinjing* | Tang, 759 | maker of the Liuren board, "the Mysterious Woman's board" |
 | *Huangdi longshou jing* | Daoist Canon | the Yellow Emperor's last words: "I received this scripture from the Mysterious Woman" |
 | *Yongcheng jixian lu* | 913 | the Yellow Emperor's teacher, who descends on a cinnabar phoenix and gives the six gifts |
@@ -889,7 +900,7 @@ Across a thousand years she is the same figure: the teacher who arrives when the
 
 ### 9.5 Legend and history
 
-The texts that make up the dossier come from many ages: Han fragments, Ge Hong in the fourth century, the early Lingbao scriptures and Lu Xiujing in the fifth, the Tang manuals of the eighth, Du Guangting at the start of the tenth, the Song Dunjia manual of the eleventh. The Qing editors of the *Siku quanshu* called the attribution of Liuren to the Yellow Emperor and the Mysterious Woman "groundless", while granting that the art "is not something a later diviner could have invented". The Song preface itself traces Dunjia through Fenghou, Taigong and Zhang Liang. Du Guangting's list of six gifts reads like a catalogue of the methods a Tang Daoist and strategist would have known, gathered into a single moment of revelation at the foot of Mount Tai.
+The texts that make up the dossier come from many ages: Han fragments, Ge Hong in the fourth century, the early Lingbao scriptures and Lu Xiujing in the fifth, Xiao Ji under the Sui, the Tang manuals of the eighth, Du Guangting at the start of the tenth, the Song Dunjia manual of the eleventh. The Qing editors of the *Siku quanshu* called the attribution of Liuren to the Yellow Emperor and the Mysterious Woman "groundless", while granting that the art "is not something a later diviner could have invented". The Song preface itself traces Dunjia through Fenghou, Taigong and Zhang Liang. Du Guangting's list of six gifts reads like a catalogue of the methods a Tang Daoist and strategist would have known, gathered into a single moment of revelation at the foot of Mount Tai.
 
 ### 9.6 The last word
 
@@ -917,6 +928,10 @@ The Emperor drew it out, and so destroyed Chiyou.
 | 奇门遁甲统宗 (worked placements, turning plate) | `易藏/术数/奇门遁甲统宗.txt`, lines 231–237 |
 | 遁甲演义 (verse on the Nine Heavens and Nine Earths) | `易藏/术数/遁甲演义.txt`, line 700 |
 | 太白阴经, scroll 9, 玄女式 | `子藏/兵家/太白阴经.txt`: origin line 2416, monthly generals 2418, four corners 2422, four lessons 2436, the Heavenly One 2442, twelve generals 2446, groaning 2452, spirits inside and outside 2460, the camp 2484 |
+| 五行大义 (the Mysterious Woman's Classic of the Board; the thirty-six animals) | `易藏/术数/五行大义.txt`, lines 238 and 264 |
+| 隋书, bibliographic treatise (黄帝龙首经, 玄女式经要法) | `史藏/正史/隋书.txt`, lines 4663 and 4667 |
+| 新唐书, bibliographic treatise (玄女式经要诀) | `史藏/正史/新唐书.txt`, line 7982 |
+| 四库全书总目提要 (on the 玄女经) | `史藏/目录/四库全书总目提要.txt`, line 13265 |
 | 黄帝龙首经 | `道藏/正统道藏洞真部/众术类/黄帝龙首经.txt`, preface lines 3–4 |
 | 黄帝金匮玉衡经 | `道藏/正统道藏洞真部/众术类/黄帝金匮玉衡经.txt`, line 4 |
 | 六壬大全 (Siku summary; entering the board; stem lodges; war readings) | `易藏/术数/六壬大全.txt`: lines 4, 10–22, 2383–2392 |
