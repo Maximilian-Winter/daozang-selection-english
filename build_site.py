@@ -42,6 +42,7 @@ GROUPS = [
     ("duren_commentaries", "Commentaries on the Duren jing", "main"),
     ("foundations", "Foundations: early scriptures, body gods, petitions, alchemy and morality", "main"),
     ("yunji", "Encyclopedia", "main"),
+    ("handbooks", "War manuals and divination boards", "handbooks"),
     ("novels", "Novels of gods, immortals and demons", "novels"),
 ]
 CURATED_FILES = [
@@ -171,7 +172,7 @@ def layout(title, body, root, main_attrs=""):
 <main{main_attrs}>
 {body}
 </main>
-<footer class="site-footer">Machine and curated English translations of texts from the <i>Zhengtong Daozang</i>, and of Ming and Qing novels.
+<footer class="site-footer">Machine and curated English translations of texts from the <i>Zhengtong Daozang</i>, a Tang war manual, and Ming and Qing novels.
 Sources: <a href="https://github.com/qinxiaozhi/dzg2.0">dzg2.0</a>. <a href="{REPO_URL}">Repository</a>. GPL-3.0.</footer>
 </body>
 </html>
@@ -227,7 +228,7 @@ def build_text(out, text_id, md_path, kind):
                   for n, p in enumerate(pages, 1))
     intro = ""
     if kind != "curated":
-        images = " Talisman images are not in the source text." if kind == "main" else ""
+        images = " Talisman images are not in the source text." if kind != "novels" else ""
         intro = (source_link(source) +
                  f'<p class="note">Machine translation, made chunk by chunk.{images}</p>')
     body = (f'<h1>{html.escape(en)}</h1>'
@@ -266,7 +267,8 @@ def build(out):
     parts = [f"<h1>{SITE_TITLE}</h1>",
              "<p>English translations of Daoist scriptures from the Ming-dynasty Daoist Canon (正统道藏): "
              "thunder rites, talismans, the hierarchies of heaven, and the foundational texts. "
-             "The library also has eight Ming and Qing novels of gods, immortals and demons. "
+             "The library also has Li Quan's Tang war manual, which includes the Dunjia and Liuren boards, and eight "
+             "Ming and Qing novels of gods, immortals and demons. "
              "Tap the ☆ beside any paragraph to bookmark it; your bookmarks and reading position are saved in this browser.</p>",
              '<section><h2>Curated translations</h2><ul class="library">',
              "".join(item_html(it) for it in curated), "</ul></section>"]

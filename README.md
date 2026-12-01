@@ -13,11 +13,13 @@ The collection centres on thunder rites (雷法), talismans (符), exorcism, and
 - the *Taiping jing* (太平经), the Han-dynasty *Scripture of Great Peace*, in the 57 scrolls preserved in the Canon, with its Tang digest;
 - the *Great Cavern Scripture* (上清大洞真经), the *Yellow Court* (黄庭内景玉经) and the *Cantong qi* (周易参同契).
 
+It also includes Li Quan's *Hidden Classic of Taibai* (太白阴经, 759), a Tang war manual with chapters on the Dunjia board and on the Liuren board, which it says the Mysterious Woman made.
+
 It also includes eight Ming and Qing novels of gods, immortals and demons, among them *Investiture of the Gods* (封神演义) and the *Unofficial History of the Female Immortals* (女仙外史), in which the Mysterious Woman of the Nine Heavens teaches the Heavenly Book.
 
 ## Source
 
-All source texts come from the **Daizhige 2.0 corpus (殆知阁 2.0)**, published by qinxiaozhi at **[github.com/qinxiaozhi/dzg2.0](https://github.com/qinxiaozhi/dzg2.0)** under the GNU GPL v3. The scriptures are in its `道藏` folder and the novels in its `集藏` folder, from commit [`42f8944`](https://github.com/qinxiaozhi/dzg2.0/tree/42f8944f29cdb954fd838f4e558441250f0fcc70). Each translation begins with the path of its source file, and the tables below link every translation to that file.
+All source texts come from the **Daizhige 2.0 corpus (殆知阁 2.0)**, published by qinxiaozhi at **[github.com/qinxiaozhi/dzg2.0](https://github.com/qinxiaozhi/dzg2.0)** under the GNU GPL v3. The scriptures are in its `道藏` folder, the war manual in its `子藏` folder and the novels in its `集藏` folder, from commit [`42f8944`](https://github.com/qinxiaozhi/dzg2.0/tree/42f8944f29cdb954fd838f4e558441250f0fcc70). Each translation begins with the path of its source file, and the tables below link every translation to that file.
 
 ## Curated translations
 
@@ -50,6 +52,15 @@ The [`curated/`](curated/) folder holds individually made translations. The firs
 - Remarks by traditional commentators are translated under "Commentary" or as `[Comment: …]`. The prompt tells the model to leave out modern word notes that run into some source files. Other notes in square brackets are the translator's. Passages that could not be read are marked `[…]`.
 - `女仙外史.txt` is damaged in lines 2163 and 3123. In each line one byte is missing between ！ and 《, which garbles the rest of the line. The translation follows the restored text. To restore a line, encode it in GB18030 from that ！ on, drop the first byte and decode the rest as GBK. The last punctuation mark of each line is also damaged and was chosen from the context.
 - Like the translations in `translations/main/`, these are reading translations made by a machine and not reviewed by a specialist.
+
+## About the handbooks (`translations/handbooks/`)
+
+- They were made by Claude Opus 5.5 through the Message Batches API, in chunks of about 3,000–4,000 characters. The prompt is [`styles/voice.md`](styles/voice.md) and [`styles/manuals.md`](styles/manuals.md), which fixes the English names of the generals, stars, gates and methods of the boards.
+- Notes in the source and the translator's own notes both appear as `[Note: …]`. Some of the translator's notes give the source's reading where the translation corrects it, or mark a place where an entry seems to be missing. Passages that could not be read are marked `[…]`.
+- In *The Hidden Classic of Taibai*, the English title and the heading levels were made consistent after translation, and a note was added in scroll 10 where the Six Ding is missing from the camp layout.
+- `神机制敌太白阴经.txt` is used for the *Taibai yinjing*. The other copy in dzg2.0, `太白阴经.txt`, has scrambled text in line 987.
+- Some recipes call for toxic substances. They are translated as written, and some are marked `[Toxic: …]`. A recipe without this mark may also be toxic. They are historical documents, not instructions to follow.
+- Like the other batch translations, these are reading translations made by a machine and not reviewed by a specialist. Check the source before relying on a rule or a number.
 
 ## Contents of `translations/main/`
 
@@ -155,6 +166,12 @@ The [`curated/`](curated/) folder holds individually made translations. The firs
 | [zhouyi_cantong_qi_fahui](translations/main/zhouyi_cantong_qi_fahui.md) | 太玄部 | 74,187 | [正统道藏太玄部/周易参同契发挥.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E5%A4%AA%E7%8E%84%E9%83%A8/%E5%91%A8%E6%98%93%E5%8F%82%E5%90%8C%E5%A5%91%E5%8F%91%E6%8C%A5.txt) |
 | [taishang_ganying_pian](translations/main/taishang_ganying_pian.md) | 太上感应篇 | 105,300 | [正统道藏太清部/太上感应篇.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E9%81%93%E8%97%8F/%E6%AD%A3%E7%BB%9F%E9%81%93%E8%97%8F%E5%A4%AA%E6%B8%85%E9%83%A8/%E5%A4%AA%E4%B8%8A%E6%84%9F%E5%BA%94%E7%AF%87.txt) |
 
+## Contents of `translations/handbooks/`
+
+| Translation | Chinese title | Characters | Source file in dzg2.0 |
+|---|---|---:|---|
+| [The Hidden Classic of Taibai: Divine Devices for Mastering the Enemy](translations/handbooks/taibai_yinjing.md) | 神机制敌太白阴经 | 73,773 | [兵家/神机制敌太白阴经.txt](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E5%AD%90%E8%97%8F/%E5%85%B5%E5%AE%B6/%E7%A5%9E%E6%9C%BA%E5%88%B6%E6%95%8C%E5%A4%AA%E7%99%BD%E9%98%B4%E7%BB%8F.txt) |
+
 ## Contents of `translations/novels/`
 
 | Translation | Chinese title | Characters | Source file in dzg2.0 |
@@ -173,7 +190,7 @@ The [`curated/`](curated/) folder holds individually made translations. The firs
 ### Requirements
 
 - Python 3.10 or later and the Anthropic Python SDK (`pip install anthropic`).
-- A clone of [dzg2.0](https://github.com/qinxiaozhi/dzg2.0) beside this repository. `texts.json` reads the scriptures from `../dzg2.0/道藏` and the novels from `../dzg2.0/集藏`:
+- A clone of [dzg2.0](https://github.com/qinxiaozhi/dzg2.0) beside this repository. `texts.json` reads the scriptures from `../dzg2.0/道藏`, the war manual from `../dzg2.0/子藏` and the novels from `../dzg2.0/集藏`:
 
   ```
   parent/
@@ -191,7 +208,7 @@ The [`curated/`](curated/) folder holds individually made translations. The firs
 | `texts.json` | the named sets of source texts, as paths relative to `root`, or to one of the named `roots` if the entry has its own `root`. An entry may limit a text to a line range (`start_line`/`end_line`), set its `title`, choose a prompt with `style` and a list of names with `names`, or match several files with `glob` |
 | `glossary.md` | fixed renderings, sent with the instructions in every request |
 | `styles/` | the prompts for texts with a `style`. They replace the instructions in `translate.py`: `voice.md`, then `<style>.md`, then `names/<names>.md` if the entry has `names` |
-| `translations/main/`, `translations/novels/` | the assembled translations, one Markdown file per text |
+| `translations/main/`, `translations/handbooks/`, `translations/novels/` | the assembled translations, one Markdown file per text |
 | `curated/` | the individually made translations (Writ of the Three Sovereigns, the Xuannü dossier with its charts in `curated/img/`) and the sayings collection, not produced by the pipeline |
 | `work/` | chunks, raw per-chunk output and the manifest (not tracked by git) |
 | `build_site.py`, `site_assets/`, `site_titles.json` | the reading-site generator, its stylesheet, script and icon, and the English and Chinese titles shown in the library |
@@ -248,7 +265,7 @@ Chunks that are not `done` appear in the assembled file as a marked placeholder.
 
 ## Reading site
 
-`build_site.py` turns `translations/main/`, `translations/novels/` and `curated/` into a static website in `site/` (not tracked by git):
+`build_site.py` turns `translations/main/`, `translations/handbooks/`, `translations/novels/` and `curated/` into a static website in `site/` (not tracked by git):
 
 ```
 pip install markdown
