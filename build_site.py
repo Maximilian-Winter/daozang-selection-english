@@ -172,7 +172,7 @@ def layout(title, body, root, main_attrs=""):
 <main{main_attrs}>
 {body}
 </main>
-<footer class="site-footer">Machine and curated English translations of texts from the <i>Zhengtong Daozang</i>, a Tang war manual, and Ming and Qing novels.
+<footer class="site-footer">Machine and curated English translations of texts from the <i>Zhengtong Daozang</i>, Tang and Song war manuals, and Ming and Qing novels.
 Sources: <a href="https://github.com/qinxiaozhi/dzg2.0">dzg2.0</a>. <a href="{REPO_URL}">Repository</a>. GPL-3.0.</footer>
 </body>
 </html>
@@ -267,7 +267,7 @@ def build(out):
     parts = [f"<h1>{SITE_TITLE}</h1>",
              "<p>English translations of Daoist scriptures from the Ming-dynasty Daoist Canon (正统道藏): "
              "thunder rites, talismans, the hierarchies of heaven, and the foundational texts. "
-             "The library also has Li Quan's Tang war manual, which includes the Dunjia and Liuren boards, and eight "
+             "The library also has two war manuals, by Li Quan (Tang) and Xu Dong (Song), and eight "
              "Ming and Qing novels of gods, immortals and demons. "
              "Tap the ☆ beside any paragraph to bookmark it; your bookmarks and reading position are saved in this browser.</p>",
              '<section><h2>Curated translations</h2><ul class="library">',
@@ -281,8 +281,8 @@ def build(out):
     sayings_title, _, sayings_pages = split_text((CURATED / "sayings.md").read_text("utf-8"))
     sayings_md = "\n\n".join((f"## {p.heading}\n\n" if p.heading != sayings_title else "") + p.text
                              for p in sayings_pages)
-    sayings_html = render_md(sayings_md.replace("](../translations/main/", "](translations/main/"))
-    sayings_html = re.sub(r'href="translations/main/([^".]+)\.md"', r'href="t/\1/index.html"', sayings_html)
+    sayings_html = re.sub(r'href="\.\./translations/\w+/([^".]+)\.md"', r'href="t/\1/index.html"',
+                          render_md(sayings_md))
     write(out / "sayings.html", layout("Sayings", f"<h1>{html.escape(plain(sayings_title))}</h1>"
                                        f'<article class="reader">{sayings_html}</article>', "",
                                        ' data-text="sayings" data-text-title="Sayings" data-page="sayings"'

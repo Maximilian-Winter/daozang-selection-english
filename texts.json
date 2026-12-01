@@ -408,6 +408,14 @@
         "root": "dzg2.0/子藏",
         "path": "兵家/神机制敌太白阴经.txt",
         "title": "神机制敌太白阴经"
+      },
+      {
+        "id": "huqian_jing",
+        "style": "manuals",
+        "names": "huqian",
+        "root": "dzg2.0/子藏",
+        "path": "兵家/虎钤经.txt",
+        "title": "虎钤经"
       }
     ]
   }
