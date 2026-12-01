@@ -55,3 +55,17 @@ The words themselves had to be brought back. In the source file, one byte is mis
 **Note:** Li Quan quotes this in the first chapter of a war manual that later explains the Dunjia and Liuren boards. Just before it he tells of Zhang Bosong, whose camp was threatened by bandits. Everyone else of any spirit fled, but he said, "Today is a day of reversed groaning; we must not run" (今日反吟，不可出奔). The bandits came and killed him. Reversed groaning is one of the configurations of those same boards.
 
 Bosong was a real person: Zhang Song (张竦), a scholar the *Book of Han* calls "widely learned and perceptive" (博学通达). He was killed by rebel soldiers after the fall of Wang Mang. According to the commentator Li Qi (李奇), Zhang Song knew the rebels were coming and that he ought to leave. But it was a *fanzhi* day (反支日), unlucky for setting out, so he stayed and was killed. Huan Tan, he adds, took this as an example of "the blind spot of a man of wide understanding" (通人之蔽). The details differ between the two versions: Li Quan has a day of reversed groaning, Li Qi a *fanzhi* day. The lesson is the same: the calendar was not what killed him.
+
+---
+
+## 5. If the heart is not upright
+
+> 人者，天地之心也，苟心不正，虽有其表，将焉用乎？
+
+> Man is the heart of Heaven and Earth. If the heart is not upright, then though the outward form is there, what use is it?
+
+**Source:** Xu Dong (许洞), *The Tiger Seal Classic* (虎钤经, Song), section 4, "Heaven, Earth and Man: Meeting Change" (三才应变). Chinese: [`子藏/兵家/虎钤经.txt`](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E5%AD%90%E8%97%8F/%E5%85%B5%E5%AE%B6/%E8%99%8E%E9%92%A4%E7%BB%8F.txt), line 10. The line from the *Book of Rites* is in [`儒藏/礼经/礼记.txt`](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E5%84%92%E8%97%8F/%E7%A4%BC%E7%BB%8F/%E7%A4%BC%E8%AE%B0.txt), line 1342. English: [`translations/handbooks/huqian_jing.md`](../translations/handbooks/huqian_jing.md), section 4.
+
+**Note:** Someone describes an army that has the timing of Heaven and the advantage of ground, but its generals are arrogant and slack and its plans are careless. Xu Dong says it can be struck. When he is asked how, since it has both Heaven and Earth on its side, this is his answer.
+
+He begins with a famous line from the *Book of Rites*, in the chapter "The Evolution of Rites" (礼运): "Man is the heart of Heaven and Earth and the beginning of the Five Phases" (人者，天地之心也，五行之端也). There it places human beings at the centre of the world. Xu Dong uses it on the battlefield: if man is the heart, then Heaven's timing and good ground are only the outward form. An army with a crooked heart has nothing inside it. Next he is asked about the opposite case: a disciplined army under a wise general, with neither Heaven's timing nor good ground. His answer is that it cannot yet be struck.
