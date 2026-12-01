@@ -41,3 +41,17 @@ James Legge (1891) ends the passage with: *"Your mind, my master, would seem to 
 **Note:** At a banquet, foreign envoys ask which carries more weight, yin or yang. The Strategist answers "yin": hidden virtue is called 阴德, "yin virtue", and nobody names it after yang. "That is why the Queen Mother of the West and the Mysterious Woman both came to be honoured as ancestors of the Daoists" (是以西王、玄女皆得为道家之祖, line 2160). The realm they serve is itself led by a woman, Tang Sai'er, the Imperial Preceptor. The debate goes on until an envoy quotes the *Yijing*: "Heaven is exalted, Earth is lowly" (天尊地卑). Strategist Gao's reply above turns the *Yijing* against him. 地道卑而上行, "the way of Earth is low, yet it goes up", comes word for word from its commentary on the hexagram Modesty (谦). The low is rising all the time. Both envoys are left speechless.
 
 The words themselves had to be brought back. In the source file, one byte is missing where an exclamation mark (！) meets an opening title mark (《). Every character after that point was read one byte out of step, and the rest of the paragraph turned to nonsense. Shifting the bytes back brought the text back, too. What is low turns back upward.
+
+---
+
+## 4. Evil times and evil deeds
+
+> 至愚之人，解避恶时，不解避恶事。
+
+> The utterly foolish know how to avoid evil times, but not how to avoid evil deeds.
+
+**Source:** Huan Tan (桓谭), *New Discourses* (新论), as quoted by Li Quan (李筌) in the *Taibai yinjing* (太白阴经, 759), chapter 1, "Heaven Has No Yin and Yang" (天无阴阳篇). Chinese: [`子藏/兵家/神机制敌太白阴经.txt`](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E5%AD%90%E8%97%8F/%E5%85%B5%E5%AE%B6/%E7%A5%9E%E6%9C%BA%E5%88%B6%E6%95%8C%E5%A4%AA%E7%99%BD%E9%98%B4%E7%BB%8F.txt), line 188. Zhang Song's story is in the *Book of Han*: [`史藏/正史/汉书.txt`](https://github.com/qinxiaozhi/dzg2.0/blob/42f8944f29cdb954fd838f4e558441250f0fcc70/%E5%8F%B2%E8%97%8F/%E6%AD%A3%E5%8F%B2/%E6%B1%89%E4%B9%A6.txt), line 4268; with the early commentary, [`史藏/正史/前汉书.txt`](https://raw.githubusercontent.com/qinxiaozhi/dzg2.0/42f8944f29cdb954fd838f4e558441250f0fcc70/%E5%8F%B2%E8%97%8F/%E6%AD%A3%E5%8F%B2/%E5%89%8D%E6%B1%89%E4%B9%A6.txt), line 6676. The translation is new.
+
+**Note:** Li Quan quotes this in the first chapter of a war manual that later explains the Dunjia and Liuren boards. Just before it he tells of Zhang Bosong, whose camp was threatened by bandits. Everyone else of any spirit fled, but he said, "Today is a day of reversed groaning; we must not run" (今日反吟，不可出奔). The bandits came and killed him. Reversed groaning is one of the configurations of those same boards.
+
+Bosong was a real person: Zhang Song (张竦), a scholar the *Book of Han* calls "widely learned and perceptive" (博学通达). He was killed by rebel soldiers after the fall of Wang Mang. According to the commentator Li Qi (李奇), Zhang Song knew the rebels were coming and that he ought to leave. But it was a *fanzhi* day (反支日), unlucky for setting out, so he stayed and was killed. Huan Tan, he adds, took this as an example of "the blind spot of a man of wide understanding" (通人之蔽). The details differ between the two versions: Li Quan has a day of reversed groaning, Li Qi a *fanzhi* day. The lesson is the same: the calendar was not what killed him.
